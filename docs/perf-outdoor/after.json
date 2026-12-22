@@ -1,0 +1,401 @@
+{
+  "chromeRoots": [
+    "299983 /opt/google/chrome/chrome"
+  ],
+  "rows": [
+    {
+      "tabs": 1,
+      "tab": 1,
+      "view": "Alpha",
+      "fps": 60,
+      "p95": 16.7,
+      "cpuP95": 2.9,
+      "submitP95": 2.4,
+      "gpuP95": 10.84,
+      "calls": 110,
+      "triangles": 269396,
+      "programs": 22,
+      "scale": 1,
+      "gpu": "ANGLE (Intel, Mesa Intel(R) Iris(R) Xe Graphics (TGL GT2), OpenGL ES 3.2)",
+      "timer": true,
+      "three": "183",
+      "visible": "visible",
+      "resolution": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "tabs": 1,
+      "tab": 1,
+      "view": "Đường 30m",
+      "fps": 60,
+      "p95": 16.8,
+      "cpuP95": 3.8,
+      "submitP95": 3.4,
+      "gpuP95": 10.76,
+      "calls": 156,
+      "triangles": 417228,
+      "programs": 22,
+      "scale": 1,
+      "gpu": "ANGLE (Intel, Mesa Intel(R) Iris(R) Xe Graphics (TGL GT2), OpenGL ES 3.2)",
+      "timer": true,
+      "three": "183",
+      "visible": "visible",
+      "resolution": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "tabs": 1,
+      "tab": 1,
+      "view": "Hồ Sen",
+      "fps": 60,
+      "p95": 16.8,
+      "cpuP95": 2.5,
+      "submitP95": 2.1,
+      "gpuP95": 5.61,
+      "calls": 57,
+      "triangles": 187031,
+      "programs": 22,
+      "scale": 1,
+      "gpu": "ANGLE (Intel, Mesa Intel(R) Iris(R) Xe Graphics (TGL GT2), OpenGL ES 3.2)",
+      "timer": true,
+      "three": "183",
+      "visible": "visible",
+      "resolution": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "tabs": 1,
+      "tab": 1,
+      "view": "KTX",
+      "fps": 60,
+      "p95": 16.7,
+      "cpuP95": 3.1,
+      "submitP95": 2.6,
+      "gpuP95": 7.51,
+      "calls": 165,
+      "triangles": 362596,
+      "programs": 22,
+      "scale": 1,
+      "gpu": "ANGLE (Intel, Mesa Intel(R) Iris(R) Xe Graphics (TGL GT2), OpenGL ES 3.2)",
+      "timer": true,
+      "three": "183",
+      "visible": "visible",
+      "resolution": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "tabs": 1,
+      "tab": 1,
+      "view": "Topview",
+      "fps": 60,
+      "p95": 16.8,
+      "cpuP95": 3.5,
+      "submitP95": 3.3,
+      "gpuP95": 13.2,
+      "calls": 227,
+      "triangles": 452603,
+      "programs": 22,
+      "scale": 1,
+      "gpu": "ANGLE (Intel, Mesa Intel(R) Iris(R) Xe Graphics (TGL GT2), OpenGL ES 3.2)",
+      "timer": true,
+      "three": "183",
+      "visible": "visible",
+      "resolution": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "tabs": 2,
+      "tab": 1,
+      "view": "Alpha",
+      "fps": 58.13,
+      "p95": 18.7,
+      "cpuP95": 3,
+      "submitP95": 2.6,
+      "gpuP95": 6.87,
+      "calls": 112,
+      "triangles": 271322,
+      "programs": 22,
+      "scale": 1,
+      "gpu": "ANGLE (Intel, Mesa Intel(R) Iris(R) Xe Graphics (TGL GT2), OpenGL ES 3.2)",
+      "timer": true,
+      "three": "183",
+      "visible": "visible",
+      "resolution": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "tabs": 2,
+      "tab": 2,
+      "view": "Alpha",
+      "fps": 60,
+      "p95": 16.7,
+      "cpuP95": 3.1,
+      "submitP95": 2.6,
+      "gpuP95": 8.78,
+      "calls": 112,
+      "triangles": 271322,
+      "programs": 22,
+      "scale": 1,
+      "gpu": "ANGLE (Intel, Mesa Intel(R) Iris(R) Xe Graphics (TGL GT2), OpenGL ES 3.2)",
+      "timer": true,
+      "three": "183",
+      "visible": "visible",
+      "resolution": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "tabs": 2,
+      "tab": 1,
+      "view": "Đường 30m",
+      "fps": 56.43,
+      "p95": 19.1,
+      "cpuP95": 4.1,
+      "submitP95": 3.7,
+      "gpuP95": 6.36,
+      "calls": 156,
+      "triangles": 417228,
+      "programs": 22,
+      "scale": 1,
+      "gpu": "ANGLE (Intel, Mesa Intel(R) Iris(R) Xe Graphics (TGL GT2), OpenGL ES 3.2)",
+      "timer": true,
+      "three": "183",
+      "visible": "visible",
+      "resolution": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "tabs": 2,
+      "tab": 2,
+      "view": "Đường 30m",
+      "fps": 60,
+      "p95": 16.8,
+      "cpuP95": 3.9,
+      "submitP95": 3.5,
+      "gpuP95": 7.95,
+      "calls": 156,
+      "triangles": 417228,
+      "programs": 22,
+      "scale": 1,
+      "gpu": "ANGLE (Intel, Mesa Intel(R) Iris(R) Xe Graphics (TGL GT2), OpenGL ES 3.2)",
+      "timer": true,
+      "three": "183",
+      "visible": "visible",
+      "resolution": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "tabs": 2,
+      "tab": 1,
+      "view": "Hồ Sen",
+      "fps": 57.22,
+      "p95": 18.8,
+      "cpuP95": 2.3,
+      "submitP95": 1.8,
+      "gpuP95": 4.71,
+      "calls": 57,
+      "triangles": 187031,
+      "programs": 22,
+      "scale": 1,
+      "gpu": "ANGLE (Intel, Mesa Intel(R) Iris(R) Xe Graphics (TGL GT2), OpenGL ES 3.2)",
+      "timer": true,
+      "three": "183",
+      "visible": "visible",
+      "resolution": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "tabs": 2,
+      "tab": 2,
+      "view": "Hồ Sen",
+      "fps": 60,
+      "p95": 16.7,
+      "cpuP95": 2.3,
+      "submitP95": 2,
+      "gpuP95": 6.32,
+      "calls": 57,
+      "triangles": 187031,
+      "programs": 22,
+      "scale": 1,
+      "gpu": "ANGLE (Intel, Mesa Intel(R) Iris(R) Xe Graphics (TGL GT2), OpenGL ES 3.2)",
+      "timer": true,
+      "three": "183",
+      "visible": "visible",
+      "resolution": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "tabs": 2,
+      "tab": 1,
+      "view": "KTX",
+      "fps": 56.94,
+      "p95": 19,
+      "cpuP95": 3.9,
+      "submitP95": 3.3,
+      "gpuP95": 7.71,
+      "calls": 165,
+      "triangles": 362596,
+      "programs": 22,
+      "scale": 1,
+      "gpu": "ANGLE (Intel, Mesa Intel(R) Iris(R) Xe Graphics (TGL GT2), OpenGL ES 3.2)",
+      "timer": true,
+      "three": "183",
+      "visible": "visible",
+      "resolution": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "tabs": 2,
+      "tab": 2,
+      "view": "KTX",
+      "fps": 60,
+      "p95": 16.7,
+      "cpuP95": 3.8,
+      "submitP95": 3.4,
+      "gpuP95": 5.44,
+      "calls": 165,
+      "triangles": 362596,
+      "programs": 22,
+      "scale": 1,
+      "gpu": "ANGLE (Intel, Mesa Intel(R) Iris(R) Xe Graphics (TGL GT2), OpenGL ES 3.2)",
+      "timer": true,
+      "three": "183",
+      "visible": "visible",
+      "resolution": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "tabs": 2,
+      "tab": 1,
+      "view": "Topview",
+      "fps": 58.7,
+      "p95": 19.3,
+      "cpuP95": 5,
+      "submitP95": 4.8,
+      "gpuP95": 7.01,
+      "calls": 227,
+      "triangles": 452603,
+      "programs": 22,
+      "scale": 1,
+      "gpu": "ANGLE (Intel, Mesa Intel(R) Iris(R) Xe Graphics (TGL GT2), OpenGL ES 3.2)",
+      "timer": true,
+      "three": "183",
+      "visible": "visible",
+      "resolution": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "tabs": 2,
+      "tab": 2,
+      "view": "Topview",
+      "fps": 56.47,
+      "p95": 33.3,
+      "cpuP95": 4.9,
+      "submitP95": 4.4,
+      "gpuP95": 6.43,
+      "calls": 227,
+      "triangles": 452603,
+      "programs": 22,
+      "scale": 1,
+      "gpu": "ANGLE (Intel, Mesa Intel(R) Iris(R) Xe Graphics (TGL GT2), OpenGL ES 3.2)",
+      "timer": true,
+      "three": "183",
+      "visible": "visible",
+      "resolution": [
+        1920,
+        1080
+      ]
+    }
+  ],
+  "views": [
+    {
+      "id": "alpha",
+      "name": "Alpha",
+      "eye": [
+        254.57111735701983,
+        9,
+        110.63326511441657
+      ],
+      "aim": [
+        244.3,
+        9,
+        59.6
+      ]
+    },
+    {
+      "id": "avenue",
+      "name": "Đường 30m",
+      "eye": [
+        -12,
+        4.4,
+        24
+      ],
+      "aim": [
+        112,
+        4.7,
+        24
+      ]
+    },
+    {
+      "id": "sen",
+      "name": "Hồ Sen",
+      "eye": [
+        157,
+        6,
+        12
+      ],
+      "aim": [
+        186,
+        1.5,
+        -49
+      ]
+    },
+    {
+      "id": "dorm",
+      "name": "KTX",
+      "eye": [
+        126,
+        14,
+        145
+      ],
+      "aim": [
+        64,
+        6,
+        135
+      ]
+    },
+    {
+      "id": "topview",
+      "name": "Topview",
+      "overhead": true
+    }
+  ],
+  "errors": []
+}

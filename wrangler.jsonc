@@ -1,0 +1,10 @@
+{
+  // Cloudflare Pages site at fptu-campus-together.pages.dev: dist/ plus functions/play.js.
+  "$schema": "./node_modules/wrangler/config-schema.json",
+  "name": "fptu-campus-together",
+  "pages_build_output_dir": "./dist",
+  "compatibility_date": "2026-12-01",
+  "durable_objects": {
+    "bindings": [{ "name": "CAMPUS", "class_name": "Campus", "script_name": "fptu-campus-game" }]
+  }
+}

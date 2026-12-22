@@ -1,0 +1,32 @@
+{
+  "name": "fptu-campus-together",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22.12"
+  },
+  "scripts": {
+    "dev": "vite --host 0.0.0.0",
+    "server": "node --experimental-strip-types server/index.mjs",
+    "build": "vite build",
+    "deploy": "vite build && wrangler deploy -c worker/wrangler.jsonc && wrangler pages deploy --branch main",
+    "capture": "python3 tools/capture-tour.py",
+    "assets:models": "node tools/blender/build-models.mjs",
+    "test:ground": "node tools/check-ground-slivers.mjs",
+    "test:landscape": "node tools/check-landscape.mjs",
+    "test:e2e": "node tools/check-campus.mjs"
+  },
+  "dependencies": {
+    "three": "^0.183.2",
+    "ws": "^8.19.0"
+  },
+  "devDependencies": {
+    "@gltf-transform/cli": "4.5.1",
+    "@types/three": "^0.183.1",
+    "playwright": "^1.58.2",
+    "typescript": "~5.9.3",
+    "vite": "^7.3.1",
+    "wrangler": "^4.176.0"
+  }
+}

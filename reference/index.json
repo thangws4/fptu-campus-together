@@ -1,0 +1,5324 @@
+{
+  "tourUrl": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/",
+  "sceneXml": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/Tour360data/Tour360.xml",
+  "tourGuideImage": {
+    "file": "FPTMC.gif",
+    "sourceUrl": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/Tour360data/pano/Images/FPTMC.gif"
+  },
+  "xmlSceneCount": 79,
+  "capturedSceneCount": 79,
+  "imageCount": 426,
+  "failures": [],
+  "scenes": [
+    {
+      "name": "Toàn cảnh bên ngoài",
+      "titleVi": "Toàn cảnh bên ngoài",
+      "titleEn": "Exterior panorama",
+      "slug": "toan-canh-ben-ngoai",
+      "sceneId": "pano24",
+      "groupId": "panogroup10",
+      "group": "Tổng quan",
+      "groupEn": "Campus overview",
+      "building": null,
+      "interior": false,
+      "sourceUrl": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/?s=pano24",
+      "location": {
+        "latitude": 21.011366666667,
+        "longitude": 105.52725555556
+      },
+      "files": [
+        "panos/toan-canh-ben-ngoai/front.jpg",
+        "panos/toan-canh-ben-ngoai/right.jpg",
+        "panos/toan-canh-ben-ngoai/back.jpg",
+        "panos/toan-canh-ben-ngoai/left.jpg",
+        "panos/toan-canh-ben-ngoai/down.jpg"
+      ],
+      "views": [
+        {
+          "file": "panos/toan-canh-ben-ngoai/front.jpg",
+          "face": "front",
+          "yawDeg": 0,
+          "pitchDeg": 0,
+          "fovDeg": 90,
+          "tileUrlPattern": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/Tour360data/toancanh1_24/0/0/%v_%u.jpg"
+        },
+        {
+          "file": "panos/toan-canh-ben-ngoai/right.jpg",
+          "face": "right",
+          "yawDeg": 90,
+          "pitchDeg": 0,
+          "fovDeg": 90,
+          "tileUrlPattern": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/Tour360data/toancanh1_24/1/0/%v_%u.jpg"
+        },
+        {
+          "file": "panos/toan-canh-ben-ngoai/back.jpg",
+          "face": "back",
+          "yawDeg": 180,
+          "pitchDeg": 0,
+          "fovDeg": 90,
+          "tileUrlPattern": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/Tour360data/toancanh1_24/2/0/%v_%u.jpg"
+        },
+        {
+          "file": "panos/toan-canh-ben-ngoai/left.jpg",
+          "face": "left",
+          "yawDeg": -90,
+          "pitchDeg": 0,
+          "fovDeg": 90,
+          "tileUrlPattern": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/Tour360data/toancanh1_24/3/0/%v_%u.jpg"
+        },
+        {
+          "file": "panos/toan-canh-ben-ngoai/down.jpg",
+          "face": "down",
+          "yawDeg": 0,
+          "pitchDeg": 90,
+          "fovDeg": 90,
+          "tileUrlPattern": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/Tour360data/toancanh1_24/5/0/%v_%u.jpg"
+        }
+      ]
+    },
+    {
+      "name": "Toàn cảnh từ bên trong",
+      "titleVi": "Toàn cảnh từ bên trong",
+      "titleEn": "Panorama from inside the campus",
+      "slug": "toan-canh-ben-trong",
+      "sceneId": "pano27",
+      "groupId": "panogroup10",
+      "group": "Tổng quan",
+      "groupEn": "Campus overview",
+      "building": null,
+      "interior": false,
+      "sourceUrl": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/?s=pano27",
+      "location": {
+        "latitude": 21.013638888889,
+        "longitude": 105.52450555556
+      },
+      "files": [
+        "panos/toan-canh-ben-trong/front.jpg",
+        "panos/toan-canh-ben-trong/right.jpg",
+        "panos/toan-canh-ben-trong/back.jpg",
+        "panos/toan-canh-ben-trong/left.jpg",
+        "panos/toan-canh-ben-trong/down.jpg"
+      ],
+      "views": [
+        {
+          "file": "panos/toan-canh-ben-trong/front.jpg",
+          "face": "front",
+          "yawDeg": 0,
+          "pitchDeg": 0,
+          "fovDeg": 90,
+          "tileUrlPattern": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/Tour360data/toancanh2_01_27/0/0/%v_%u.jpg"
+        },
+        {
+          "file": "panos/toan-canh-ben-trong/right.jpg",
+          "face": "right",
+          "yawDeg": 90,
+          "pitchDeg": 0,
+          "fovDeg": 90,
+          "tileUrlPattern": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/Tour360data/toancanh2_01_27/1/0/%v_%u.jpg"
+        },
+        {
+          "file": "panos/toan-canh-ben-trong/back.jpg",
+          "face": "back",
+          "yawDeg": 180,
+          "pitchDeg": 0,
+          "fovDeg": 90,
+          "tileUrlPattern": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/Tour360data/toancanh2_01_27/2/0/%v_%u.jpg"
+        },
+        {
+          "file": "panos/toan-canh-ben-trong/left.jpg",
+          "face": "left",
+          "yawDeg": -90,
+          "pitchDeg": 0,
+          "fovDeg": 90,
+          "tileUrlPattern": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/Tour360data/toancanh2_01_27/3/0/%v_%u.jpg"
+        },
+        {
+          "file": "panos/toan-canh-ben-trong/down.jpg",
+          "face": "down",
+          "yawDeg": 0,
+          "pitchDeg": 90,
+          "fovDeg": 90,
+          "tileUrlPattern": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/Tour360data/toancanh2_01_27/5/0/%v_%u.jpg"
+        }
+      ]
+    },
+    {
+      "name": "Topview",
+      "titleVi": "Topview",
+      "titleEn": "Top view",
+      "slug": "topview",
+      "sceneId": "pano28",
+      "groupId": "panogroup10",
+      "group": "Tổng quan",
+      "groupEn": "Campus overview",
+      "building": null,
+      "interior": false,
+      "sourceUrl": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/?s=pano28",
+      "location": {
+        "latitude": 21.013636111111,
+        "longitude": 105.52492222222
+      },
+      "files": [
+        "panos/topview/front.jpg",
+        "panos/topview/right.jpg",
+        "panos/topview/back.jpg",
+        "panos/topview/left.jpg",
+        "panos/topview/down.jpg"
+      ],
+      "views": [
+        {
+          "file": "panos/topview/front.jpg",
+          "face": "front",
+          "yawDeg": 0,
+          "pitchDeg": 0,
+          "fovDeg": 90,
+          "tileUrlPattern": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/Tour360data/topview_03_28/0/0/%v_%u.jpg"
+        },
+        {
+          "file": "panos/topview/right.jpg",
+          "face": "right",
+          "yawDeg": 90,
+          "pitchDeg": 0,
+          "fovDeg": 90,
+          "tileUrlPattern": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/Tour360data/topview_03_28/1/0/%v_%u.jpg"
+        },
+        {
+          "file": "panos/topview/back.jpg",
+          "face": "back",
+          "yawDeg": 180,
+          "pitchDeg": 0,
+          "fovDeg": 90,
+          "tileUrlPattern": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/Tour360data/topview_03_28/2/0/%v_%u.jpg"
+        },
+        {
+          "file": "panos/topview/left.jpg",
+          "face": "left",
+          "yawDeg": -90,
+          "pitchDeg": 0,
+          "fovDeg": 90,
+          "tileUrlPattern": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/Tour360data/topview_03_28/3/0/%v_%u.jpg"
+        },
+        {
+          "file": "panos/topview/down.jpg",
+          "face": "down",
+          "yawDeg": 0,
+          "pitchDeg": 90,
+          "fovDeg": 90,
+          "tileUrlPattern": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/Tour360data/topview_03_28/5/0/%v_%u.jpg"
+        }
+      ]
+    },
+    {
+      "name": "Tượng The Thinker",
+      "titleVi": "Tượng The Thinker",
+      "titleEn": "The Thinker Statue",
+      "slug": "the-thinker",
+      "sceneId": "pano30",
+      "groupId": "panogroup10",
+      "group": "Tổng quan",
+      "groupEn": "Campus overview",
+      "building": null,
+      "interior": false,
+      "sourceUrl": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/?s=pano30",
+      "location": null,
+      "files": [
+        "panos/the-thinker/front.jpg",
+        "panos/the-thinker/right.jpg",
+        "panos/the-thinker/back.jpg",
+        "panos/the-thinker/left.jpg"
+      ],
+      "views": [
+        {
+          "file": "panos/the-thinker/front.jpg",
+          "face": "front",
+          "yawDeg": 0,
+          "pitchDeg": 0,
+          "fovDeg": 90,
+          "tileUrlPattern": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/Tour360data/tuongthinker_30/0/0/%v_%u.jpg"
+        },
+        {
+          "file": "panos/the-thinker/right.jpg",
+          "face": "right",
+          "yawDeg": 90,
+          "pitchDeg": 0,
+          "fovDeg": 90,
+          "tileUrlPattern": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/Tour360data/tuongthinker_30/1/0/%v_%u.jpg"
+        },
+        {
+          "file": "panos/the-thinker/back.jpg",
+          "face": "back",
+          "yawDeg": 180,
+          "pitchDeg": 0,
+          "fovDeg": 90,
+          "tileUrlPattern": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/Tour360data/tuongthinker_30/2/0/%v_%u.jpg"
+        },
+        {
+          "file": "panos/the-thinker/left.jpg",
+          "face": "left",
+          "yawDeg": -90,
+          "pitchDeg": 0,
+          "fovDeg": 90,
+          "tileUrlPattern": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/Tour360data/tuongthinker_30/3/0/%v_%u.jpg"
+        }
+      ]
+    },
+    {
+      "name": "Đường 30m",
+      "titleVi": "Đường 30m",
+      "titleEn": "30-meter road",
+      "slug": "duong-30m-tren-cao",
+      "sceneId": "pano15",
+      "groupId": "panogroup10",
+      "group": "Tổng quan",
+      "groupEn": "Campus overview",
+      "building": null,
+      "interior": false,
+      "sourceUrl": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/?s=pano15",
+      "location": {
+        "latitude": 21.013663888889,
+        "longitude": 105.52451388889
+      },
+      "files": [
+        "panos/duong-30m-tren-cao/front.jpg",
+        "panos/duong-30m-tren-cao/right.jpg",
+        "panos/duong-30m-tren-cao/back.jpg",
+        "panos/duong-30m-tren-cao/left.jpg",
+        "panos/duong-30m-tren-cao/down.jpg"
+      ],
+      "views": [
+        {
+          "file": "panos/duong-30m-tren-cao/front.jpg",
+          "face": "front",
+          "yawDeg": 0,
+          "pitchDeg": 0,
+          "fovDeg": 90,
+          "tileUrlPattern": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/Tour360data/duong30m_15/0/0/%v_%u.jpg"
+        },
+        {
+          "file": "panos/duong-30m-tren-cao/right.jpg",
+          "face": "right",
+          "yawDeg": 90,
+          "pitchDeg": 0,
+          "fovDeg": 90,
+          "tileUrlPattern": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/Tour360data/duong30m_15/1/0/%v_%u.jpg"
+        },
+        {
+          "file": "panos/duong-30m-tren-cao/back.jpg",
+          "face": "back",
+          "yawDeg": 180,
+          "pitchDeg": 0,
+          "fovDeg": 90,
+          "tileUrlPattern": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/Tour360data/duong30m_15/2/0/%v_%u.jpg"
+        },
+        {
+          "file": "panos/duong-30m-tren-cao/left.jpg",
+          "face": "left",
+          "yawDeg": -90,
+          "pitchDeg": 0,
+          "fovDeg": 90,
+          "tileUrlPattern": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/Tour360data/duong30m_15/3/0/%v_%u.jpg"
+        },
+        {
+          "file": "panos/duong-30m-tren-cao/down.jpg",
+          "face": "down",
+          "yawDeg": 0,
+          "pitchDeg": 90,
+          "fovDeg": 90,
+          "tileUrlPattern": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/Tour360data/duong30m_15/5/0/%v_%u.jpg"
+        }
+      ]
+    },
+    {
+      "name": "Đường 30m",
+      "titleVi": "Đường 30m",
+      "titleEn": "30-meter road",
+      "slug": "duong-30m",
+      "sceneId": "pano16",
+      "groupId": "panogroup10",
+      "group": "Tổng quan",
+      "groupEn": "Campus overview",
+      "building": null,
+      "interior": false,
+      "sourceUrl": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/?s=pano16",
+      "location": null,
+      "files": [
+        "panos/duong-30m/front.jpg",
+        "panos/duong-30m/right.jpg",
+        "panos/duong-30m/back.jpg",
+        "panos/duong-30m/left.jpg"
+      ],
+      "views": [
+        {
+          "file": "panos/duong-30m/front.jpg",
+          "face": "front",
+          "yawDeg": 0,
+          "pitchDeg": 0,
+          "fovDeg": 90,
+          "tileUrlPattern": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/Tour360data/duong30m_1_16/0/0/%v_%u.jpg"
+        },
+        {
+          "file": "panos/duong-30m/right.jpg",
+          "face": "right",
+          "yawDeg": 90,
+          "pitchDeg": 0,
+          "fovDeg": 90,
+          "tileUrlPattern": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/Tour360data/duong30m_1_16/1/0/%v_%u.jpg"
+        },
+        {
+          "file": "panos/duong-30m/back.jpg",
+          "face": "back",
+          "yawDeg": 180,
+          "pitchDeg": 0,
+          "fovDeg": 90,
+          "tileUrlPattern": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/Tour360data/duong30m_1_16/2/0/%v_%u.jpg"
+        },
+        {
+          "file": "panos/duong-30m/left.jpg",
+          "face": "left",
+          "yawDeg": -90,
+          "pitchDeg": 0,
+          "fovDeg": 90,
+          "tileUrlPattern": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/Tour360data/duong30m_1_16/3/0/%v_%u.jpg"
+        }
+      ]
+    },
+    {
+      "name": "Cổng soát vé xe",
+      "titleVi": "Cổng soát vé xe",
+      "titleEn": "Vehicle ticket gate",
+      "slug": "cong-chinh",
+      "sceneId": "pano12",
+      "groupId": "panogroup10",
+      "group": "Tổng quan",
+      "groupEn": "Campus overview",
+      "building": null,
+      "interior": false,
+      "sourceUrl": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/?s=pano12",
+      "location": null,
+      "files": [
+        "panos/cong-chinh/front.jpg",
+        "panos/cong-chinh/right.jpg",
+        "panos/cong-chinh/back.jpg",
+        "panos/cong-chinh/left.jpg"
+      ],
+      "views": [
+        {
+          "file": "panos/cong-chinh/front.jpg",
+          "face": "front",
+          "yawDeg": 0,
+          "pitchDeg": 0,
+          "fovDeg": 90,
+          "tileUrlPattern": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/Tour360data/congsoatvexe_12/0/0/%v_%u.jpg"
+        },
+        {
+          "file": "panos/cong-chinh/right.jpg",
+          "face": "right",
+          "yawDeg": 90,
+          "pitchDeg": 0,
+          "fovDeg": 90,
+          "tileUrlPattern": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/Tour360data/congsoatvexe_12/1/0/%v_%u.jpg"
+        },
+        {
+          "file": "panos/cong-chinh/back.jpg",
+          "face": "back",
+          "yawDeg": 180,
+          "pitchDeg": 0,
+          "fovDeg": 90,
+          "tileUrlPattern": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/Tour360data/congsoatvexe_12/2/0/%v_%u.jpg"
+        },
+        {
+          "file": "panos/cong-chinh/left.jpg",
+          "face": "left",
+          "yawDeg": -90,
+          "pitchDeg": 0,
+          "fovDeg": 90,
+          "tileUrlPattern": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/Tour360data/congsoatvexe_12/3/0/%v_%u.jpg"
+        }
+      ]
+    },
+    {
+      "name": "Hồ Sen",
+      "titleVi": "Hồ Sen",
+      "titleEn": "Lotus Lake",
+      "slug": "ho-sen",
+      "sceneId": "pano19",
+      "groupId": "panogroup10",
+      "group": "Tổng quan",
+      "groupEn": "Campus overview",
+      "building": null,
+      "interior": false,
+      "sourceUrl": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/?s=pano19",
+      "location": {
+        "latitude": 21.014088888889,
+        "longitude": 105.52657222222
+      },
+      "files": [
+        "panos/ho-sen/front.jpg",
+        "panos/ho-sen/right.jpg",
+        "panos/ho-sen/back.jpg",
+        "panos/ho-sen/left.jpg"
+      ],
+      "views": [
+        {
+          "file": "panos/ho-sen/front.jpg",
+          "face": "front",
+          "yawDeg": 0,
+          "pitchDeg": 0,
+          "fovDeg": 90,
+          "tileUrlPattern": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/Tour360data/hosen_19/0/0/%v_%u.jpg"
+        },
+        {
+          "file": "panos/ho-sen/right.jpg",
+          "face": "right",
+          "yawDeg": 90,
+          "pitchDeg": 0,
+          "fovDeg": 90,
+          "tileUrlPattern": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/Tour360data/hosen_19/1/0/%v_%u.jpg"
+        },
+        {
+          "file": "panos/ho-sen/back.jpg",
+          "face": "back",
+          "yawDeg": 180,
+          "pitchDeg": 0,
+          "fovDeg": 90,
+          "tileUrlPattern": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/Tour360data/hosen_19/2/0/%v_%u.jpg"
+        },
+        {
+          "file": "panos/ho-sen/left.jpg",
+          "face": "left",
+          "yawDeg": -90,
+          "pitchDeg": 0,
+          "fovDeg": 90,
+          "tileUrlPattern": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/Tour360data/hosen_19/3/0/%v_%u.jpg"
+        }
+      ]
+    },
+    {
+      "name": "Cầu Meta",
+      "titleVi": "Cầu Meta",
+      "titleEn": "Meta Bridge",
+      "slug": "cau-meta",
+      "sceneId": "pano11",
+      "groupId": "panogroup10",
+      "group": "Tổng quan",
+      "groupEn": "Campus overview",
+      "building": null,
+      "interior": false,
+      "sourceUrl": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/?s=pano11",
+      "location": null,
+      "files": [
+        "panos/cau-meta/front.jpg",
+        "panos/cau-meta/right.jpg",
+        "panos/cau-meta/back.jpg",
+        "panos/cau-meta/left.jpg"
+      ],
+      "views": [
+        {
+          "file": "panos/cau-meta/front.jpg",
+          "face": "front",
+          "yawDeg": 0,
+          "pitchDeg": 0,
+          "fovDeg": 90,
+          "tileUrlPattern": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/Tour360data/caumeta_11/0/0/%v_%u.jpg"
+        },
+        {
+          "file": "panos/cau-meta/right.jpg",
+          "face": "right",
+          "yawDeg": 90,
+          "pitchDeg": 0,
+          "fovDeg": 90,
+          "tileUrlPattern": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/Tour360data/caumeta_11/1/0/%v_%u.jpg"
+        },
+        {
+          "file": "panos/cau-meta/back.jpg",
+          "face": "back",
+          "yawDeg": 180,
+          "pitchDeg": 0,
+          "fovDeg": 90,
+          "tileUrlPattern": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/Tour360data/caumeta_11/2/0/%v_%u.jpg"
+        },
+        {
+          "file": "panos/cau-meta/left.jpg",
+          "face": "left",
+          "yawDeg": -90,
+          "pitchDeg": 0,
+          "fovDeg": 90,
+          "tileUrlPattern": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/Tour360data/caumeta_11/3/0/%v_%u.jpg"
+        }
+      ]
+    },
+    {
+      "name": "Tượng Four Wise Monkeys",
+      "titleVi": "Tượng Four Wise Monkeys",
+      "titleEn": "Four Wise Monkeys Statue",
+      "slug": "four-wise-monkeys",
+      "sceneId": "pano18",
+      "groupId": "panogroup10",
+      "group": "Tổng quan",
+      "groupEn": "Campus overview",
+      "building": null,
+      "interior": false,
+      "sourceUrl": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/?s=pano18",
+      "location": null,
+      "files": [
+        "panos/four-wise-monkeys/front.jpg",
+        "panos/four-wise-monkeys/right.jpg",
+        "panos/four-wise-monkeys/back.jpg",
+        "panos/four-wise-monkeys/left.jpg"
+      ],
+      "views": [
+        {
+          "file": "panos/four-wise-monkeys/front.jpg",
+          "face": "front",
+          "yawDeg": 0,
+          "pitchDeg": 0,
+          "fovDeg": 90,
+          "tileUrlPattern": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/Tour360data/fourwisemonkeys_18/0/0/%v_%u.jpg"
+        },
+        {
+          "file": "panos/four-wise-monkeys/right.jpg",
+          "face": "right",
+          "yawDeg": 90,
+          "pitchDeg": 0,
+          "fovDeg": 90,
+          "tileUrlPattern": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/Tour360data/fourwisemonkeys_18/1/0/%v_%u.jpg"
+        },
+        {
+          "file": "panos/four-wise-monkeys/back.jpg",
+          "face": "back",
+          "yawDeg": 180,
+          "pitchDeg": 0,
+          "fovDeg": 90,
+          "tileUrlPattern": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/Tour360data/fourwisemonkeys_18/2/0/%v_%u.jpg"
+        },
+        {
+          "file": "panos/four-wise-monkeys/left.jpg",
+          "face": "left",
+          "yawDeg": -90,
+          "pitchDeg": 0,
+          "fovDeg": 90,
+          "tileUrlPattern": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/Tour360data/fourwisemonkeys_18/3/0/%v_%u.jpg"
+        }
+      ]
+    },
+    {
+      "name": "Vườn Cóc Tiến sĩ",
+      "titleVi": "Vườn Cóc Tiến sĩ",
+      "titleEn": "PhD Toad Garden",
+      "slug": "vuon-coc-tien-si",
+      "sceneId": "pano31",
+      "groupId": "panogroup10",
+      "group": "Tổng quan",
+      "groupEn": "Campus overview",
+      "building": null,
+      "interior": false,
+      "sourceUrl": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/?s=pano31",
+      "location": null,
+      "files": [
+        "panos/vuon-coc-tien-si/front.jpg",
+        "panos/vuon-coc-tien-si/right.jpg",
+        "panos/vuon-coc-tien-si/back.jpg",
+        "panos/vuon-coc-tien-si/left.jpg"
+      ],
+      "views": [
+        {
+          "file": "panos/vuon-coc-tien-si/front.jpg",
+          "face": "front",
+          "yawDeg": 0,
+          "pitchDeg": 0,
+          "fovDeg": 90,
+          "tileUrlPattern": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/Tour360data/vuoncoctiensi_31/0/0/%v_%u.jpg"
+        },
+        {
+          "file": "panos/vuon-coc-tien-si/right.jpg",
+          "face": "right",
+          "yawDeg": 90,
+          "pitchDeg": 0,
+          "fovDeg": 90,
+          "tileUrlPattern": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/Tour360data/vuoncoctiensi_31/1/0/%v_%u.jpg"
+        },
+        {
+          "file": "panos/vuon-coc-tien-si/back.jpg",
+          "face": "back",
+          "yawDeg": 180,
+          "pitchDeg": 0,
+          "fovDeg": 90,
+          "tileUrlPattern": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/Tour360data/vuoncoctiensi_31/2/0/%v_%u.jpg"
+        },
+        {
+          "file": "panos/vuon-coc-tien-si/left.jpg",
+          "face": "left",
+          "yawDeg": -90,
+          "pitchDeg": 0,
+          "fovDeg": 90,
+          "tileUrlPattern": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/Tour360data/vuoncoctiensi_31/3/0/%v_%u.jpg"
+        }
+      ]
+    },
+    {
+      "name": "Tượng Self Made Man",
+      "titleVi": "Tượng Self Made Man",
+      "titleEn": "Self Made Man Statue",
+      "slug": "self-made-man",
+      "sceneId": "pano29",
+      "groupId": "panogroup10",
+      "group": "Tổng quan",
+      "groupEn": "Campus overview",
+      "building": null,
+      "interior": false,
+      "sourceUrl": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/?s=pano29",
+      "location": null,
+      "files": [
+        "panos/self-made-man/front.jpg",
+        "panos/self-made-man/right.jpg",
+        "panos/self-made-man/back.jpg",
+        "panos/self-made-man/left.jpg"
+      ],
+      "views": [
+        {
+          "file": "panos/self-made-man/front.jpg",
+          "face": "front",
+          "yawDeg": 0,
+          "pitchDeg": 0,
+          "fovDeg": 90,
+          "tileUrlPattern": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/Tour360data/tuongselfmademan_29/0/0/%v_%u.jpg"
+        },
+        {
+          "file": "panos/self-made-man/right.jpg",
+          "face": "right",
+          "yawDeg": 90,
+          "pitchDeg": 0,
+          "fovDeg": 90,
+          "tileUrlPattern": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/Tour360data/tuongselfmademan_29/1/0/%v_%u.jpg"
+        },
+        {
+          "file": "panos/self-made-man/back.jpg",
+          "face": "back",
+          "yawDeg": 180,
+          "pitchDeg": 0,
+          "fovDeg": 90,
+          "tileUrlPattern": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/Tour360data/tuongselfmademan_29/2/0/%v_%u.jpg"
+        },
+        {
+          "file": "panos/self-made-man/left.jpg",
+          "face": "left",
+          "yawDeg": -90,
+          "pitchDeg": 0,
+          "fovDeg": 90,
+          "tileUrlPattern": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/Tour360data/tuongselfmademan_29/3/0/%v_%u.jpg"
+        }
+      ]
+    },
+    {
+      "name": "Hồ Thiên Nga",
+      "titleVi": "Hồ Thiên Nga",
+      "titleEn": "Swan Lake",
+      "slug": "ho-thien-nga",
+      "sceneId": "pano22",
+      "groupId": "panogroup10",
+      "group": "Tổng quan",
+      "groupEn": "Campus overview",
+      "building": null,
+      "interior": false,
+      "sourceUrl": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/?s=pano22",
+      "location": {
+        "latitude": 21.013805555556,
+        "longitude": 105.52393333333
+      },
+      "files": [
+        "panos/ho-thien-nga/front.jpg",
+        "panos/ho-thien-nga/right.jpg",
+        "panos/ho-thien-nga/back.jpg",
+        "panos/ho-thien-nga/left.jpg"
+      ],
+      "views": [
+        {
+          "file": "panos/ho-thien-nga/front.jpg",
+          "face": "front",
+          "yawDeg": 0,
+          "pitchDeg": 0,
+          "fovDeg": 90,
+          "tileUrlPattern": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/Tour360data/hothiennga_01_22/0/0/%v_%u.jpg"
+        },
+        {
+          "file": "panos/ho-thien-nga/right.jpg",
+          "face": "right",
+          "yawDeg": 90,
+          "pitchDeg": 0,
+          "fovDeg": 90,
+          "tileUrlPattern": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/Tour360data/hothiennga_01_22/1/0/%v_%u.jpg"
+        },
+        {
+          "file": "panos/ho-thien-nga/back.jpg",
+          "face": "back",
+          "yawDeg": 180,
+          "pitchDeg": 0,
+          "fovDeg": 90,
+          "tileUrlPattern": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/Tour360data/hothiennga_01_22/2/0/%v_%u.jpg"
+        },
+        {
+          "file": "panos/ho-thien-nga/left.jpg",
+          "face": "left",
+          "yawDeg": -90,
+          "pitchDeg": 0,
+          "fovDeg": 90,
+          "tileUrlPattern": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/Tour360data/hothiennga_01_22/3/0/%v_%u.jpg"
+        }
+      ]
+    },
+    {
+      "name": "Đồi Tùng",
+      "titleVi": "Đồi Tùng",
+      "titleEn": "Juniper Hill",
+      "slug": "doi-tung",
+      "sceneId": "pano14",
+      "groupId": "panogroup10",
+      "group": "Tổng quan",
+      "groupEn": "Campus overview",
+      "building": null,
+      "interior": false,
+      "sourceUrl": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/?s=pano14",
+      "location": null,
+      "files": [
+        "panos/doi-tung/front.jpg",
+        "panos/doi-tung/right.jpg",
+        "panos/doi-tung/back.jpg",
+        "panos/doi-tung/left.jpg"
+      ],
+      "views": [
+        {
+          "file": "panos/doi-tung/front.jpg",
+          "face": "front",
+          "yawDeg": 0,
+          "pitchDeg": 0,
+          "fovDeg": 90,
+          "tileUrlPattern": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/Tour360data/doitung_14/0/0/%v_%u.jpg"
+        },
+        {
+          "file": "panos/doi-tung/right.jpg",
+          "face": "right",
+          "yawDeg": 90,
+          "pitchDeg": 0,
+          "fovDeg": 90,
+          "tileUrlPattern": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/Tour360data/doitung_14/1/0/%v_%u.jpg"
+        },
+        {
+          "file": "panos/doi-tung/back.jpg",
+          "face": "back",
+          "yawDeg": 180,
+          "pitchDeg": 0,
+          "fovDeg": 90,
+          "tileUrlPattern": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/Tour360data/doitung_14/2/0/%v_%u.jpg"
+        },
+        {
+          "file": "panos/doi-tung/left.jpg",
+          "face": "left",
+          "yawDeg": -90,
+          "pitchDeg": 0,
+          "fovDeg": 90,
+          "tileUrlPattern": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/Tour360data/doitung_14/3/0/%v_%u.jpg"
+        }
+      ]
+    },
+    {
+      "name": "Đồi Thông",
+      "titleVi": "Đồi Thông",
+      "titleEn": "Pine Hill",
+      "slug": "doi-thong",
+      "sceneId": "pano13",
+      "groupId": "panogroup10",
+      "group": "Tổng quan",
+      "groupEn": "Campus overview",
+      "building": null,
+      "interior": false,
+      "sourceUrl": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/?s=pano13",
+      "location": null,
+      "files": [
+        "panos/doi-thong/front.jpg",
+        "panos/doi-thong/right.jpg",
+        "panos/doi-thong/back.jpg",
+        "panos/doi-thong/left.jpg"
+      ],
+      "views": [
+        {
+          "file": "panos/doi-thong/front.jpg",
+          "face": "front",
+          "yawDeg": 0,
+          "pitchDeg": 0,
+          "fovDeg": 90,
+          "tileUrlPattern": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/Tour360data/doithong_13/0/0/%v_%u.jpg"
+        },
+        {
+          "file": "panos/doi-thong/right.jpg",
+          "face": "right",
+          "yawDeg": 90,
+          "pitchDeg": 0,
+          "fovDeg": 90,
+          "tileUrlPattern": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/Tour360data/doithong_13/1/0/%v_%u.jpg"
+        },
+        {
+          "file": "panos/doi-thong/back.jpg",
+          "face": "back",
+          "yawDeg": 180,
+          "pitchDeg": 0,
+          "fovDeg": 90,
+          "tileUrlPattern": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/Tour360data/doithong_13/2/0/%v_%u.jpg"
+        },
+        {
+          "file": "panos/doi-thong/left.jpg",
+          "face": "left",
+          "yawDeg": -90,
+          "pitchDeg": 0,
+          "fovDeg": 90,
+          "tileUrlPattern": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/Tour360data/doithong_13/3/0/%v_%u.jpg"
+        }
+      ]
+    },
+    {
+      "name": "Hồ Súng",
+      "titleVi": "Hồ Súng",
+      "titleEn": "Water Lily Lake",
+      "slug": "ho-sung",
+      "sceneId": "pano21",
+      "groupId": "panogroup10",
+      "group": "Tổng quan",
+      "groupEn": "Campus overview",
+      "building": null,
+      "interior": false,
+      "sourceUrl": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/?s=pano21",
+      "location": {
+        "latitude": 21.012730555556,
+        "longitude": 105.52453888889
+      },
+      "files": [
+        "panos/ho-sung/front.jpg",
+        "panos/ho-sung/right.jpg",
+        "panos/ho-sung/back.jpg",
+        "panos/ho-sung/left.jpg"
+      ],
+      "views": [
+        {
+          "file": "panos/ho-sung/front.jpg",
+          "face": "front",
+          "yawDeg": 0,
+          "pitchDeg": 0,
+          "fovDeg": 90,
+          "tileUrlPattern": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/Tour360data/hosung_21/0/0/%v_%u.jpg"
+        },
+        {
+          "file": "panos/ho-sung/right.jpg",
+          "face": "right",
+          "yawDeg": 90,
+          "pitchDeg": 0,
+          "fovDeg": 90,
+          "tileUrlPattern": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/Tour360data/hosung_21/1/0/%v_%u.jpg"
+        },
+        {
+          "file": "panos/ho-sung/back.jpg",
+          "face": "back",
+          "yawDeg": 180,
+          "pitchDeg": 0,
+          "fovDeg": 90,
+          "tileUrlPattern": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/Tour360data/hosung_21/2/0/%v_%u.jpg"
+        },
+        {
+          "file": "panos/ho-sung/left.jpg",
+          "face": "left",
+          "yawDeg": -90,
+          "pitchDeg": 0,
+          "fovDeg": 90,
+          "tileUrlPattern": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/Tour360data/hosung_21/3/0/%v_%u.jpg"
+        }
+      ]
+    },
+    {
+      "name": "Rừng Trúc",
+      "titleVi": "Rừng Trúc",
+      "titleEn": "Bamboo Grove",
+      "slug": "rung-truc",
+      "sceneId": "pano23",
+      "groupId": "panogroup10",
+      "group": "Tổng quan",
+      "groupEn": "Campus overview",
+      "building": null,
+      "interior": false,
+      "sourceUrl": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/?s=pano23",
+      "location": null,
+      "files": [
+        "panos/rung-truc/front.jpg",
+        "panos/rung-truc/right.jpg",
+        "panos/rung-truc/back.jpg",
+        "panos/rung-truc/left.jpg"
+      ],
+      "views": [
+        {
+          "file": "panos/rung-truc/front.jpg",
+          "face": "front",
+          "yawDeg": 0,
+          "pitchDeg": 0,
+          "fovDeg": 90,
+          "tileUrlPattern": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/Tour360data/rungtruc_23/0/0/%v_%u.jpg"
+        },
+        {
+          "file": "panos/rung-truc/right.jpg",
+          "face": "right",
+          "yawDeg": 90,
+          "pitchDeg": 0,
+          "fovDeg": 90,
+          "tileUrlPattern": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/Tour360data/rungtruc_23/1/0/%v_%u.jpg"
+        },
+        {
+          "file": "panos/rung-truc/back.jpg",
+          "face": "back",
+          "yawDeg": 180,
+          "pitchDeg": 0,
+          "fovDeg": 90,
+          "tileUrlPattern": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/Tour360data/rungtruc_23/2/0/%v_%u.jpg"
+        },
+        {
+          "file": "panos/rung-truc/left.jpg",
+          "face": "left",
+          "yawDeg": -90,
+          "pitchDeg": 0,
+          "fovDeg": 90,
+          "tileUrlPattern": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/Tour360data/rungtruc_23/3/0/%v_%u.jpg"
+        }
+      ]
+    },
+    {
+      "name": "Trước tòa nhà Alpha",
+      "titleVi": "Trước tòa nhà Alpha",
+      "titleEn": "Outside Alpha Building",
+      "slug": "alpha",
+      "sceneId": "pano50",
+      "groupId": "panogroup32",
+      "group": "Tòa Alpha",
+      "groupEn": "Alpha Building",
+      "building": "Alpha",
+      "interior": false,
+      "sourceUrl": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/?s=pano50",
+      "location": {
+        "latitude": 21.012872222222,
+        "longitude": 105.52784166667
+      },
+      "files": [
+        "panos/alpha/front.jpg",
+        "panos/alpha/right.jpg",
+        "panos/alpha/back.jpg",
+        "panos/alpha/left.jpg"
+      ],
+      "views": [
+        {
+          "file": "panos/alpha/front.jpg",
+          "face": "front",
+          "yawDeg": 0,
+          "pitchDeg": 0,
+          "fovDeg": 90,
+          "tileUrlPattern": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/Tour360data/toaalpha_50/0/0/%v_%u.jpg"
+        },
+        {
+          "file": "panos/alpha/right.jpg",
+          "face": "right",
+          "yawDeg": 90,
+          "pitchDeg": 0,
+          "fovDeg": 90,
+          "tileUrlPattern": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/Tour360data/toaalpha_50/1/0/%v_%u.jpg"
+        },
+        {
+          "file": "panos/alpha/back.jpg",
+          "face": "back",
+          "yawDeg": 180,
+          "pitchDeg": 0,
+          "fovDeg": 90,
+          "tileUrlPattern": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/Tour360data/toaalpha_50/2/0/%v_%u.jpg"
+        },
+        {
+          "file": "panos/alpha/left.jpg",
+          "face": "left",
+          "yawDeg": -90,
+          "pitchDeg": 0,
+          "fovDeg": 90,
+          "tileUrlPattern": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/Tour360data/toaalpha_50/3/0/%v_%u.jpg"
+        }
+      ]
+    },
+    {
+      "name": "Sảnh Penrose",
+      "titleVi": "Sảnh Penrose",
+      "titleEn": "Penrose Lobby",
+      "slug": "alpha-sanh-penrose",
+      "sceneId": "pano48",
+      "groupId": "panogroup32",
+      "group": "Tòa Alpha",
+      "groupEn": "Alpha Building",
+      "building": "Alpha",
+      "interior": true,
+      "sourceUrl": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/?s=pano48",
+      "location": null,
+      "files": [
+        "panos/alpha-sanh-penrose/front.jpg",
+        "panos/alpha-sanh-penrose/right.jpg",
+        "panos/alpha-sanh-penrose/back.jpg",
+        "panos/alpha-sanh-penrose/left.jpg",
+        "panos/alpha-sanh-penrose/up.jpg",
+        "panos/alpha-sanh-penrose/down.jpg"
+      ],
+      "views": [
+        {
+          "file": "panos/alpha-sanh-penrose/front.jpg",
+          "face": "front",
+          "yawDeg": 0,
+          "pitchDeg": 0,
+          "fovDeg": 90,
+          "tileUrlPattern": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/Tour360data/sanhpenrose_48/0/0/%v_%u.jpg"
+        },
+        {
+          "file": "panos/alpha-sanh-penrose/right.jpg",
+          "face": "right",
+          "yawDeg": 90,
+          "pitchDeg": 0,
+          "fovDeg": 90,
+          "tileUrlPattern": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/Tour360data/sanhpenrose_48/1/0/%v_%u.jpg"
+        },
+        {
+          "file": "panos/alpha-sanh-penrose/back.jpg",
+          "face": "back",
+          "yawDeg": 180,
+          "pitchDeg": 0,
+          "fovDeg": 90,
+          "tileUrlPattern": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/Tour360data/sanhpenrose_48/2/0/%v_%u.jpg"
+        },
+        {
+          "file": "panos/alpha-sanh-penrose/left.jpg",
+          "face": "left",
+          "yawDeg": -90,
+          "pitchDeg": 0,
+          "fovDeg": 90,
+          "tileUrlPattern": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/Tour360data/sanhpenrose_48/3/0/%v_%u.jpg"
+        },
+        {
+          "file": "panos/alpha-sanh-penrose/up.jpg",
+          "face": "up",
+          "yawDeg": 0,
+          "pitchDeg": -90,
+          "fovDeg": 90,
+          "tileUrlPattern": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/Tour360data/sanhpenrose_48/4/0/%v_%u.jpg"
+        },
+        {
+          "file": "panos/alpha-sanh-penrose/down.jpg",
+          "face": "down",
+          "yawDeg": 0,
+          "pitchDeg": 90,
+          "fovDeg": 90,
+          "tileUrlPattern": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/Tour360data/sanhpenrose_48/5/0/%v_%u.jpg"
+        }
+      ]
+    },
+    {
+      "name": "Phòng tuyển sinh",
+      "titleVi": "Phòng tuyển sinh",
+      "titleEn": "Admissions Office",
+      "slug": "alpha-phong-tuyen-sinh",
+      "sceneId": "pano47",
+      "groupId": "panogroup32",
+      "group": "Tòa Alpha",
+      "groupEn": "Alpha Building",
+      "building": "Alpha",
+      "interior": true,
+      "sourceUrl": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/?s=pano47",
+      "location": null,
+      "files": [
+        "panos/alpha-phong-tuyen-sinh/front.jpg",
+        "panos/alpha-phong-tuyen-sinh/right.jpg",
+        "panos/alpha-phong-tuyen-sinh/back.jpg",
+        "panos/alpha-phong-tuyen-sinh/left.jpg",
+        "panos/alpha-phong-tuyen-sinh/up.jpg",
+        "panos/alpha-phong-tuyen-sinh/down.jpg"
+      ],
+      "views": [
+        {
+          "file": "panos/alpha-phong-tuyen-sinh/front.jpg",
+          "face": "front",
+          "yawDeg": 0,
+          "pitchDeg": 0,
+          "fovDeg": 90,
+          "tileUrlPattern": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/Tour360data/phongtuyensinh_47/0/0/%v_%u.jpg"
+        },
+        {
+          "file": "panos/alpha-phong-tuyen-sinh/right.jpg",
+          "face": "right",
+          "yawDeg": 90,
+          "pitchDeg": 0,
+          "fovDeg": 90,
+          "tileUrlPattern": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/Tour360data/phongtuyensinh_47/1/0/%v_%u.jpg"
+        },
+        {
+          "file": "panos/alpha-phong-tuyen-sinh/back.jpg",
+          "face": "back",
+          "yawDeg": 180,
+          "pitchDeg": 0,
+          "fovDeg": 90,
+          "tileUrlPattern": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/Tour360data/phongtuyensinh_47/2/0/%v_%u.jpg"
+        },
+        {
+          "file": "panos/alpha-phong-tuyen-sinh/left.jpg",
+          "face": "left",
+          "yawDeg": -90,
+          "pitchDeg": 0,
+          "fovDeg": 90,
+          "tileUrlPattern": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/Tour360data/phongtuyensinh_47/3/0/%v_%u.jpg"
+        },
+        {
+          "file": "panos/alpha-phong-tuyen-sinh/up.jpg",
+          "face": "up",
+          "yawDeg": 0,
+          "pitchDeg": -90,
+          "fovDeg": 90,
+          "tileUrlPattern": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/Tour360data/phongtuyensinh_47/4/0/%v_%u.jpg"
+        },
+        {
+          "file": "panos/alpha-phong-tuyen-sinh/down.jpg",
+          "face": "down",
+          "yawDeg": 0,
+          "pitchDeg": 90,
+          "fovDeg": 90,
+          "tileUrlPattern": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/Tour360data/phongtuyensinh_47/5/0/%v_%u.jpg"
+        }
+      ]
+    },
+    {
+      "name": "Phòng dịch vụ sinh viên",
+      "titleVi": "Phòng dịch vụ sinh viên",
+      "titleEn": "Student Services Office",
+      "slug": "alpha-phong-dich-vu-sinh-vien",
+      "sceneId": "pano34",
+      "groupId": "panogroup32",
+      "group": "Tòa Alpha",
+      "groupEn": "Alpha Building",
+      "building": "Alpha",
+      "interior": true,
+      "sourceUrl": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/?s=pano34",
+      "location": null,
+      "files": [
+        "panos/alpha-phong-dich-vu-sinh-vien/front.jpg",
+        "panos/alpha-phong-dich-vu-sinh-vien/right.jpg",
+        "panos/alpha-phong-dich-vu-sinh-vien/back.jpg",
+        "panos/alpha-phong-dich-vu-sinh-vien/left.jpg",
+        "panos/alpha-phong-dich-vu-sinh-vien/up.jpg",
+        "panos/alpha-phong-dich-vu-sinh-vien/down.jpg"
+      ],
+      "views": [
+        {
+          "file": "panos/alpha-phong-dich-vu-sinh-vien/front.jpg",
+          "face": "front",
+          "yawDeg": 0,
+          "pitchDeg": 0,
+          "fovDeg": 90,
+          "tileUrlPattern": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/Tour360data/phongdichvusv_34/0/0/%v_%u.jpg"
+        },
+        {
+          "file": "panos/alpha-phong-dich-vu-sinh-vien/right.jpg",
+          "face": "right",
+          "yawDeg": 90,
+          "pitchDeg": 0,
+          "fovDeg": 90,
+          "tileUrlPattern": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/Tour360data/phongdichvusv_34/1/0/%v_%u.jpg"
+        },
+        {
+          "file": "panos/alpha-phong-dich-vu-sinh-vien/back.jpg",
+          "face": "back",
+          "yawDeg": 180,
+          "pitchDeg": 0,
+          "fovDeg": 90,
+          "tileUrlPattern": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/Tour360data/phongdichvusv_34/2/0/%v_%u.jpg"
+        },
+        {
+          "file": "panos/alpha-phong-dich-vu-sinh-vien/left.jpg",
+          "face": "left",
+          "yawDeg": -90,
+          "pitchDeg": 0,
+          "fovDeg": 90,
+          "tileUrlPattern": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/Tour360data/phongdichvusv_34/3/0/%v_%u.jpg"
+        },
+        {
+          "file": "panos/alpha-phong-dich-vu-sinh-vien/up.jpg",
+          "face": "up",
+          "yawDeg": 0,
+          "pitchDeg": -90,
+          "fovDeg": 90,
+          "tileUrlPattern": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/Tour360data/phongdichvusv_34/4/0/%v_%u.jpg"
+        },
+        {
+          "file": "panos/alpha-phong-dich-vu-sinh-vien/down.jpg",
+          "face": "down",
+          "yawDeg": 0,
+          "pitchDeg": 90,
+          "fovDeg": 90,
+          "tileUrlPattern": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/Tour360data/phongdichvusv_34/5/0/%v_%u.jpg"
+        }
+      ]
+    },
+    {
+      "name": "Phòng tâm lý",
+      "titleVi": "Phòng tâm lý",
+      "titleEn": "Counseling Room",
+      "slug": "alpha-phong-tam-ly",
+      "sceneId": "pano42",
+      "groupId": "panogroup32",
+      "group": "Tòa Alpha",
+      "groupEn": "Alpha Building",
+      "building": "Alpha",
+      "interior": true,
+      "sourceUrl": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/?s=pano42",
+      "location": null,
+      "files": [
+        "panos/alpha-phong-tam-ly/front.jpg",
+        "panos/alpha-phong-tam-ly/right.jpg",
+        "panos/alpha-phong-tam-ly/back.jpg",
+        "panos/alpha-phong-tam-ly/left.jpg",
+        "panos/alpha-phong-tam-ly/up.jpg",
+        "panos/alpha-phong-tam-ly/down.jpg"
+      ],
+      "views": [
+        {
+          "file": "panos/alpha-phong-tam-ly/front.jpg",
+          "face": "front",
+          "yawDeg": 0,
+          "pitchDeg": 0,
+          "fovDeg": 90,
+          "tileUrlPattern": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/Tour360data/phongtamly_42/0/0/%v_%u.jpg"
+        },
+        {
+          "file": "panos/alpha-phong-tam-ly/right.jpg",
+          "face": "right",
+          "yawDeg": 90,
+          "pitchDeg": 0,
+          "fovDeg": 90,
+          "tileUrlPattern": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/Tour360data/phongtamly_42/1/0/%v_%u.jpg"
+        },
+        {
+          "file": "panos/alpha-phong-tam-ly/back.jpg",
+          "face": "back",
+          "yawDeg": 180,
+          "pitchDeg": 0,
+          "fovDeg": 90,
+          "tileUrlPattern": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/Tour360data/phongtamly_42/2/0/%v_%u.jpg"
+        },
+        {
+          "file": "panos/alpha-phong-tam-ly/left.jpg",
+          "face": "left",
+          "yawDeg": -90,
+          "pitchDeg": 0,
+          "fovDeg": 90,
+          "tileUrlPattern": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/Tour360data/phongtamly_42/3/0/%v_%u.jpg"
+        },
+        {
+          "file": "panos/alpha-phong-tam-ly/up.jpg",
+          "face": "up",
+          "yawDeg": 0,
+          "pitchDeg": -90,
+          "fovDeg": 90,
+          "tileUrlPattern": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/Tour360data/phongtamly_42/4/0/%v_%u.jpg"
+        },
+        {
+          "file": "panos/alpha-phong-tam-ly/down.jpg",
+          "face": "down",
+          "yawDeg": 0,
+          "pitchDeg": 90,
+          "fovDeg": 90,
+          "tileUrlPattern": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/Tour360data/phongtamly_42/5/0/%v_%u.jpg"
+        }
+      ]
+    },
+    {
+      "name": "Khu trưng bày linh vật",
+      "titleVi": "Khu trưng bày linh vật",
+      "titleEn": "Mascot Exhibition",
+      "slug": "alpha-khu-trung-bay-linh-vat",
+      "sceneId": "pano33",
+      "groupId": "panogroup32",
+      "group": "Tòa Alpha",
+      "groupEn": "Alpha Building",
+      "building": "Alpha",
+      "interior": true,
+      "sourceUrl": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/?s=pano33",
+      "location": null,
+      "files": [
+        "panos/alpha-khu-trung-bay-linh-vat/front.jpg",
+        "panos/alpha-khu-trung-bay-linh-vat/right.jpg",
+        "panos/alpha-khu-trung-bay-linh-vat/back.jpg",
+        "panos/alpha-khu-trung-bay-linh-vat/left.jpg",
+        "panos/alpha-khu-trung-bay-linh-vat/up.jpg",
+        "panos/alpha-khu-trung-bay-linh-vat/down.jpg"
+      ],
+      "views": [
+        {
+          "file": "panos/alpha-khu-trung-bay-linh-vat/front.jpg",
+          "face": "front",
+          "yawDeg": 0,
+          "pitchDeg": 0,
+          "fovDeg": 90,
+          "tileUrlPattern": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/Tour360data/khutrungbaylinhvat_33/0/0/%v_%u.jpg"
+        },
+        {
+          "file": "panos/alpha-khu-trung-bay-linh-vat/right.jpg",
+          "face": "right",
+          "yawDeg": 90,
+          "pitchDeg": 0,
+          "fovDeg": 90,
+          "tileUrlPattern": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/Tour360data/khutrungbaylinhvat_33/1/0/%v_%u.jpg"
+        },
+        {
+          "file": "panos/alpha-khu-trung-bay-linh-vat/back.jpg",
+          "face": "back",
+          "yawDeg": 180,
+          "pitchDeg": 0,
+          "fovDeg": 90,
+          "tileUrlPattern": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/Tour360data/khutrungbaylinhvat_33/2/0/%v_%u.jpg"
+        },
+        {
+          "file": "panos/alpha-khu-trung-bay-linh-vat/left.jpg",
+          "face": "left",
+          "yawDeg": -90,
+          "pitchDeg": 0,
+          "fovDeg": 90,
+          "tileUrlPattern": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/Tour360data/khutrungbaylinhvat_33/3/0/%v_%u.jpg"
+        },
+        {
+          "file": "panos/alpha-khu-trung-bay-linh-vat/up.jpg",
+          "face": "up",
+          "yawDeg": 0,
+          "pitchDeg": -90,
+          "fovDeg": 90,
+          "tileUrlPattern": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/Tour360data/khutrungbaylinhvat_33/4/0/%v_%u.jpg"
+        },
+        {
+          "file": "panos/alpha-khu-trung-bay-linh-vat/down.jpg",
+          "face": "down",
+          "yawDeg": 0,
+          "pitchDeg": 90,
+          "fovDeg": 90,
+          "tileUrlPattern": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/Tour360data/khutrungbaylinhvat_33/5/0/%v_%u.jpg"
+        }
+      ]
+    },
+    {
+      "name": "Bảo tàng - Phòng truyền thống",
+      "titleVi": "Bảo tàng - Phòng truyền thống",
+      "titleEn": "Museum and Heritage Room",
+      "slug": "alpha-bao-tang-phong-truyen-thong",
+      "sceneId": "pano46",
+      "groupId": "panogroup32",
+      "group": "Tòa Alpha",
+      "groupEn": "Alpha Building",
+      "building": "Alpha",
+      "interior": true,
+      "sourceUrl": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/?s=pano46",
+      "location": null,
+      "files": [
+        "panos/alpha-bao-tang-phong-truyen-thong/front.jpg",
+        "panos/alpha-bao-tang-phong-truyen-thong/right.jpg",
+        "panos/alpha-bao-tang-phong-truyen-thong/back.jpg",
+        "panos/alpha-bao-tang-phong-truyen-thong/left.jpg",
+        "panos/alpha-bao-tang-phong-truyen-thong/up.jpg",
+        "panos/alpha-bao-tang-phong-truyen-thong/down.jpg"
+      ],
+      "views": [
+        {
+          "file": "panos/alpha-bao-tang-phong-truyen-thong/front.jpg",
+          "face": "front",
+          "yawDeg": 0,
+          "pitchDeg": 0,
+          "fovDeg": 90,
+          "tileUrlPattern": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/Tour360data/phongtruyenthong_02_46/0/0/%v_%u.jpg"
+        },
+        {
+          "file": "panos/alpha-bao-tang-phong-truyen-thong/right.jpg",
+          "face": "right",
+          "yawDeg": 90,
+          "pitchDeg": 0,
+          "fovDeg": 90,
+          "tileUrlPattern": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/Tour360data/phongtruyenthong_02_46/1/0/%v_%u.jpg"
+        },
+        {
+          "file": "panos/alpha-bao-tang-phong-truyen-thong/back.jpg",
+          "face": "back",
+          "yawDeg": 180,
+          "pitchDeg": 0,
+          "fovDeg": 90,
+          "tileUrlPattern": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/Tour360data/phongtruyenthong_02_46/2/0/%v_%u.jpg"
+        },
+        {
+          "file": "panos/alpha-bao-tang-phong-truyen-thong/left.jpg",
+          "face": "left",
+          "yawDeg": -90,
+          "pitchDeg": 0,
+          "fovDeg": 90,
+          "tileUrlPattern": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/Tour360data/phongtruyenthong_02_46/3/0/%v_%u.jpg"
+        },
+        {
+          "file": "panos/alpha-bao-tang-phong-truyen-thong/up.jpg",
+          "face": "up",
+          "yawDeg": 0,
+          "pitchDeg": -90,
+          "fovDeg": 90,
+          "tileUrlPattern": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/Tour360data/phongtruyenthong_02_46/4/0/%v_%u.jpg"
+        },
+        {
+          "file": "panos/alpha-bao-tang-phong-truyen-thong/down.jpg",
+          "face": "down",
+          "yawDeg": 0,
+          "pitchDeg": 90,
+          "fovDeg": 90,
+          "tileUrlPattern": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/Tour360data/phongtruyenthong_02_46/5/0/%v_%u.jpg"
+        }
+      ]
+    },
+    {
+      "name": "Bảo tàng - Phòng truyền thống",
+      "titleVi": "Bảo tàng - Phòng truyền thống",
+      "titleEn": "Museum and Heritage Room",
+      "slug": "alpha-bao-tang-phong-truyen-thong-pano45",
+      "sceneId": "pano45",
+      "groupId": "panogroup32",
+      "group": "Tòa Alpha",
+      "groupEn": "Alpha Building",
+      "building": "Alpha",
+      "interior": true,
+      "sourceUrl": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/?s=pano45",
+      "location": null,
+      "files": [
+        "panos/alpha-bao-tang-phong-truyen-thong-pano45/front.jpg",
+        "panos/alpha-bao-tang-phong-truyen-thong-pano45/right.jpg",
+        "panos/alpha-bao-tang-phong-truyen-thong-pano45/back.jpg",
+        "panos/alpha-bao-tang-phong-truyen-thong-pano45/left.jpg",
+        "panos/alpha-bao-tang-phong-truyen-thong-pano45/up.jpg",
+        "panos/alpha-bao-tang-phong-truyen-thong-pano45/down.jpg"
+      ],
+      "views": [
+        {
+          "file": "panos/alpha-bao-tang-phong-truyen-thong-pano45/front.jpg",
+          "face": "front",
+          "yawDeg": 0,
+          "pitchDeg": 0,
+          "fovDeg": 90,
+          "tileUrlPattern": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/Tour360data/phongtruyenthong_01_45/0/0/%v_%u.jpg"
+        },
+        {
+          "file": "panos/alpha-bao-tang-phong-truyen-thong-pano45/right.jpg",
+          "face": "right",
+          "yawDeg": 90,
+          "pitchDeg": 0,
+          "fovDeg": 90,
+          "tileUrlPattern": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/Tour360data/phongtruyenthong_01_45/1/0/%v_%u.jpg"
+        },
+        {
+          "file": "panos/alpha-bao-tang-phong-truyen-thong-pano45/back.jpg",
+          "face": "back",
+          "yawDeg": 180,
+          "pitchDeg": 0,
+          "fovDeg": 90,
+          "tileUrlPattern": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/Tour360data/phongtruyenthong_01_45/2/0/%v_%u.jpg"
+        },
+        {
+          "file": "panos/alpha-bao-tang-phong-truyen-thong-pano45/left.jpg",
+          "face": "left",
+          "yawDeg": -90,
+          "pitchDeg": 0,
+          "fovDeg": 90,
+          "tileUrlPattern": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/Tour360data/phongtruyenthong_01_45/3/0/%v_%u.jpg"
+        },
+        {
+          "file": "panos/alpha-bao-tang-phong-truyen-thong-pano45/up.jpg",
+          "face": "up",
+          "yawDeg": 0,
+          "pitchDeg": -90,
+          "fovDeg": 90,
+          "tileUrlPattern": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/Tour360data/phongtruyenthong_01_45/4/0/%v_%u.jpg"
+        },
+        {
+          "file": "panos/alpha-bao-tang-phong-truyen-thong-pano45/down.jpg",
+          "face": "down",
+          "yawDeg": 0,
+          "pitchDeg": 90,
+          "fovDeg": 90,
+          "tileUrlPattern": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/Tour360data/phongtruyenthong_01_45/5/0/%v_%u.jpg"
+        }
+      ]
+    },
+    {
+      "name": "Phòng họp lớn",
+      "titleVi": "Phòng họp lớn",
+      "titleEn": "Large Meeting Room",
+      "slug": "alpha-phong-hop-lon",
+      "sceneId": "pano38",
+      "groupId": "panogroup32",
+      "group": "Tòa Alpha",
+      "groupEn": "Alpha Building",
+      "building": "Alpha",
+      "interior": true,
+      "sourceUrl": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/?s=pano38",
+      "location": null,
+      "files": [
+        "panos/alpha-phong-hop-lon/front.jpg",
+        "panos/alpha-phong-hop-lon/right.jpg",
+        "panos/alpha-phong-hop-lon/back.jpg",
+        "panos/alpha-phong-hop-lon/left.jpg",
+        "panos/alpha-phong-hop-lon/up.jpg",
+        "panos/alpha-phong-hop-lon/down.jpg"
+      ],
+      "views": [
+        {
+          "file": "panos/alpha-phong-hop-lon/front.jpg",
+          "face": "front",
+          "yawDeg": 0,
+          "pitchDeg": 0,
+          "fovDeg": 90,
+          "tileUrlPattern": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/Tour360data/phonghoplon_38/0/0/%v_%u.jpg"
+        },
+        {
+          "file": "panos/alpha-phong-hop-lon/right.jpg",
+          "face": "right",
+          "yawDeg": 90,
+          "pitchDeg": 0,
+          "fovDeg": 90,
+          "tileUrlPattern": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/Tour360data/phonghoplon_38/1/0/%v_%u.jpg"
+        },
+        {
+          "file": "panos/alpha-phong-hop-lon/back.jpg",
+          "face": "back",
+          "yawDeg": 180,
+          "pitchDeg": 0,
+          "fovDeg": 90,
+          "tileUrlPattern": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/Tour360data/phonghoplon_38/2/0/%v_%u.jpg"
+        },
+        {
+          "file": "panos/alpha-phong-hop-lon/left.jpg",
+          "face": "left",
+          "yawDeg": -90,
+          "pitchDeg": 0,
+          "fovDeg": 90,
+          "tileUrlPattern": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/Tour360data/phonghoplon_38/3/0/%v_%u.jpg"
+        },
+        {
+          "file": "panos/alpha-phong-hop-lon/up.jpg",
+          "face": "up",
+          "yawDeg": 0,
+          "pitchDeg": -90,
+          "fovDeg": 90,
+          "tileUrlPattern": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/Tour360data/phonghoplon_38/4/0/%v_%u.jpg"
+        },
+        {
+          "file": "panos/alpha-phong-hop-lon/down.jpg",
+          "face": "down",
+          "yawDeg": 0,
+          "pitchDeg": 90,
+          "fovDeg": 90,
+          "tileUrlPattern": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/Tour360data/phonghoplon_38/5/0/%v_%u.jpg"
+        }
+      ]
+    },
+    {
+      "name": "Phòng học giật cấp",
+      "titleVi": "Phòng học giật cấp",
+      "titleEn": "Tiered Classroom",
+      "slug": "alpha-phong-hoc-giat-cap",
+      "sceneId": "pano37",
+      "groupId": "panogroup32",
+      "group": "Tòa Alpha",
+      "groupEn": "Alpha Building",
+      "building": "Alpha",
+      "interior": true,
+      "sourceUrl": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/?s=pano37",
+      "location": null,
+      "files": [
+        "panos/alpha-phong-hoc-giat-cap/front.jpg",
+        "panos/alpha-phong-hoc-giat-cap/right.jpg",
+        "panos/alpha-phong-hoc-giat-cap/back.jpg",
+        "panos/alpha-phong-hoc-giat-cap/left.jpg",
+        "panos/alpha-phong-hoc-giat-cap/up.jpg",
+        "panos/alpha-phong-hoc-giat-cap/down.jpg"
+      ],
+      "views": [
+        {
+          "file": "panos/alpha-phong-hoc-giat-cap/front.jpg",
+          "face": "front",
+          "yawDeg": 0,
+          "pitchDeg": 0,
+          "fovDeg": 90,
+          "tileUrlPattern": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/Tour360data/phonghocgiatcap_37/0/0/%v_%u.jpg"
+        },
+        {
+          "file": "panos/alpha-phong-hoc-giat-cap/right.jpg",
+          "face": "right",
+          "yawDeg": 90,
+          "pitchDeg": 0,
+          "fovDeg": 90,
+          "tileUrlPattern": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/Tour360data/phonghocgiatcap_37/1/0/%v_%u.jpg"
+        },
+        {
+          "file": "panos/alpha-phong-hoc-giat-cap/back.jpg",
+          "face": "back",
+          "yawDeg": 180,
+          "pitchDeg": 0,
+          "fovDeg": 90,
+          "tileUrlPattern": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/Tour360data/phonghocgiatcap_37/2/0/%v_%u.jpg"
+        },
+        {
+          "file": "panos/alpha-phong-hoc-giat-cap/left.jpg",
+          "face": "left",
+          "yawDeg": -90,
+          "pitchDeg": 0,
+          "fovDeg": 90,
+          "tileUrlPattern": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/Tour360data/phonghocgiatcap_37/3/0/%v_%u.jpg"
+        },
+        {
+          "file": "panos/alpha-phong-hoc-giat-cap/up.jpg",
+          "face": "up",
+          "yawDeg": 0,
+          "pitchDeg": -90,
+          "fovDeg": 90,
+          "tileUrlPattern": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/Tour360data/phonghocgiatcap_37/4/0/%v_%u.jpg"
+        },
+        {
+          "file": "panos/alpha-phong-hoc-giat-cap/down.jpg",
+          "face": "down",
+          "yawDeg": 0,
+          "pitchDeg": 90,
+          "fovDeg": 90,
+          "tileUrlPattern": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/Tour360data/phonghocgiatcap_37/5/0/%v_%u.jpg"
+        }
+      ]
+    },
+    {
+      "name": "Phòng học điển hình 30 chỗ",
+      "titleVi": "Phòng học điển hình 30 chỗ",
+      "titleEn": "Typical 30-seat Classroom",
+      "slug": "alpha-phong-hoc-dien-hinh-30-cho",
+      "sceneId": "pano36",
+      "groupId": "panogroup32",
+      "group": "Tòa Alpha",
+      "groupEn": "Alpha Building",
+      "building": "Alpha",
+      "interior": true,
+      "sourceUrl": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/?s=pano36",
+      "location": null,
+      "files": [
+        "panos/alpha-phong-hoc-dien-hinh-30-cho/front.jpg",
+        "panos/alpha-phong-hoc-dien-hinh-30-cho/right.jpg",
+        "panos/alpha-phong-hoc-dien-hinh-30-cho/back.jpg",
+        "panos/alpha-phong-hoc-dien-hinh-30-cho/left.jpg",
+        "panos/alpha-phong-hoc-dien-hinh-30-cho/up.jpg",
+        "panos/alpha-phong-hoc-dien-hinh-30-cho/down.jpg"
+      ],
+      "views": [
+        {
+          "file": "panos/alpha-phong-hoc-dien-hinh-30-cho/front.jpg",
+          "face": "front",
+          "yawDeg": 0,
+          "pitchDeg": 0,
+          "fovDeg": 90,
+          "tileUrlPattern": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/Tour360data/phonghocdienhinh30ch_36/0/0/%v_%u.jpg"
+        },
+        {
+          "file": "panos/alpha-phong-hoc-dien-hinh-30-cho/right.jpg",
+          "face": "right",
+          "yawDeg": 90,
+          "pitchDeg": 0,
+          "fovDeg": 90,
+          "tileUrlPattern": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/Tour360data/phonghocdienhinh30ch_36/1/0/%v_%u.jpg"
+        },
+        {
+          "file": "panos/alpha-phong-hoc-dien-hinh-30-cho/back.jpg",
+          "face": "back",
+          "yawDeg": 180,
+          "pitchDeg": 0,
+          "fovDeg": 90,
+          "tileUrlPattern": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/Tour360data/phonghocdienhinh30ch_36/2/0/%v_%u.jpg"
+        },
+        {
+          "file": "panos/alpha-phong-hoc-dien-hinh-30-cho/left.jpg",
+          "face": "left",
+          "yawDeg": -90,
+          "pitchDeg": 0,
+          "fovDeg": 90,
+          "tileUrlPattern": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/Tour360data/phonghocdienhinh30ch_36/3/0/%v_%u.jpg"
+        },
+        {
+          "file": "panos/alpha-phong-hoc-dien-hinh-30-cho/up.jpg",
+          "face": "up",
+          "yawDeg": 0,
+          "pitchDeg": -90,
+          "fovDeg": 90,
+          "tileUrlPattern": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/Tour360data/phonghocdienhinh30ch_36/4/0/%v_%u.jpg"
+        },
+        {
+          "file": "panos/alpha-phong-hoc-dien-hinh-30-cho/down.jpg",
+          "face": "down",
+          "yawDeg": 0,
+          "pitchDeg": 90,
+          "fovDeg": 90,
+          "tileUrlPattern": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/Tour360data/phonghocdienhinh30ch_36/5/0/%v_%u.jpg"
+        }
+      ]
+    },
+    {
+      "name": "Phòng học điển hình",
+      "titleVi": "Phòng học điển hình",
+      "titleEn": "Typical Classroom",
+      "slug": "alpha-phong-hoc-dien-hinh",
+      "sceneId": "pano35",
+      "groupId": "panogroup32",
+      "group": "Tòa Alpha",
+      "groupEn": "Alpha Building",
+      "building": "Alpha",
+      "interior": true,
+      "sourceUrl": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/?s=pano35",
+      "location": null,
+      "files": [
+        "panos/alpha-phong-hoc-dien-hinh/front.jpg",
+        "panos/alpha-phong-hoc-dien-hinh/right.jpg",
+        "panos/alpha-phong-hoc-dien-hinh/back.jpg",
+        "panos/alpha-phong-hoc-dien-hinh/left.jpg",
+        "panos/alpha-phong-hoc-dien-hinh/up.jpg",
+        "panos/alpha-phong-hoc-dien-hinh/down.jpg"
+      ],
+      "views": [
+        {
+          "file": "panos/alpha-phong-hoc-dien-hinh/front.jpg",
+          "face": "front",
+          "yawDeg": 0,
+          "pitchDeg": 0,
+          "fovDeg": 90,
+          "tileUrlPattern": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/Tour360data/phonghocdienhinh_35/0/0/%v_%u.jpg"
+        },
+        {
+          "file": "panos/alpha-phong-hoc-dien-hinh/right.jpg",
+          "face": "right",
+          "yawDeg": 90,
+          "pitchDeg": 0,
+          "fovDeg": 90,
+          "tileUrlPattern": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/Tour360data/phonghocdienhinh_35/1/0/%v_%u.jpg"
+        },
+        {
+          "file": "panos/alpha-phong-hoc-dien-hinh/back.jpg",
+          "face": "back",
+          "yawDeg": 180,
+          "pitchDeg": 0,
+          "fovDeg": 90,
+          "tileUrlPattern": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/Tour360data/phonghocdienhinh_35/2/0/%v_%u.jpg"
+        },
+        {
+          "file": "panos/alpha-phong-hoc-dien-hinh/left.jpg",
+          "face": "left",
+          "yawDeg": -90,
+          "pitchDeg": 0,
+          "fovDeg": 90,
+          "tileUrlPattern": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/Tour360data/phonghocdienhinh_35/3/0/%v_%u.jpg"
+        },
+        {
+          "file": "panos/alpha-phong-hoc-dien-hinh/up.jpg",
+          "face": "up",
+          "yawDeg": 0,
+          "pitchDeg": -90,
+          "fovDeg": 90,
+          "tileUrlPattern": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/Tour360data/phonghocdienhinh_35/4/0/%v_%u.jpg"
+        },
+        {
+          "file": "panos/alpha-phong-hoc-dien-hinh/down.jpg",
+          "face": "down",
+          "yawDeg": 0,
+          "pitchDeg": 90,
+          "fovDeg": 90,
+          "tileUrlPattern": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/Tour360data/phonghocdienhinh_35/5/0/%v_%u.jpg"
+        }
+      ]
+    },
+    {
+      "name": "Phòng Studio",
+      "titleVi": "Phòng Studio",
+      "titleEn": "Studio",
+      "slug": "alpha-phong-studio",
+      "sceneId": "pano41",
+      "groupId": "panogroup32",
+      "group": "Tòa Alpha",
+      "groupEn": "Alpha Building",
+      "building": "Alpha",
+      "interior": true,
+      "sourceUrl": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/?s=pano41",
+      "location": null,
+      "files": [
+        "panos/alpha-phong-studio/front.jpg",
+        "panos/alpha-phong-studio/right.jpg",
+        "panos/alpha-phong-studio/back.jpg",
+        "panos/alpha-phong-studio/left.jpg",
+        "panos/alpha-phong-studio/up.jpg",
+        "panos/alpha-phong-studio/down.jpg"
+      ],
+      "views": [
+        {
+          "file": "panos/alpha-phong-studio/front.jpg",
+          "face": "front",
+          "yawDeg": 0,
+          "pitchDeg": 0,
+          "fovDeg": 90,
+          "tileUrlPattern": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/Tour360data/phongstudio_41/0/0/%v_%u.jpg"
+        },
+        {
+          "file": "panos/alpha-phong-studio/right.jpg",
+          "face": "right",
+          "yawDeg": 90,
+          "pitchDeg": 0,
+          "fovDeg": 90,
+          "tileUrlPattern": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/Tour360data/phongstudio_41/1/0/%v_%u.jpg"
+        },
+        {
+          "file": "panos/alpha-phong-studio/back.jpg",
+          "face": "back",
+          "yawDeg": 180,
+          "pitchDeg": 0,
+          "fovDeg": 90,
+          "tileUrlPattern": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/Tour360data/phongstudio_41/2/0/%v_%u.jpg"
+        },
+        {
+          "file": "panos/alpha-phong-studio/left.jpg",
+          "face": "left",
+          "yawDeg": -90,
+          "pitchDeg": 0,
+          "fovDeg": 90,
+          "tileUrlPattern": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/Tour360data/phongstudio_41/3/0/%v_%u.jpg"
+        },
+        {
+          "file": "panos/alpha-phong-studio/up.jpg",
+          "face": "up",
+          "yawDeg": 0,
+          "pitchDeg": -90,
+          "fovDeg": 90,
+          "tileUrlPattern": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/Tour360data/phongstudio_41/4/0/%v_%u.jpg"
+        },
+        {
+          "file": "panos/alpha-phong-studio/down.jpg",
+          "face": "down",
+          "yawDeg": 0,
+          "pitchDeg": 90,
+          "fovDeg": 90,
+          "tileUrlPattern": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/Tour360data/phongstudio_41/5/0/%v_%u.jpg"
+        }
+      ]
+    },
+    {
+      "name": "Sảnh thiết kế đồ họa",
+      "titleVi": "Sảnh thiết kế đồ họa",
+      "titleEn": "Graphic Design Lobby",
+      "slug": "alpha-sanh-thiet-ke-do-hoa",
+      "sceneId": "pano49",
+      "groupId": "panogroup32",
+      "group": "Tòa Alpha",
+      "groupEn": "Alpha Building",
+      "building": "Alpha",
+      "interior": true,
+      "sourceUrl": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/?s=pano49",
+      "location": null,
+      "files": [
+        "panos/alpha-sanh-thiet-ke-do-hoa/front.jpg",
+        "panos/alpha-sanh-thiet-ke-do-hoa/right.jpg",
+        "panos/alpha-sanh-thiet-ke-do-hoa/back.jpg",
+        "panos/alpha-sanh-thiet-ke-do-hoa/left.jpg",
+        "panos/alpha-sanh-thiet-ke-do-hoa/up.jpg",
+        "panos/alpha-sanh-thiet-ke-do-hoa/down.jpg"
+      ],
+      "views": [
+        {
+          "file": "panos/alpha-sanh-thiet-ke-do-hoa/front.jpg",
+          "face": "front",
+          "yawDeg": 0,
+          "pitchDeg": 0,
+          "fovDeg": 90,
+          "tileUrlPattern": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/Tour360data/sanhthiekedohoa_49/0/0/%v_%u.jpg"
+        },
+        {
+          "file": "panos/alpha-sanh-thiet-ke-do-hoa/right.jpg",
+          "face": "right",
+          "yawDeg": 90,
+          "pitchDeg": 0,
+          "fovDeg": 90,
+          "tileUrlPattern": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/Tour360data/sanhthiekedohoa_49/1/0/%v_%u.jpg"
+        },
+        {
+          "file": "panos/alpha-sanh-thiet-ke-do-hoa/back.jpg",
+          "face": "back",
+          "yawDeg": 180,
+          "pitchDeg": 0,
+          "fovDeg": 90,
+          "tileUrlPattern": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/Tour360data/sanhthiekedohoa_49/2/0/%v_%u.jpg"
+        },
+        {
+          "file": "panos/alpha-sanh-thiet-ke-do-hoa/left.jpg",
+          "face": "left",
+          "yawDeg": -90,
+          "pitchDeg": 0,
+          "fovDeg": 90,
+          "tileUrlPattern": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/Tour360data/sanhthiekedohoa_49/3/0/%v_%u.jpg"
+        },
+        {
+          "file": "panos/alpha-sanh-thiet-ke-do-hoa/up.jpg",
+          "face": "up",
+          "yawDeg": 0,
+          "pitchDeg": -90,
+          "fovDeg": 90,
+          "tileUrlPattern": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/Tour360data/sanhthiekedohoa_49/4/0/%v_%u.jpg"
+        },
+        {
+          "file": "panos/alpha-sanh-thiet-ke-do-hoa/down.jpg",
+          "face": "down",
+          "yawDeg": 0,
+          "pitchDeg": 90,
+          "fovDeg": 90,
+          "tileUrlPattern": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/Tour360data/sanhthiekedohoa_49/5/0/%v_%u.jpg"
+        }
+      ]
+    },
+    {
+      "name": "Phòng học Thiết kế đồ họa",
+      "titleVi": "Phòng học Thiết kế đồ họa",
+      "titleEn": "Graphic Design Classroom",
+      "slug": "alpha-phong-hoc-thiet-ke-do-hoa",
+      "sceneId": "pano43",
+      "groupId": "panogroup32",
+      "group": "Tòa Alpha",
+      "groupEn": "Alpha Building",
+      "building": "Alpha",
+      "interior": true,
+      "sourceUrl": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/?s=pano43",
+      "location": null,
+      "files": [
+        "panos/alpha-phong-hoc-thiet-ke-do-hoa/front.jpg",
+        "panos/alpha-phong-hoc-thiet-ke-do-hoa/right.jpg",
+        "panos/alpha-phong-hoc-thiet-ke-do-hoa/back.jpg",
+        "panos/alpha-phong-hoc-thiet-ke-do-hoa/left.jpg",
+        "panos/alpha-phong-hoc-thiet-ke-do-hoa/up.jpg",
+        "panos/alpha-phong-hoc-thiet-ke-do-hoa/down.jpg"
+      ],
+      "views": [
+        {
+          "file": "panos/alpha-phong-hoc-thiet-ke-do-hoa/front.jpg",
+          "face": "front",
+          "yawDeg": 0,
+          "pitchDeg": 0,
+          "fovDeg": 90,
+          "tileUrlPattern": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/Tour360data/phongthietkedohoa_43/0/0/%v_%u.jpg"
+        },
+        {
+          "file": "panos/alpha-phong-hoc-thiet-ke-do-hoa/right.jpg",
+          "face": "right",
+          "yawDeg": 90,
+          "pitchDeg": 0,
+          "fovDeg": 90,
+          "tileUrlPattern": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/Tour360data/phongthietkedohoa_43/1/0/%v_%u.jpg"
+        },
+        {
+          "file": "panos/alpha-phong-hoc-thiet-ke-do-hoa/back.jpg",
+          "face": "back",
+          "yawDeg": 180,
+          "pitchDeg": 0,
+          "fovDeg": 90,
+          "tileUrlPattern": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/Tour360data/phongthietkedohoa_43/2/0/%v_%u.jpg"
+        },
+        {
+          "file": "panos/alpha-phong-hoc-thiet-ke-do-hoa/left.jpg",
+          "face": "left",
+          "yawDeg": -90,
+          "pitchDeg": 0,
+          "fovDeg": 90,
+          "tileUrlPattern": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/Tour360data/phongthietkedohoa_43/3/0/%v_%u.jpg"
+        },
+        {
+          "file": "panos/alpha-phong-hoc-thiet-ke-do-hoa/up.jpg",
+          "face": "up",
+          "yawDeg": 0,
+          "pitchDeg": -90,
+          "fovDeg": 90,
+          "tileUrlPattern": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/Tour360data/phongthietkedohoa_43/4/0/%v_%u.jpg"
+        },
+        {
+          "file": "panos/alpha-phong-hoc-thiet-ke-do-hoa/down.jpg",
+          "face": "down",
+          "yawDeg": 0,
+          "pitchDeg": 90,
+          "fovDeg": 90,
+          "tileUrlPattern": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/Tour360data/phongthietkedohoa_43/5/0/%v_%u.jpg"
+        }
+      ]
+    },
+    {
+      "name": "Phòng Lab 1",
+      "titleVi": "Phòng Lab 1",
+      "titleEn": "Lab 1",
+      "slug": "alpha-phong-lab-1",
+      "sceneId": "pano40",
+      "groupId": "panogroup32",
+      "group": "Tòa Alpha",
+      "groupEn": "Alpha Building",
+      "building": "Alpha",
+      "interior": true,
+      "sourceUrl": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/?s=pano40",
+      "location": null,
+      "files": [
+        "panos/alpha-phong-lab-1/front.jpg",
+        "panos/alpha-phong-lab-1/right.jpg",
+        "panos/alpha-phong-lab-1/back.jpg",
+        "panos/alpha-phong-lab-1/left.jpg",
+        "panos/alpha-phong-lab-1/up.jpg",
+        "panos/alpha-phong-lab-1/down.jpg"
+      ],
+      "views": [
+        {
+          "file": "panos/alpha-phong-lab-1/front.jpg",
+          "face": "front",
+          "yawDeg": 0,
+          "pitchDeg": 0,
+          "fovDeg": 90,
+          "tileUrlPattern": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/Tour360data/phonglab1_40/0/0/%v_%u.jpg"
+        },
+        {
+          "file": "panos/alpha-phong-lab-1/right.jpg",
+          "face": "right",
+          "yawDeg": 90,
+          "pitchDeg": 0,
+          "fovDeg": 90,
+          "tileUrlPattern": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/Tour360data/phonglab1_40/1/0/%v_%u.jpg"
+        },
+        {
+          "file": "panos/alpha-phong-lab-1/back.jpg",
+          "face": "back",
+          "yawDeg": 180,
+          "pitchDeg": 0,
+          "fovDeg": 90,
+          "tileUrlPattern": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/Tour360data/phonglab1_40/2/0/%v_%u.jpg"
+        },
+        {
+          "file": "panos/alpha-phong-lab-1/left.jpg",
+          "face": "left",
+          "yawDeg": -90,
+          "pitchDeg": 0,
+          "fovDeg": 90,
+          "tileUrlPattern": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/Tour360data/phonglab1_40/3/0/%v_%u.jpg"
+        },
+        {
+          "file": "panos/alpha-phong-lab-1/up.jpg",
+          "face": "up",
+          "yawDeg": 0,
+          "pitchDeg": -90,
+          "fovDeg": 90,
+          "tileUrlPattern": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/Tour360data/phonglab1_40/4/0/%v_%u.jpg"
+        },
+        {
+          "file": "panos/alpha-phong-lab-1/down.jpg",
+          "face": "down",
+          "yawDeg": 0,
+          "pitchDeg": 90,
+          "fovDeg": 90,
+          "tileUrlPattern": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/Tour360data/phonglab1_40/5/0/%v_%u.jpg"
+        }
+      ]
+    },
+    {
+      "name": "Trước tòa nhà Beta",
+      "titleVi": "Trước tòa nhà Beta",
+      "titleEn": "Outside Beta Building",
+      "slug": "beta",
+      "sceneId": "pano56",
+      "groupId": "panogroup51",
+      "group": "Tòa Beta",
+      "groupEn": "Beta Building",
+      "building": "Beta",
+      "interior": false,
+      "sourceUrl": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/?s=pano56",
+      "location": {
+        "latitude": 21.013616666667,
+        "longitude": 105.52510277778
+      },
+      "files": [
+        "panos/beta/front.jpg",
+        "panos/beta/right.jpg",
+        "panos/beta/back.jpg",
+        "panos/beta/left.jpg"
+      ],
+      "views": [
+        {
+          "file": "panos/beta/front.jpg",
+          "face": "front",
+          "yawDeg": 0,
+          "pitchDeg": 0,
+          "fovDeg": 90,
+          "tileUrlPattern": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/Tour360data/toabeta_56/0/0/%v_%u.jpg"
+        },
+        {
+          "file": "panos/beta/right.jpg",
+          "face": "right",
+          "yawDeg": 90,
+          "pitchDeg": 0,
+          "fovDeg": 90,
+          "tileUrlPattern": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/Tour360data/toabeta_56/1/0/%v_%u.jpg"
+        },
+        {
+          "file": "panos/beta/back.jpg",
+          "face": "back",
+          "yawDeg": 180,
+          "pitchDeg": 0,
+          "fovDeg": 90,
+          "tileUrlPattern": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/Tour360data/toabeta_56/2/0/%v_%u.jpg"
+        },
+        {
+          "file": "panos/beta/left.jpg",
+          "face": "left",
+          "yawDeg": -90,
+          "pitchDeg": 0,
+          "fovDeg": 90,
+          "tileUrlPattern": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/Tour360data/toabeta_56/3/0/%v_%u.jpg"
+        }
+      ]
+    },
+    {
+      "name": "Sảnh trống đồng",
+      "titleVi": "Sảnh trống đồng",
+      "titleEn": "Bronze Drum Lobby",
+      "slug": "beta-sanh-trong-dong",
+      "sceneId": "pano54",
+      "groupId": "panogroup51",
+      "group": "Tòa Beta",
+      "groupEn": "Beta Building",
+      "building": "Beta",
+      "interior": true,
+      "sourceUrl": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/?s=pano54",
+      "location": null,
+      "files": [
+        "panos/beta-sanh-trong-dong/front.jpg",
+        "panos/beta-sanh-trong-dong/right.jpg",
+        "panos/beta-sanh-trong-dong/back.jpg",
+        "panos/beta-sanh-trong-dong/left.jpg",
+        "panos/beta-sanh-trong-dong/up.jpg",
+        "panos/beta-sanh-trong-dong/down.jpg"
+      ],
+      "views": [
+        {
+          "file": "panos/beta-sanh-trong-dong/front.jpg",
+          "face": "front",
+          "yawDeg": 0,
+          "pitchDeg": 0,
+          "fovDeg": 90,
+          "tileUrlPattern": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/Tour360data/sanhchinh_54/0/0/%v_%u.jpg"
+        },
+        {
+          "file": "panos/beta-sanh-trong-dong/right.jpg",
+          "face": "right",
+          "yawDeg": 90,
+          "pitchDeg": 0,
+          "fovDeg": 90,
+          "tileUrlPattern": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/Tour360data/sanhchinh_54/1/0/%v_%u.jpg"
+        },
+        {
+          "file": "panos/beta-sanh-trong-dong/back.jpg",
+          "face": "back",
+          "yawDeg": 180,
+          "pitchDeg": 0,
+          "fovDeg": 90,
+          "tileUrlPattern": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/Tour360data/sanhchinh_54/2/0/%v_%u.jpg"
+        },
+        {
+          "file": "panos/beta-sanh-trong-dong/left.jpg",
+          "face": "left",
+          "yawDeg": -90,
+          "pitchDeg": 0,
+          "fovDeg": 90,
+          "tileUrlPattern": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/Tour360data/sanhchinh_54/3/0/%v_%u.jpg"
+        },
+        {
+          "file": "panos/beta-sanh-trong-dong/up.jpg",
+          "face": "up",
+          "yawDeg": 0,
+          "pitchDeg": -90,
+          "fovDeg": 90,
+          "tileUrlPattern": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/Tour360data/sanhchinh_54/4/0/%v_%u.jpg"
+        },
+        {
+          "file": "panos/beta-sanh-trong-dong/down.jpg",
+          "face": "down",
+          "yawDeg": 0,
+          "pitchDeg": 90,
+          "fovDeg": 90,
+          "tileUrlPattern": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/Tour360data/sanhchinh_54/5/0/%v_%u.jpg"
+        }
+      ]
+    },
+    {
+      "name": "Sảnh chính",
+      "titleVi": "Sảnh chính",
+      "titleEn": "Main Lobby",
+      "slug": "beta-sanh-chinh",
+      "sceneId": "pano55",
+      "groupId": "panogroup51",
+      "group": "Tòa Beta",
+      "groupEn": "Beta Building",
+      "building": "Beta",
+      "interior": true,
+      "sourceUrl": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/?s=pano55",
+      "location": null,
+      "files": [
+        "panos/beta-sanh-chinh/front.jpg",
+        "panos/beta-sanh-chinh/right.jpg",
+        "panos/beta-sanh-chinh/back.jpg",
+        "panos/beta-sanh-chinh/left.jpg",
+        "panos/beta-sanh-chinh/up.jpg",
+        "panos/beta-sanh-chinh/down.jpg"
+      ],
+      "views": [
+        {
+          "file": "panos/beta-sanh-chinh/front.jpg",
+          "face": "front",
+          "yawDeg": 0,
+          "pitchDeg": 0,
+          "fovDeg": 90,
+          "tileUrlPattern": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/Tour360data/sanhtrongdong_55/0/0/%v_%u.jpg"
+        },
+        {
+          "file": "panos/beta-sanh-chinh/right.jpg",
+          "face": "right",
+          "yawDeg": 90,
+          "pitchDeg": 0,
+          "fovDeg": 90,
+          "tileUrlPattern": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/Tour360data/sanhtrongdong_55/1/0/%v_%u.jpg"
+        },
+        {
+          "file": "panos/beta-sanh-chinh/back.jpg",
+          "face": "back",
+          "yawDeg": 180,
+          "pitchDeg": 0,
+          "fovDeg": 90,
+          "tileUrlPattern": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/Tour360data/sanhtrongdong_55/2/0/%v_%u.jpg"
+        },
+        {
+          "file": "panos/beta-sanh-chinh/left.jpg",
+          "face": "left",
+          "yawDeg": -90,
+          "pitchDeg": 0,
+          "fovDeg": 90,
+          "tileUrlPattern": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/Tour360data/sanhtrongdong_55/3/0/%v_%u.jpg"
+        },
+        {
+          "file": "panos/beta-sanh-chinh/up.jpg",
+          "face": "up",
+          "yawDeg": 0,
+          "pitchDeg": -90,
+          "fovDeg": 90,
+          "tileUrlPattern": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/Tour360data/sanhtrongdong_55/4/0/%v_%u.jpg"
+        },
+        {
+          "file": "panos/beta-sanh-chinh/down.jpg",
+          "face": "down",
+          "yawDeg": 0,
+          "pitchDeg": 90,
+          "fovDeg": 90,
+          "tileUrlPattern": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/Tour360data/sanhtrongdong_55/5/0/%v_%u.jpg"
+        }
+      ]
+    },
+    {
+      "name": "Phòng học điển hình",
+      "titleVi": "Phòng học điển hình",
+      "titleEn": "Typical Classroom",
+      "slug": "beta-phong-hoc-dien-hinh",
+      "sceneId": "pano53",
+      "groupId": "panogroup51",
+      "group": "Tòa Beta",
+      "groupEn": "Beta Building",
+      "building": "Beta",
+      "interior": true,
+      "sourceUrl": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/?s=pano53",
+      "location": null,
+      "files": [
+        "panos/beta-phong-hoc-dien-hinh/front.jpg",
+        "panos/beta-phong-hoc-dien-hinh/right.jpg",
+        "panos/beta-phong-hoc-dien-hinh/back.jpg",
+        "panos/beta-phong-hoc-dien-hinh/left.jpg",
+        "panos/beta-phong-hoc-dien-hinh/up.jpg",
+        "panos/beta-phong-hoc-dien-hinh/down.jpg"
+      ],
+      "views": [
+        {
+          "file": "panos/beta-phong-hoc-dien-hinh/front.jpg",
+          "face": "front",
+          "yawDeg": 0,
+          "pitchDeg": 0,
+          "fovDeg": 90,
+          "tileUrlPattern": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/Tour360data/phonghocdienhinh_53/0/0/%v_%u.jpg"
+        },
+        {
+          "file": "panos/beta-phong-hoc-dien-hinh/right.jpg",
+          "face": "right",
+          "yawDeg": 90,
+          "pitchDeg": 0,
+          "fovDeg": 90,
+          "tileUrlPattern": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/Tour360data/phonghocdienhinh_53/1/0/%v_%u.jpg"
+        },
+        {
+          "file": "panos/beta-phong-hoc-dien-hinh/back.jpg",
+          "face": "back",
+          "yawDeg": 180,
+          "pitchDeg": 0,
+          "fovDeg": 90,
+          "tileUrlPattern": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/Tour360data/phonghocdienhinh_53/2/0/%v_%u.jpg"
+        },
+        {
+          "file": "panos/beta-phong-hoc-dien-hinh/left.jpg",
+          "face": "left",
+          "yawDeg": -90,
+          "pitchDeg": 0,
+          "fovDeg": 90,
+          "tileUrlPattern": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/Tour360data/phonghocdienhinh_53/3/0/%v_%u.jpg"
+        },
+        {
+          "file": "panos/beta-phong-hoc-dien-hinh/up.jpg",
+          "face": "up",
+          "yawDeg": 0,
+          "pitchDeg": -90,
+          "fovDeg": 90,
+          "tileUrlPattern": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/Tour360data/phonghocdienhinh_53/4/0/%v_%u.jpg"
+        },
+        {
+          "file": "panos/beta-phong-hoc-dien-hinh/down.jpg",
+          "face": "down",
+          "yawDeg": 0,
+          "pitchDeg": 90,
+          "fovDeg": 90,
+          "tileUrlPattern": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/Tour360data/phonghocdienhinh_53/5/0/%v_%u.jpg"
+        }
+      ]
+    },
+    {
+      "name": "Blackbox",
+      "titleVi": "Blackbox",
+      "titleEn": "Blackbox",
+      "slug": "beta-blackbox",
+      "sceneId": "pano52",
+      "groupId": "panogroup51",
+      "group": "Tòa Beta",
+      "groupEn": "Beta Building",
+      "building": "Beta",
+      "interior": true,
+      "sourceUrl": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/?s=pano52",
+      "location": null,
+      "files": [
+        "panos/beta-blackbox/front.jpg",
+        "panos/beta-blackbox/right.jpg",
+        "panos/beta-blackbox/back.jpg",
+        "panos/beta-blackbox/left.jpg",
+        "panos/beta-blackbox/up.jpg",
+        "panos/beta-blackbox/down.jpg"
+      ],
+      "views": [
+        {
+          "file": "panos/beta-blackbox/front.jpg",
+          "face": "front",
+          "yawDeg": 0,
+          "pitchDeg": 0,
+          "fovDeg": 90,
+          "tileUrlPattern": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/Tour360data/blackbox_52/0/0/%v_%u.jpg"
+        },
+        {
+          "file": "panos/beta-blackbox/right.jpg",
+          "face": "right",
+          "yawDeg": 90,
+          "pitchDeg": 0,
+          "fovDeg": 90,
+          "tileUrlPattern": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/Tour360data/blackbox_52/1/0/%v_%u.jpg"
+        },
+        {
+          "file": "panos/beta-blackbox/back.jpg",
+          "face": "back",
+          "yawDeg": 180,
+          "pitchDeg": 0,
+          "fovDeg": 90,
+          "tileUrlPattern": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/Tour360data/blackbox_52/2/0/%v_%u.jpg"
+        },
+        {
+          "file": "panos/beta-blackbox/left.jpg",
+          "face": "left",
+          "yawDeg": -90,
+          "pitchDeg": 0,
+          "fovDeg": 90,
+          "tileUrlPattern": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/Tour360data/blackbox_52/3/0/%v_%u.jpg"
+        },
+        {
+          "file": "panos/beta-blackbox/up.jpg",
+          "face": "up",
+          "yawDeg": 0,
+          "pitchDeg": -90,
+          "fovDeg": 90,
+          "tileUrlPattern": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/Tour360data/blackbox_52/4/0/%v_%u.jpg"
+        },
+        {
+          "file": "panos/beta-blackbox/down.jpg",
+          "face": "down",
+          "yawDeg": 0,
+          "pitchDeg": 90,
+          "fovDeg": 90,
+          "tileUrlPattern": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/Tour360data/blackbox_52/5/0/%v_%u.jpg"
+        }
+      ]
+    },
+    {
+      "name": "Trước tòa nhà Delta",
+      "titleVi": "Trước tòa nhà Delta",
+      "titleEn": "Outside Delta Building",
+      "slug": "delta",
+      "sceneId": "pano66",
+      "groupId": "panogroup58",
+      "group": "Tòa Delta",
+      "groupEn": "Delta Building",
+      "building": "Delta",
+      "interior": false,
+      "sourceUrl": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/?s=pano66",
+      "location": {
+        "latitude": 21.014027777778,
+        "longitude": 105.52473055556
+      },
+      "files": [
+        "panos/delta/front.jpg",
+        "panos/delta/right.jpg",
+        "panos/delta/back.jpg",
+        "panos/delta/left.jpg"
+      ],
+      "views": [
+        {
+          "file": "panos/delta/front.jpg",
+          "face": "front",
+          "yawDeg": 0,
+          "pitchDeg": 0,
+          "fovDeg": 90,
+          "tileUrlPattern": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/Tour360data/toadelta_66/0/0/%v_%u.jpg"
+        },
+        {
+          "file": "panos/delta/right.jpg",
+          "face": "right",
+          "yawDeg": 90,
+          "pitchDeg": 0,
+          "fovDeg": 90,
+          "tileUrlPattern": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/Tour360data/toadelta_66/1/0/%v_%u.jpg"
+        },
+        {
+          "file": "panos/delta/back.jpg",
+          "face": "back",
+          "yawDeg": 180,
+          "pitchDeg": 0,
+          "fovDeg": 90,
+          "tileUrlPattern": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/Tour360data/toadelta_66/2/0/%v_%u.jpg"
+        },
+        {
+          "file": "panos/delta/left.jpg",
+          "face": "left",
+          "yawDeg": -90,
+          "pitchDeg": 0,
+          "fovDeg": 90,
+          "tileUrlPattern": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/Tour360data/toadelta_66/3/0/%v_%u.jpg"
+        }
+      ]
+    },
+    {
+      "name": "Sảnh chính",
+      "titleVi": "Sảnh chính",
+      "titleEn": "Main Lobby",
+      "slug": "delta-sanh-chinh",
+      "sceneId": "pano62",
+      "groupId": "panogroup58",
+      "group": "Tòa Delta",
+      "groupEn": "Delta Building",
+      "building": "Delta",
+      "interior": true,
+      "sourceUrl": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/?s=pano62",
+      "location": null,
+      "files": [
+        "panos/delta-sanh-chinh/front.jpg",
+        "panos/delta-sanh-chinh/right.jpg",
+        "panos/delta-sanh-chinh/back.jpg",
+        "panos/delta-sanh-chinh/left.jpg",
+        "panos/delta-sanh-chinh/up.jpg",
+        "panos/delta-sanh-chinh/down.jpg"
+      ],
+      "views": [
+        {
+          "file": "panos/delta-sanh-chinh/front.jpg",
+          "face": "front",
+          "yawDeg": 0,
+          "pitchDeg": 0,
+          "fovDeg": 90,
+          "tileUrlPattern": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/Tour360data/sanhtoadelta_62/0/0/%v_%u.jpg"
+        },
+        {
+          "file": "panos/delta-sanh-chinh/right.jpg",
+          "face": "right",
+          "yawDeg": 90,
+          "pitchDeg": 0,
+          "fovDeg": 90,
+          "tileUrlPattern": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/Tour360data/sanhtoadelta_62/1/0/%v_%u.jpg"
+        },
+        {
+          "file": "panos/delta-sanh-chinh/back.jpg",
+          "face": "back",
+          "yawDeg": 180,
+          "pitchDeg": 0,
+          "fovDeg": 90,
+          "tileUrlPattern": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/Tour360data/sanhtoadelta_62/2/0/%v_%u.jpg"
+        },
+        {
+          "file": "panos/delta-sanh-chinh/left.jpg",
+          "face": "left",
+          "yawDeg": -90,
+          "pitchDeg": 0,
+          "fovDeg": 90,
+          "tileUrlPattern": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/Tour360data/sanhtoadelta_62/3/0/%v_%u.jpg"
+        },
+        {
+          "file": "panos/delta-sanh-chinh/up.jpg",
+          "face": "up",
+          "yawDeg": 0,
+          "pitchDeg": -90,
+          "fovDeg": 90,
+          "tileUrlPattern": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/Tour360data/sanhtoadelta_62/4/0/%v_%u.jpg"
+        },
+        {
+          "file": "panos/delta-sanh-chinh/down.jpg",
+          "face": "down",
+          "yawDeg": 0,
+          "pitchDeg": 90,
+          "fovDeg": 90,
+          "tileUrlPattern": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/Tour360data/sanhtoadelta_62/5/0/%v_%u.jpg"
+        }
+      ]
+    },
+    {
+      "name": "Thư viện",
+      "titleVi": "Thư viện",
+      "titleEn": "Library",
+      "slug": "delta-thu-vien",
+      "sceneId": "pano63",
+      "groupId": "panogroup58",
+      "group": "Tòa Delta",
+      "groupEn": "Delta Building",
+      "building": "Delta",
+      "interior": true,
+      "sourceUrl": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/?s=pano63",
+      "location": null,
+      "files": [
+        "panos/delta-thu-vien/front.jpg",
+        "panos/delta-thu-vien/right.jpg",
+        "panos/delta-thu-vien/back.jpg",
+        "panos/delta-thu-vien/left.jpg",
+        "panos/delta-thu-vien/up.jpg",
+        "panos/delta-thu-vien/down.jpg"
+      ],
+      "views": [
+        {
+          "file": "panos/delta-thu-vien/front.jpg",
+          "face": "front",
+          "yawDeg": 0,
+          "pitchDeg": 0,
+          "fovDeg": 90,
+          "tileUrlPattern": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/Tour360data/thuvien_01_63/0/0/%v_%u.jpg"
+        },
+        {
+          "file": "panos/delta-thu-vien/right.jpg",
+          "face": "right",
+          "yawDeg": 90,
+          "pitchDeg": 0,
+          "fovDeg": 90,
+          "tileUrlPattern": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/Tour360data/thuvien_01_63/1/0/%v_%u.jpg"
+        },
+        {
+          "file": "panos/delta-thu-vien/back.jpg",
+          "face": "back",
+          "yawDeg": 180,
+          "pitchDeg": 0,
+          "fovDeg": 90,
+          "tileUrlPattern": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/Tour360data/thuvien_01_63/2/0/%v_%u.jpg"
+        },
+        {
+          "file": "panos/delta-thu-vien/left.jpg",
+          "face": "left",
+          "yawDeg": -90,
+          "pitchDeg": 0,
+          "fovDeg": 90,
+          "tileUrlPattern": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/Tour360data/thuvien_01_63/3/0/%v_%u.jpg"
+        },
+        {
+          "file": "panos/delta-thu-vien/up.jpg",
+          "face": "up",
+          "yawDeg": 0,
+          "pitchDeg": -90,
+          "fovDeg": 90,
+          "tileUrlPattern": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/Tour360data/thuvien_01_63/4/0/%v_%u.jpg"
+        },
+        {
+          "file": "panos/delta-thu-vien/down.jpg",
+          "face": "down",
+          "yawDeg": 0,
+          "pitchDeg": 90,
+          "fovDeg": 90,
+          "tileUrlPattern": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/Tour360data/thuvien_01_63/5/0/%v_%u.jpg"
+        }
+      ]
+    },
+    {
+      "name": "Thư viện",
+      "titleVi": "Thư viện",
+      "titleEn": "Library",
+      "slug": "delta-thu-vien-pano64",
+      "sceneId": "pano64",
+      "groupId": "panogroup58",
+      "group": "Tòa Delta",
+      "groupEn": "Delta Building",
+      "building": "Delta",
+      "interior": true,
+      "sourceUrl": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/?s=pano64",
+      "location": null,
+      "files": [
+        "panos/delta-thu-vien-pano64/front.jpg",
+        "panos/delta-thu-vien-pano64/right.jpg",
+        "panos/delta-thu-vien-pano64/back.jpg",
+        "panos/delta-thu-vien-pano64/left.jpg",
+        "panos/delta-thu-vien-pano64/up.jpg",
+        "panos/delta-thu-vien-pano64/down.jpg"
+      ],
+      "views": [
+        {
+          "file": "panos/delta-thu-vien-pano64/front.jpg",
+          "face": "front",
+          "yawDeg": 0,
+          "pitchDeg": 0,
+          "fovDeg": 90,
+          "tileUrlPattern": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/Tour360data/thuvien_02_64/0/0/%v_%u.jpg"
+        },
+        {
+          "file": "panos/delta-thu-vien-pano64/right.jpg",
+          "face": "right",
+          "yawDeg": 90,
+          "pitchDeg": 0,
+          "fovDeg": 90,
+          "tileUrlPattern": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/Tour360data/thuvien_02_64/1/0/%v_%u.jpg"
+        },
+        {
+          "file": "panos/delta-thu-vien-pano64/back.jpg",
+          "face": "back",
+          "yawDeg": 180,
+          "pitchDeg": 0,
+          "fovDeg": 90,
+          "tileUrlPattern": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/Tour360data/thuvien_02_64/2/0/%v_%u.jpg"
+        },
+        {
+          "file": "panos/delta-thu-vien-pano64/left.jpg",
+          "face": "left",
+          "yawDeg": -90,
+          "pitchDeg": 0,
+          "fovDeg": 90,
+          "tileUrlPattern": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/Tour360data/thuvien_02_64/3/0/%v_%u.jpg"
+        },
+        {
+          "file": "panos/delta-thu-vien-pano64/up.jpg",
+          "face": "up",
+          "yawDeg": 0,
+          "pitchDeg": -90,
+          "fovDeg": 90,
+          "tileUrlPattern": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/Tour360data/thuvien_02_64/4/0/%v_%u.jpg"
+        },
+        {
+          "file": "panos/delta-thu-vien-pano64/down.jpg",
+          "face": "down",
+          "yawDeg": 0,
+          "pitchDeg": 90,
+          "fovDeg": 90,
+          "tileUrlPattern": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/Tour360data/thuvien_02_64/5/0/%v_%u.jpg"
+        }
+      ]
+    },
+    {
+      "name": "Thư viện",
+      "titleVi": "Thư viện",
+      "titleEn": "Library",
+      "slug": "delta-thu-vien-pano65",
+      "sceneId": "pano65",
+      "groupId": "panogroup58",
+      "group": "Tòa Delta",
+      "groupEn": "Delta Building",
+      "building": "Delta",
+      "interior": true,
+      "sourceUrl": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/?s=pano65",
+      "location": null,
+      "files": [
+        "panos/delta-thu-vien-pano65/front.jpg",
+        "panos/delta-thu-vien-pano65/right.jpg",
+        "panos/delta-thu-vien-pano65/back.jpg",
+        "panos/delta-thu-vien-pano65/left.jpg",
+        "panos/delta-thu-vien-pano65/up.jpg",
+        "panos/delta-thu-vien-pano65/down.jpg"
+      ],
+      "views": [
+        {
+          "file": "panos/delta-thu-vien-pano65/front.jpg",
+          "face": "front",
+          "yawDeg": 0,
+          "pitchDeg": 0,
+          "fovDeg": 90,
+          "tileUrlPattern": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/Tour360data/thuvien_03_65/0/0/%v_%u.jpg"
+        },
+        {
+          "file": "panos/delta-thu-vien-pano65/right.jpg",
+          "face": "right",
+          "yawDeg": 90,
+          "pitchDeg": 0,
+          "fovDeg": 90,
+          "tileUrlPattern": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/Tour360data/thuvien_03_65/1/0/%v_%u.jpg"
+        },
+        {
+          "file": "panos/delta-thu-vien-pano65/back.jpg",
+          "face": "back",
+          "yawDeg": 180,
+          "pitchDeg": 0,
+          "fovDeg": 90,
+          "tileUrlPattern": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/Tour360data/thuvien_03_65/2/0/%v_%u.jpg"
+        },
+        {
+          "file": "panos/delta-thu-vien-pano65/left.jpg",
+          "face": "left",
+          "yawDeg": -90,
+          "pitchDeg": 0,
+          "fovDeg": 90,
+          "tileUrlPattern": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/Tour360data/thuvien_03_65/3/0/%v_%u.jpg"
+        },
+        {
+          "file": "panos/delta-thu-vien-pano65/up.jpg",
+          "face": "up",
+          "yawDeg": 0,
+          "pitchDeg": -90,
+          "fovDeg": 90,
+          "tileUrlPattern": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/Tour360data/thuvien_03_65/4/0/%v_%u.jpg"
+        },
+        {
+          "file": "panos/delta-thu-vien-pano65/down.jpg",
+          "face": "down",
+          "yawDeg": 0,
+          "pitchDeg": 90,
+          "fovDeg": 90,
+          "tileUrlPattern": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/Tour360data/thuvien_03_65/5/0/%v_%u.jpg"
+        }
+      ]
+    },
+    {
+      "name": "Phòng học điển hình",
+      "titleVi": "Phòng học điển hình",
+      "titleEn": "Typical Classroom",
+      "slug": "delta-phong-hoc-dien-hinh",
+      "sceneId": "pano59",
+      "groupId": "panogroup58",
+      "group": "Tòa Delta",
+      "groupEn": "Delta Building",
+      "building": "Delta",
+      "interior": true,
+      "sourceUrl": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/?s=pano59",
+      "location": null,
+      "files": [
+        "panos/delta-phong-hoc-dien-hinh/front.jpg",
+        "panos/delta-phong-hoc-dien-hinh/right.jpg",
+        "panos/delta-phong-hoc-dien-hinh/back.jpg",
+        "panos/delta-phong-hoc-dien-hinh/left.jpg",
+        "panos/delta-phong-hoc-dien-hinh/up.jpg",
+        "panos/delta-phong-hoc-dien-hinh/down.jpg"
+      ],
+      "views": [
+        {
+          "file": "panos/delta-phong-hoc-dien-hinh/front.jpg",
+          "face": "front",
+          "yawDeg": 0,
+          "pitchDeg": 0,
+          "fovDeg": 90,
+          "tileUrlPattern": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/Tour360data/phonghocdienhinh_59/0/0/%v_%u.jpg"
+        },
+        {
+          "file": "panos/delta-phong-hoc-dien-hinh/right.jpg",
+          "face": "right",
+          "yawDeg": 90,
+          "pitchDeg": 0,
+          "fovDeg": 90,
+          "tileUrlPattern": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/Tour360data/phonghocdienhinh_59/1/0/%v_%u.jpg"
+        },
+        {
+          "file": "panos/delta-phong-hoc-dien-hinh/back.jpg",
+          "face": "back",
+          "yawDeg": 180,
+          "pitchDeg": 0,
+          "fovDeg": 90,
+          "tileUrlPattern": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/Tour360data/phonghocdienhinh_59/2/0/%v_%u.jpg"
+        },
+        {
+          "file": "panos/delta-phong-hoc-dien-hinh/left.jpg",
+          "face": "left",
+          "yawDeg": -90,
+          "pitchDeg": 0,
+          "fovDeg": 90,
+          "tileUrlPattern": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/Tour360data/phonghocdienhinh_59/3/0/%v_%u.jpg"
+        },
+        {
+          "file": "panos/delta-phong-hoc-dien-hinh/up.jpg",
+          "face": "up",
+          "yawDeg": 0,
+          "pitchDeg": -90,
+          "fovDeg": 90,
+          "tileUrlPattern": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/Tour360data/phonghocdienhinh_59/4/0/%v_%u.jpg"
+        },
+        {
+          "file": "panos/delta-phong-hoc-dien-hinh/down.jpg",
+          "face": "down",
+          "yawDeg": 0,
+          "pitchDeg": 90,
+          "fovDeg": 90,
+          "tileUrlPattern": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/Tour360data/phonghocdienhinh_59/5/0/%v_%u.jpg"
+        }
+      ]
+    },
+    {
+      "name": "Trung tâm khởi nghiệp & nghiên cứu",
+      "titleVi": "Trung tâm khởi nghiệp & nghiên cứu",
+      "titleEn": "Entrepreneurship and Research Center",
+      "slug": "delta-trung-tam-khoi-nghiep-nghien-cuu",
+      "sceneId": "pano67",
+      "groupId": "panogroup58",
+      "group": "Tòa Delta",
+      "groupEn": "Delta Building",
+      "building": "Delta",
+      "interior": true,
+      "sourceUrl": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/?s=pano67",
+      "location": null,
+      "files": [
+        "panos/delta-trung-tam-khoi-nghiep-nghien-cuu/front.jpg",
+        "panos/delta-trung-tam-khoi-nghiep-nghien-cuu/right.jpg",
+        "panos/delta-trung-tam-khoi-nghiep-nghien-cuu/back.jpg",
+        "panos/delta-trung-tam-khoi-nghiep-nghien-cuu/left.jpg",
+        "panos/delta-trung-tam-khoi-nghiep-nghien-cuu/up.jpg",
+        "panos/delta-trung-tam-khoi-nghiep-nghien-cuu/down.jpg"
+      ],
+      "views": [
+        {
+          "file": "panos/delta-trung-tam-khoi-nghiep-nghien-cuu/front.jpg",
+          "face": "front",
+          "yawDeg": 0,
+          "pitchDeg": 0,
+          "fovDeg": 90,
+          "tileUrlPattern": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/Tour360data/trungtamkhoinghiep_67/0/0/%v_%u.jpg"
+        },
+        {
+          "file": "panos/delta-trung-tam-khoi-nghiep-nghien-cuu/right.jpg",
+          "face": "right",
+          "yawDeg": 90,
+          "pitchDeg": 0,
+          "fovDeg": 90,
+          "tileUrlPattern": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/Tour360data/trungtamkhoinghiep_67/1/0/%v_%u.jpg"
+        },
+        {
+          "file": "panos/delta-trung-tam-khoi-nghiep-nghien-cuu/back.jpg",
+          "face": "back",
+          "yawDeg": 180,
+          "pitchDeg": 0,
+          "fovDeg": 90,
+          "tileUrlPattern": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/Tour360data/trungtamkhoinghiep_67/2/0/%v_%u.jpg"
+        },
+        {
+          "file": "panos/delta-trung-tam-khoi-nghiep-nghien-cuu/left.jpg",
+          "face": "left",
+          "yawDeg": -90,
+          "pitchDeg": 0,
+          "fovDeg": 90,
+          "tileUrlPattern": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/Tour360data/trungtamkhoinghiep_67/3/0/%v_%u.jpg"
+        },
+        {
+          "file": "panos/delta-trung-tam-khoi-nghiep-nghien-cuu/up.jpg",
+          "face": "up",
+          "yawDeg": 0,
+          "pitchDeg": -90,
+          "fovDeg": 90,
+          "tileUrlPattern": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/Tour360data/trungtamkhoinghiep_67/4/0/%v_%u.jpg"
+        },
+        {
+          "file": "panos/delta-trung-tam-khoi-nghiep-nghien-cuu/down.jpg",
+          "face": "down",
+          "yawDeg": 0,
+          "pitchDeg": 90,
+          "fovDeg": 90,
+          "tileUrlPattern": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/Tour360data/trungtamkhoinghiep_67/5/0/%v_%u.jpg"
+        }
+      ]
+    },
+    {
+      "name": "Phòng thí nhiệm đổi mới & sáng tạo SAP",
+      "titleVi": "Phòng thí nhiệm đổi mới & sáng tạo SAP",
+      "titleEn": "SAP Innovation and Creativity Lab",
+      "slug": "delta-phong-thi-nhiem-doi-moi-sang-tao-sap",
+      "sceneId": "pano61",
+      "groupId": "panogroup58",
+      "group": "Tòa Delta",
+      "groupEn": "Delta Building",
+      "building": "Delta",
+      "interior": true,
+      "sourceUrl": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/?s=pano61",
+      "location": null,
+      "files": [
+        "panos/delta-phong-thi-nhiem-doi-moi-sang-tao-sap/front.jpg",
+        "panos/delta-phong-thi-nhiem-doi-moi-sang-tao-sap/right.jpg",
+        "panos/delta-phong-thi-nhiem-doi-moi-sang-tao-sap/back.jpg",
+        "panos/delta-phong-thi-nhiem-doi-moi-sang-tao-sap/left.jpg",
+        "panos/delta-phong-thi-nhiem-doi-moi-sang-tao-sap/up.jpg",
+        "panos/delta-phong-thi-nhiem-doi-moi-sang-tao-sap/down.jpg"
+      ],
+      "views": [
+        {
+          "file": "panos/delta-phong-thi-nhiem-doi-moi-sang-tao-sap/front.jpg",
+          "face": "front",
+          "yawDeg": 0,
+          "pitchDeg": 0,
+          "fovDeg": 90,
+          "tileUrlPattern": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/Tour360data/phongthinghiemdoimoi_61/0/0/%v_%u.jpg"
+        },
+        {
+          "file": "panos/delta-phong-thi-nhiem-doi-moi-sang-tao-sap/right.jpg",
+          "face": "right",
+          "yawDeg": 90,
+          "pitchDeg": 0,
+          "fovDeg": 90,
+          "tileUrlPattern": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/Tour360data/phongthinghiemdoimoi_61/1/0/%v_%u.jpg"
+        },
+        {
+          "file": "panos/delta-phong-thi-nhiem-doi-moi-sang-tao-sap/back.jpg",
+          "face": "back",
+          "yawDeg": 180,
+          "pitchDeg": 0,
+          "fovDeg": 90,
+          "tileUrlPattern": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/Tour360data/phongthinghiemdoimoi_61/2/0/%v_%u.jpg"
+        },
+        {
+          "file": "panos/delta-phong-thi-nhiem-doi-moi-sang-tao-sap/left.jpg",
+          "face": "left",
+          "yawDeg": -90,
+          "pitchDeg": 0,
+          "fovDeg": 90,
+          "tileUrlPattern": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/Tour360data/phongthinghiemdoimoi_61/3/0/%v_%u.jpg"
+        },
+        {
+          "file": "panos/delta-phong-thi-nhiem-doi-moi-sang-tao-sap/up.jpg",
+          "face": "up",
+          "yawDeg": 0,
+          "pitchDeg": -90,
+          "fovDeg": 90,
+          "tileUrlPattern": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/Tour360data/phongthinghiemdoimoi_61/4/0/%v_%u.jpg"
+        },
+        {
+          "file": "panos/delta-phong-thi-nhiem-doi-moi-sang-tao-sap/down.jpg",
+          "face": "down",
+          "yawDeg": 0,
+          "pitchDeg": 90,
+          "fovDeg": 90,
+          "tileUrlPattern": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/Tour360data/phongthinghiemdoimoi_61/5/0/%v_%u.jpg"
+        }
+      ]
+    },
+    {
+      "name": "Phòng học Nhạc cụ dân tộc",
+      "titleVi": "Phòng học Nhạc cụ dân tộc",
+      "titleEn": "Traditional Instruments Classroom",
+      "slug": "delta-phong-hoc-nhac-cu-dan-toc",
+      "sceneId": "pano60",
+      "groupId": "panogroup58",
+      "group": "Tòa Delta",
+      "groupEn": "Delta Building",
+      "building": "Delta",
+      "interior": true,
+      "sourceUrl": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/?s=pano60",
+      "location": null,
+      "files": [
+        "panos/delta-phong-hoc-nhac-cu-dan-toc/front.jpg",
+        "panos/delta-phong-hoc-nhac-cu-dan-toc/right.jpg",
+        "panos/delta-phong-hoc-nhac-cu-dan-toc/back.jpg",
+        "panos/delta-phong-hoc-nhac-cu-dan-toc/left.jpg",
+        "panos/delta-phong-hoc-nhac-cu-dan-toc/up.jpg",
+        "panos/delta-phong-hoc-nhac-cu-dan-toc/down.jpg"
+      ],
+      "views": [
+        {
+          "file": "panos/delta-phong-hoc-nhac-cu-dan-toc/front.jpg",
+          "face": "front",
+          "yawDeg": 0,
+          "pitchDeg": 0,
+          "fovDeg": 90,
+          "tileUrlPattern": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/Tour360data/phonghocnhaccu_60/0/0/%v_%u.jpg"
+        },
+        {
+          "file": "panos/delta-phong-hoc-nhac-cu-dan-toc/right.jpg",
+          "face": "right",
+          "yawDeg": 90,
+          "pitchDeg": 0,
+          "fovDeg": 90,
+          "tileUrlPattern": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/Tour360data/phonghocnhaccu_60/1/0/%v_%u.jpg"
+        },
+        {
+          "file": "panos/delta-phong-hoc-nhac-cu-dan-toc/back.jpg",
+          "face": "back",
+          "yawDeg": 180,
+          "pitchDeg": 0,
+          "fovDeg": 90,
+          "tileUrlPattern": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/Tour360data/phonghocnhaccu_60/2/0/%v_%u.jpg"
+        },
+        {
+          "file": "panos/delta-phong-hoc-nhac-cu-dan-toc/left.jpg",
+          "face": "left",
+          "yawDeg": -90,
+          "pitchDeg": 0,
+          "fovDeg": 90,
+          "tileUrlPattern": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/Tour360data/phonghocnhaccu_60/3/0/%v_%u.jpg"
+        },
+        {
+          "file": "panos/delta-phong-hoc-nhac-cu-dan-toc/up.jpg",
+          "face": "up",
+          "yawDeg": 0,
+          "pitchDeg": -90,
+          "fovDeg": 90,
+          "tileUrlPattern": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/Tour360data/phonghocnhaccu_60/4/0/%v_%u.jpg"
+        },
+        {
+          "file": "panos/delta-phong-hoc-nhac-cu-dan-toc/down.jpg",
+          "face": "down",
+          "yawDeg": 0,
+          "pitchDeg": 90,
+          "fovDeg": 90,
+          "tileUrlPattern": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/Tour360data/phonghocnhaccu_60/5/0/%v_%u.jpg"
+        }
+      ]
+    },
+    {
+      "name": "Trước tòa nhà Epsilon",
+      "titleVi": "Trước tòa nhà Epsilon",
+      "titleEn": "Outside Epsilon Building",
+      "slug": "epsilon",
+      "sceneId": "pano73",
+      "groupId": "panogroup69",
+      "group": "Tòa Epsilon",
+      "groupEn": "Epsilon Building",
+      "building": "Epsilon",
+      "interior": false,
+      "sourceUrl": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/?s=pano73",
+      "location": {
+        "latitude": 21.014280555556,
+        "longitude": 105.52426388889
+      },
+      "files": [
+        "panos/epsilon/front.jpg",
+        "panos/epsilon/right.jpg",
+        "panos/epsilon/back.jpg",
+        "panos/epsilon/left.jpg"
+      ],
+      "views": [
+        {
+          "file": "panos/epsilon/front.jpg",
+          "face": "front",
+          "yawDeg": 0,
+          "pitchDeg": 0,
+          "fovDeg": 90,
+          "tileUrlPattern": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/Tour360data/toaepsilon_73/0/0/%v_%u.jpg"
+        },
+        {
+          "file": "panos/epsilon/right.jpg",
+          "face": "right",
+          "yawDeg": 90,
+          "pitchDeg": 0,
+          "fovDeg": 90,
+          "tileUrlPattern": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/Tour360data/toaepsilon_73/1/0/%v_%u.jpg"
+        },
+        {
+          "file": "panos/epsilon/back.jpg",
+          "face": "back",
+          "yawDeg": 180,
+          "pitchDeg": 0,
+          "fovDeg": 90,
+          "tileUrlPattern": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/Tour360data/toaepsilon_73/2/0/%v_%u.jpg"
+        },
+        {
+          "file": "panos/epsilon/left.jpg",
+          "face": "left",
+          "yawDeg": -90,
+          "pitchDeg": 0,
+          "fovDeg": 90,
+          "tileUrlPattern": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/Tour360data/toaepsilon_73/3/0/%v_%u.jpg"
+        }
+      ]
+    },
+    {
+      "name": "Sảnh chính",
+      "titleVi": "Sảnh chính",
+      "titleEn": "Main Lobby",
+      "slug": "epsilon-sanh-chinh",
+      "sceneId": "pano72",
+      "groupId": "panogroup69",
+      "group": "Tòa Epsilon",
+      "groupEn": "Epsilon Building",
+      "building": "Epsilon",
+      "interior": true,
+      "sourceUrl": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/?s=pano72",
+      "location": null,
+      "files": [
+        "panos/epsilon-sanh-chinh/front.jpg",
+        "panos/epsilon-sanh-chinh/right.jpg",
+        "panos/epsilon-sanh-chinh/back.jpg",
+        "panos/epsilon-sanh-chinh/left.jpg",
+        "panos/epsilon-sanh-chinh/up.jpg",
+        "panos/epsilon-sanh-chinh/down.jpg"
+      ],
+      "views": [
+        {
+          "file": "panos/epsilon-sanh-chinh/front.jpg",
+          "face": "front",
+          "yawDeg": 0,
+          "pitchDeg": 0,
+          "fovDeg": 90,
+          "tileUrlPattern": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/Tour360data/sanhtoaepsilon_72/0/0/%v_%u.jpg"
+        },
+        {
+          "file": "panos/epsilon-sanh-chinh/right.jpg",
+          "face": "right",
+          "yawDeg": 90,
+          "pitchDeg": 0,
+          "fovDeg": 90,
+          "tileUrlPattern": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/Tour360data/sanhtoaepsilon_72/1/0/%v_%u.jpg"
+        },
+        {
+          "file": "panos/epsilon-sanh-chinh/back.jpg",
+          "face": "back",
+          "yawDeg": 180,
+          "pitchDeg": 0,
+          "fovDeg": 90,
+          "tileUrlPattern": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/Tour360data/sanhtoaepsilon_72/2/0/%v_%u.jpg"
+        },
+        {
+          "file": "panos/epsilon-sanh-chinh/left.jpg",
+          "face": "left",
+          "yawDeg": -90,
+          "pitchDeg": 0,
+          "fovDeg": 90,
+          "tileUrlPattern": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/Tour360data/sanhtoaepsilon_72/3/0/%v_%u.jpg"
+        },
+        {
+          "file": "panos/epsilon-sanh-chinh/up.jpg",
+          "face": "up",
+          "yawDeg": 0,
+          "pitchDeg": -90,
+          "fovDeg": 90,
+          "tileUrlPattern": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/Tour360data/sanhtoaepsilon_72/4/0/%v_%u.jpg"
+        },
+        {
+          "file": "panos/epsilon-sanh-chinh/down.jpg",
+          "face": "down",
+          "yawDeg": 0,
+          "pitchDeg": 90,
+          "fovDeg": 90,
+          "tileUrlPattern": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/Tour360data/sanhtoaepsilon_72/5/0/%v_%u.jpg"
+        }
+      ]
+    },
+    {
+      "name": "Phòng học điển hình",
+      "titleVi": "Phòng học điển hình",
+      "titleEn": "Typical Classroom",
+      "slug": "epsilon-phong-hoc-dien-hinh",
+      "sceneId": "pano71",
+      "groupId": "panogroup69",
+      "group": "Tòa Epsilon",
+      "groupEn": "Epsilon Building",
+      "building": "Epsilon",
+      "interior": true,
+      "sourceUrl": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/?s=pano71",
+      "location": null,
+      "files": [
+        "panos/epsilon-phong-hoc-dien-hinh/front.jpg",
+        "panos/epsilon-phong-hoc-dien-hinh/right.jpg",
+        "panos/epsilon-phong-hoc-dien-hinh/back.jpg",
+        "panos/epsilon-phong-hoc-dien-hinh/left.jpg",
+        "panos/epsilon-phong-hoc-dien-hinh/up.jpg",
+        "panos/epsilon-phong-hoc-dien-hinh/down.jpg"
+      ],
+      "views": [
+        {
+          "file": "panos/epsilon-phong-hoc-dien-hinh/front.jpg",
+          "face": "front",
+          "yawDeg": 0,
+          "pitchDeg": 0,
+          "fovDeg": 90,
+          "tileUrlPattern": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/Tour360data/phonghocdienhinh_71/0/0/%v_%u.jpg"
+        },
+        {
+          "file": "panos/epsilon-phong-hoc-dien-hinh/right.jpg",
+          "face": "right",
+          "yawDeg": 90,
+          "pitchDeg": 0,
+          "fovDeg": 90,
+          "tileUrlPattern": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/Tour360data/phonghocdienhinh_71/1/0/%v_%u.jpg"
+        },
+        {
+          "file": "panos/epsilon-phong-hoc-dien-hinh/back.jpg",
+          "face": "back",
+          "yawDeg": 180,
+          "pitchDeg": 0,
+          "fovDeg": 90,
+          "tileUrlPattern": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/Tour360data/phonghocdienhinh_71/2/0/%v_%u.jpg"
+        },
+        {
+          "file": "panos/epsilon-phong-hoc-dien-hinh/left.jpg",
+          "face": "left",
+          "yawDeg": -90,
+          "pitchDeg": 0,
+          "fovDeg": 90,
+          "tileUrlPattern": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/Tour360data/phonghocdienhinh_71/3/0/%v_%u.jpg"
+        },
+        {
+          "file": "panos/epsilon-phong-hoc-dien-hinh/up.jpg",
+          "face": "up",
+          "yawDeg": 0,
+          "pitchDeg": -90,
+          "fovDeg": 90,
+          "tileUrlPattern": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/Tour360data/phonghocdienhinh_71/4/0/%v_%u.jpg"
+        },
+        {
+          "file": "panos/epsilon-phong-hoc-dien-hinh/down.jpg",
+          "face": "down",
+          "yawDeg": 0,
+          "pitchDeg": 90,
+          "fovDeg": 90,
+          "tileUrlPattern": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/Tour360data/phonghocdienhinh_71/5/0/%v_%u.jpg"
+        }
+      ]
+    },
+    {
+      "name": "Phòng diễn án bộ môn Luật",
+      "titleVi": "Phòng diễn án bộ môn Luật",
+      "titleEn": "Mock Courtroom",
+      "slug": "epsilon-phong-dien-an-bo-mon-luat",
+      "sceneId": "pano70",
+      "groupId": "panogroup69",
+      "group": "Tòa Epsilon",
+      "groupEn": "Epsilon Building",
+      "building": "Epsilon",
+      "interior": true,
+      "sourceUrl": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/?s=pano70",
+      "location": null,
+      "files": [
+        "panos/epsilon-phong-dien-an-bo-mon-luat/front.jpg",
+        "panos/epsilon-phong-dien-an-bo-mon-luat/right.jpg",
+        "panos/epsilon-phong-dien-an-bo-mon-luat/back.jpg",
+        "panos/epsilon-phong-dien-an-bo-mon-luat/left.jpg",
+        "panos/epsilon-phong-dien-an-bo-mon-luat/up.jpg",
+        "panos/epsilon-phong-dien-an-bo-mon-luat/down.jpg"
+      ],
+      "views": [
+        {
+          "file": "panos/epsilon-phong-dien-an-bo-mon-luat/front.jpg",
+          "face": "front",
+          "yawDeg": 0,
+          "pitchDeg": 0,
+          "fovDeg": 90,
+          "tileUrlPattern": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/Tour360data/phongdienanbomonluat_70/0/0/%v_%u.jpg"
+        },
+        {
+          "file": "panos/epsilon-phong-dien-an-bo-mon-luat/right.jpg",
+          "face": "right",
+          "yawDeg": 90,
+          "pitchDeg": 0,
+          "fovDeg": 90,
+          "tileUrlPattern": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/Tour360data/phongdienanbomonluat_70/1/0/%v_%u.jpg"
+        },
+        {
+          "file": "panos/epsilon-phong-dien-an-bo-mon-luat/back.jpg",
+          "face": "back",
+          "yawDeg": 180,
+          "pitchDeg": 0,
+          "fovDeg": 90,
+          "tileUrlPattern": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/Tour360data/phongdienanbomonluat_70/2/0/%v_%u.jpg"
+        },
+        {
+          "file": "panos/epsilon-phong-dien-an-bo-mon-luat/left.jpg",
+          "face": "left",
+          "yawDeg": -90,
+          "pitchDeg": 0,
+          "fovDeg": 90,
+          "tileUrlPattern": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/Tour360data/phongdienanbomonluat_70/3/0/%v_%u.jpg"
+        },
+        {
+          "file": "panos/epsilon-phong-dien-an-bo-mon-luat/up.jpg",
+          "face": "up",
+          "yawDeg": 0,
+          "pitchDeg": -90,
+          "fovDeg": 90,
+          "tileUrlPattern": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/Tour360data/phongdienanbomonluat_70/4/0/%v_%u.jpg"
+        },
+        {
+          "file": "panos/epsilon-phong-dien-an-bo-mon-luat/down.jpg",
+          "face": "down",
+          "yawDeg": 0,
+          "pitchDeg": 90,
+          "fovDeg": 90,
+          "tileUrlPattern": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/Tour360data/phongdienanbomonluat_70/5/0/%v_%u.jpg"
+        }
+      ]
+    },
+    {
+      "name": "Trước tòa nhà Gamma",
+      "titleVi": "Trước tòa nhà Gamma",
+      "titleEn": "Outside Gamma Building",
+      "slug": "gamma",
+      "sceneId": "pano78",
+      "groupId": "panogroup74",
+      "group": "Tòa Gamma",
+      "groupEn": "Gamma Building",
+      "building": "Gamma",
+      "interior": false,
+      "sourceUrl": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/?s=pano78",
+      "location": {
+        "latitude": 21.013694444444,
+        "longitude": 105.52382222222
+      },
+      "files": [
+        "panos/gamma/front.jpg",
+        "panos/gamma/right.jpg",
+        "panos/gamma/back.jpg",
+        "panos/gamma/left.jpg"
+      ],
+      "views": [
+        {
+          "file": "panos/gamma/front.jpg",
+          "face": "front",
+          "yawDeg": 0,
+          "pitchDeg": 0,
+          "fovDeg": 90,
+          "tileUrlPattern": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/Tour360data/toagamma_78/0/0/%v_%u.jpg"
+        },
+        {
+          "file": "panos/gamma/right.jpg",
+          "face": "right",
+          "yawDeg": 90,
+          "pitchDeg": 0,
+          "fovDeg": 90,
+          "tileUrlPattern": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/Tour360data/toagamma_78/1/0/%v_%u.jpg"
+        },
+        {
+          "file": "panos/gamma/back.jpg",
+          "face": "back",
+          "yawDeg": 180,
+          "pitchDeg": 0,
+          "fovDeg": 90,
+          "tileUrlPattern": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/Tour360data/toagamma_78/2/0/%v_%u.jpg"
+        },
+        {
+          "file": "panos/gamma/left.jpg",
+          "face": "left",
+          "yawDeg": -90,
+          "pitchDeg": 0,
+          "fovDeg": 90,
+          "tileUrlPattern": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/Tour360data/toagamma_78/3/0/%v_%u.jpg"
+        }
+      ]
+    },
+    {
+      "name": "Sảnh chính",
+      "titleVi": "Sảnh chính",
+      "titleEn": "Main Lobby",
+      "slug": "gamma-sanh-chinh",
+      "sceneId": "pano77",
+      "groupId": "panogroup74",
+      "group": "Tòa Gamma",
+      "groupEn": "Gamma Building",
+      "building": "Gamma",
+      "interior": true,
+      "sourceUrl": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/?s=pano77",
+      "location": null,
+      "files": [
+        "panos/gamma-sanh-chinh/front.jpg",
+        "panos/gamma-sanh-chinh/right.jpg",
+        "panos/gamma-sanh-chinh/back.jpg",
+        "panos/gamma-sanh-chinh/left.jpg",
+        "panos/gamma-sanh-chinh/up.jpg",
+        "panos/gamma-sanh-chinh/down.jpg"
+      ],
+      "views": [
+        {
+          "file": "panos/gamma-sanh-chinh/front.jpg",
+          "face": "front",
+          "yawDeg": 0,
+          "pitchDeg": 0,
+          "fovDeg": 90,
+          "tileUrlPattern": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/Tour360data/sanhtoagamma_77/0/0/%v_%u.jpg"
+        },
+        {
+          "file": "panos/gamma-sanh-chinh/right.jpg",
+          "face": "right",
+          "yawDeg": 90,
+          "pitchDeg": 0,
+          "fovDeg": 90,
+          "tileUrlPattern": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/Tour360data/sanhtoagamma_77/1/0/%v_%u.jpg"
+        },
+        {
+          "file": "panos/gamma-sanh-chinh/back.jpg",
+          "face": "back",
+          "yawDeg": 180,
+          "pitchDeg": 0,
+          "fovDeg": 90,
+          "tileUrlPattern": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/Tour360data/sanhtoagamma_77/2/0/%v_%u.jpg"
+        },
+        {
+          "file": "panos/gamma-sanh-chinh/left.jpg",
+          "face": "left",
+          "yawDeg": -90,
+          "pitchDeg": 0,
+          "fovDeg": 90,
+          "tileUrlPattern": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/Tour360data/sanhtoagamma_77/3/0/%v_%u.jpg"
+        },
+        {
+          "file": "panos/gamma-sanh-chinh/up.jpg",
+          "face": "up",
+          "yawDeg": 0,
+          "pitchDeg": -90,
+          "fovDeg": 90,
+          "tileUrlPattern": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/Tour360data/sanhtoagamma_77/4/0/%v_%u.jpg"
+        },
+        {
+          "file": "panos/gamma-sanh-chinh/down.jpg",
+          "face": "down",
+          "yawDeg": 0,
+          "pitchDeg": 90,
+          "fovDeg": 90,
+          "tileUrlPattern": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/Tour360data/sanhtoagamma_77/5/0/%v_%u.jpg"
+        }
+      ]
+    },
+    {
+      "name": "Hội trường",
+      "titleVi": "Hội trường",
+      "titleEn": "Auditorium",
+      "slug": "gamma-hoi-truong",
+      "sceneId": "pano75",
+      "groupId": "panogroup74",
+      "group": "Tòa Gamma",
+      "groupEn": "Gamma Building",
+      "building": "Gamma",
+      "interior": true,
+      "sourceUrl": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/?s=pano75",
+      "location": null,
+      "files": [
+        "panos/gamma-hoi-truong/front.jpg",
+        "panos/gamma-hoi-truong/right.jpg",
+        "panos/gamma-hoi-truong/back.jpg",
+        "panos/gamma-hoi-truong/left.jpg",
+        "panos/gamma-hoi-truong/up.jpg",
+        "panos/gamma-hoi-truong/down.jpg"
+      ],
+      "views": [
+        {
+          "file": "panos/gamma-hoi-truong/front.jpg",
+          "face": "front",
+          "yawDeg": 0,
+          "pitchDeg": 0,
+          "fovDeg": 90,
+          "tileUrlPattern": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/Tour360data/hoitruong_01_75/0/0/%v_%u.jpg"
+        },
+        {
+          "file": "panos/gamma-hoi-truong/right.jpg",
+          "face": "right",
+          "yawDeg": 90,
+          "pitchDeg": 0,
+          "fovDeg": 90,
+          "tileUrlPattern": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/Tour360data/hoitruong_01_75/1/0/%v_%u.jpg"
+        },
+        {
+          "file": "panos/gamma-hoi-truong/back.jpg",
+          "face": "back",
+          "yawDeg": 180,
+          "pitchDeg": 0,
+          "fovDeg": 90,
+          "tileUrlPattern": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/Tour360data/hoitruong_01_75/2/0/%v_%u.jpg"
+        },
+        {
+          "file": "panos/gamma-hoi-truong/left.jpg",
+          "face": "left",
+          "yawDeg": -90,
+          "pitchDeg": 0,
+          "fovDeg": 90,
+          "tileUrlPattern": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/Tour360data/hoitruong_01_75/3/0/%v_%u.jpg"
+        },
+        {
+          "file": "panos/gamma-hoi-truong/up.jpg",
+          "face": "up",
+          "yawDeg": 0,
+          "pitchDeg": -90,
+          "fovDeg": 90,
+          "tileUrlPattern": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/Tour360data/hoitruong_01_75/4/0/%v_%u.jpg"
+        },
+        {
+          "file": "panos/gamma-hoi-truong/down.jpg",
+          "face": "down",
+          "yawDeg": 0,
+          "pitchDeg": 90,
+          "fovDeg": 90,
+          "tileUrlPattern": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/Tour360data/hoitruong_01_75/5/0/%v_%u.jpg"
+        }
+      ]
+    },
+    {
+      "name": "Hội trường",
+      "titleVi": "Hội trường",
+      "titleEn": "Auditorium",
+      "slug": "gamma-hoi-truong-pano229",
+      "sceneId": "pano229",
+      "groupId": "panogroup74",
+      "group": "Tòa Gamma",
+      "groupEn": "Gamma Building",
+      "building": "Gamma",
+      "interior": true,
+      "sourceUrl": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/?s=pano229",
+      "location": null,
+      "files": [
+        "panos/gamma-hoi-truong-pano229/front.jpg",
+        "panos/gamma-hoi-truong-pano229/right.jpg",
+        "panos/gamma-hoi-truong-pano229/back.jpg",
+        "panos/gamma-hoi-truong-pano229/left.jpg",
+        "panos/gamma-hoi-truong-pano229/up.jpg",
+        "panos/gamma-hoi-truong-pano229/down.jpg"
+      ],
+      "views": [
+        {
+          "file": "panos/gamma-hoi-truong-pano229/front.jpg",
+          "face": "front",
+          "yawDeg": 0,
+          "pitchDeg": 0,
+          "fovDeg": 90,
+          "tileUrlPattern": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/Tour360data/pano_229/0/0/%v_%u.jpg"
+        },
+        {
+          "file": "panos/gamma-hoi-truong-pano229/right.jpg",
+          "face": "right",
+          "yawDeg": 90,
+          "pitchDeg": 0,
+          "fovDeg": 90,
+          "tileUrlPattern": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/Tour360data/pano_229/1/0/%v_%u.jpg"
+        },
+        {
+          "file": "panos/gamma-hoi-truong-pano229/back.jpg",
+          "face": "back",
+          "yawDeg": 180,
+          "pitchDeg": 0,
+          "fovDeg": 90,
+          "tileUrlPattern": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/Tour360data/pano_229/2/0/%v_%u.jpg"
+        },
+        {
+          "file": "panos/gamma-hoi-truong-pano229/left.jpg",
+          "face": "left",
+          "yawDeg": -90,
+          "pitchDeg": 0,
+          "fovDeg": 90,
+          "tileUrlPattern": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/Tour360data/pano_229/3/0/%v_%u.jpg"
+        },
+        {
+          "file": "panos/gamma-hoi-truong-pano229/up.jpg",
+          "face": "up",
+          "yawDeg": 0,
+          "pitchDeg": -90,
+          "fovDeg": 90,
+          "tileUrlPattern": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/Tour360data/pano_229/4/0/%v_%u.jpg"
+        },
+        {
+          "file": "panos/gamma-hoi-truong-pano229/down.jpg",
+          "face": "down",
+          "yawDeg": 0,
+          "pitchDeg": 90,
+          "fovDeg": 90,
+          "tileUrlPattern": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/Tour360data/pano_229/5/0/%v_%u.jpg"
+        }
+      ]
+    },
+    {
+      "name": "Twitter Bean Coffee",
+      "titleVi": "Twitter Bean Coffee",
+      "titleEn": "Twitter Bean Coffee",
+      "slug": "khu-dich-vu",
+      "sceneId": "pano92",
+      "groupId": "panogroup80",
+      "group": "Khu dịch vụ",
+      "groupEn": "Campus services",
+      "building": null,
+      "interior": true,
+      "sourceUrl": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/?s=pano92",
+      "location": null,
+      "files": [
+        "panos/khu-dich-vu/front.jpg",
+        "panos/khu-dich-vu/right.jpg",
+        "panos/khu-dich-vu/back.jpg",
+        "panos/khu-dich-vu/left.jpg",
+        "panos/khu-dich-vu/up.jpg",
+        "panos/khu-dich-vu/down.jpg"
+      ],
+      "views": [
+        {
+          "file": "panos/khu-dich-vu/front.jpg",
+          "face": "front",
+          "yawDeg": 0,
+          "pitchDeg": 0,
+          "fovDeg": 90,
+          "tileUrlPattern": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/Tour360data/twitterbeancoffee_92/0/0/%v_%u.jpg"
+        },
+        {
+          "file": "panos/khu-dich-vu/right.jpg",
+          "face": "right",
+          "yawDeg": 90,
+          "pitchDeg": 0,
+          "fovDeg": 90,
+          "tileUrlPattern": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/Tour360data/twitterbeancoffee_92/1/0/%v_%u.jpg"
+        },
+        {
+          "file": "panos/khu-dich-vu/back.jpg",
+          "face": "back",
+          "yawDeg": 180,
+          "pitchDeg": 0,
+          "fovDeg": 90,
+          "tileUrlPattern": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/Tour360data/twitterbeancoffee_92/2/0/%v_%u.jpg"
+        },
+        {
+          "file": "panos/khu-dich-vu/left.jpg",
+          "face": "left",
+          "yawDeg": -90,
+          "pitchDeg": 0,
+          "fovDeg": 90,
+          "tileUrlPattern": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/Tour360data/twitterbeancoffee_92/3/0/%v_%u.jpg"
+        },
+        {
+          "file": "panos/khu-dich-vu/up.jpg",
+          "face": "up",
+          "yawDeg": 0,
+          "pitchDeg": -90,
+          "fovDeg": 90,
+          "tileUrlPattern": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/Tour360data/twitterbeancoffee_92/4/0/%v_%u.jpg"
+        },
+        {
+          "file": "panos/khu-dich-vu/down.jpg",
+          "face": "down",
+          "yawDeg": 0,
+          "pitchDeg": 90,
+          "fovDeg": 90,
+          "tileUrlPattern": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/Tour360data/twitterbeancoffee_92/5/0/%v_%u.jpg"
+        }
+      ]
+    },
+    {
+      "name": "ATM",
+      "titleVi": "ATM",
+      "titleEn": "ATM",
+      "slug": "dich-vu-atm",
+      "sceneId": "pano81",
+      "groupId": "panogroup80",
+      "group": "Khu dịch vụ",
+      "groupEn": "Campus services",
+      "building": null,
+      "interior": false,
+      "sourceUrl": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/?s=pano81",
+      "location": null,
+      "files": [
+        "panos/dich-vu-atm/front.jpg",
+        "panos/dich-vu-atm/right.jpg",
+        "panos/dich-vu-atm/back.jpg",
+        "panos/dich-vu-atm/left.jpg",
+        "panos/dich-vu-atm/up.jpg",
+        "panos/dich-vu-atm/down.jpg"
+      ],
+      "views": [
+        {
+          "file": "panos/dich-vu-atm/front.jpg",
+          "face": "front",
+          "yawDeg": 0,
+          "pitchDeg": 0,
+          "fovDeg": 90,
+          "tileUrlPattern": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/Tour360data/atm_81/0/0/%v_%u.jpg"
+        },
+        {
+          "file": "panos/dich-vu-atm/right.jpg",
+          "face": "right",
+          "yawDeg": 90,
+          "pitchDeg": 0,
+          "fovDeg": 90,
+          "tileUrlPattern": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/Tour360data/atm_81/1/0/%v_%u.jpg"
+        },
+        {
+          "file": "panos/dich-vu-atm/back.jpg",
+          "face": "back",
+          "yawDeg": 180,
+          "pitchDeg": 0,
+          "fovDeg": 90,
+          "tileUrlPattern": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/Tour360data/atm_81/2/0/%v_%u.jpg"
+        },
+        {
+          "file": "panos/dich-vu-atm/left.jpg",
+          "face": "left",
+          "yawDeg": -90,
+          "pitchDeg": 0,
+          "fovDeg": 90,
+          "tileUrlPattern": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/Tour360data/atm_81/3/0/%v_%u.jpg"
+        },
+        {
+          "file": "panos/dich-vu-atm/up.jpg",
+          "face": "up",
+          "yawDeg": 0,
+          "pitchDeg": -90,
+          "fovDeg": 90,
+          "tileUrlPattern": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/Tour360data/atm_81/4/0/%v_%u.jpg"
+        },
+        {
+          "file": "panos/dich-vu-atm/down.jpg",
+          "face": "down",
+          "yawDeg": 0,
+          "pitchDeg": 90,
+          "fovDeg": 90,
+          "tileUrlPattern": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/Tour360data/atm_81/5/0/%v_%u.jpg"
+        }
+      ]
+    },
+    {
+      "name": "Căn tin 1",
+      "titleVi": "Căn tin 1",
+      "titleEn": "Canteen 1",
+      "slug": "can-tin-1",
+      "sceneId": "pano82",
+      "groupId": "panogroup80",
+      "group": "Khu dịch vụ",
+      "groupEn": "Campus services",
+      "building": null,
+      "interior": true,
+      "sourceUrl": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/?s=pano82",
+      "location": null,
+      "files": [
+        "panos/can-tin-1/front.jpg",
+        "panos/can-tin-1/right.jpg",
+        "panos/can-tin-1/back.jpg",
+        "panos/can-tin-1/left.jpg",
+        "panos/can-tin-1/up.jpg",
+        "panos/can-tin-1/down.jpg"
+      ],
+      "views": [
+        {
+          "file": "panos/can-tin-1/front.jpg",
+          "face": "front",
+          "yawDeg": 0,
+          "pitchDeg": 0,
+          "fovDeg": 90,
+          "tileUrlPattern": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/Tour360data/cangtin1_82/0/0/%v_%u.jpg"
+        },
+        {
+          "file": "panos/can-tin-1/right.jpg",
+          "face": "right",
+          "yawDeg": 90,
+          "pitchDeg": 0,
+          "fovDeg": 90,
+          "tileUrlPattern": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/Tour360data/cangtin1_82/1/0/%v_%u.jpg"
+        },
+        {
+          "file": "panos/can-tin-1/back.jpg",
+          "face": "back",
+          "yawDeg": 180,
+          "pitchDeg": 0,
+          "fovDeg": 90,
+          "tileUrlPattern": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/Tour360data/cangtin1_82/2/0/%v_%u.jpg"
+        },
+        {
+          "file": "panos/can-tin-1/left.jpg",
+          "face": "left",
+          "yawDeg": -90,
+          "pitchDeg": 0,
+          "fovDeg": 90,
+          "tileUrlPattern": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/Tour360data/cangtin1_82/3/0/%v_%u.jpg"
+        },
+        {
+          "file": "panos/can-tin-1/up.jpg",
+          "face": "up",
+          "yawDeg": 0,
+          "pitchDeg": -90,
+          "fovDeg": 90,
+          "tileUrlPattern": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/Tour360data/cangtin1_82/4/0/%v_%u.jpg"
+        },
+        {
+          "file": "panos/can-tin-1/down.jpg",
+          "face": "down",
+          "yawDeg": 0,
+          "pitchDeg": 90,
+          "fovDeg": 90,
+          "tileUrlPattern": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/Tour360data/cangtin1_82/5/0/%v_%u.jpg"
+        }
+      ]
+    },
+    {
+      "name": "Siêu thị",
+      "titleVi": "Siêu thị",
+      "titleEn": "Supermarket",
+      "slug": "dich-vu-sieu-thi",
+      "sceneId": "pano91",
+      "groupId": "panogroup80",
+      "group": "Khu dịch vụ",
+      "groupEn": "Campus services",
+      "building": null,
+      "interior": true,
+      "sourceUrl": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/?s=pano91",
+      "location": null,
+      "files": [
+        "panos/dich-vu-sieu-thi/front.jpg",
+        "panos/dich-vu-sieu-thi/right.jpg",
+        "panos/dich-vu-sieu-thi/back.jpg",
+        "panos/dich-vu-sieu-thi/left.jpg",
+        "panos/dich-vu-sieu-thi/up.jpg",
+        "panos/dich-vu-sieu-thi/down.jpg"
+      ],
+      "views": [
+        {
+          "file": "panos/dich-vu-sieu-thi/front.jpg",
+          "face": "front",
+          "yawDeg": 0,
+          "pitchDeg": 0,
+          "fovDeg": 90,
+          "tileUrlPattern": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/Tour360data/sieuthi_91/0/0/%v_%u.jpg"
+        },
+        {
+          "file": "panos/dich-vu-sieu-thi/right.jpg",
+          "face": "right",
+          "yawDeg": 90,
+          "pitchDeg": 0,
+          "fovDeg": 90,
+          "tileUrlPattern": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/Tour360data/sieuthi_91/1/0/%v_%u.jpg"
+        },
+        {
+          "file": "panos/dich-vu-sieu-thi/back.jpg",
+          "face": "back",
+          "yawDeg": 180,
+          "pitchDeg": 0,
+          "fovDeg": 90,
+          "tileUrlPattern": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/Tour360data/sieuthi_91/2/0/%v_%u.jpg"
+        },
+        {
+          "file": "panos/dich-vu-sieu-thi/left.jpg",
+          "face": "left",
+          "yawDeg": -90,
+          "pitchDeg": 0,
+          "fovDeg": 90,
+          "tileUrlPattern": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/Tour360data/sieuthi_91/3/0/%v_%u.jpg"
+        },
+        {
+          "file": "panos/dich-vu-sieu-thi/up.jpg",
+          "face": "up",
+          "yawDeg": 0,
+          "pitchDeg": -90,
+          "fovDeg": 90,
+          "tileUrlPattern": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/Tour360data/sieuthi_91/4/0/%v_%u.jpg"
+        },
+        {
+          "file": "panos/dich-vu-sieu-thi/down.jpg",
+          "face": "down",
+          "yawDeg": 0,
+          "pitchDeg": 90,
+          "fovDeg": 90,
+          "tileUrlPattern": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/Tour360data/sieuthi_91/5/0/%v_%u.jpg"
+        }
+      ]
+    },
+    {
+      "name": "Hair salon & Nails",
+      "titleVi": "Hair salon & Nails",
+      "titleEn": "Hair salon & Nails",
+      "slug": "dich-vu-hair-salon-nails",
+      "sceneId": "pano85",
+      "groupId": "panogroup80",
+      "group": "Khu dịch vụ",
+      "groupEn": "Campus services",
+      "building": null,
+      "interior": true,
+      "sourceUrl": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/?s=pano85",
+      "location": null,
+      "files": [
+        "panos/dich-vu-hair-salon-nails/front.jpg",
+        "panos/dich-vu-hair-salon-nails/right.jpg",
+        "panos/dich-vu-hair-salon-nails/back.jpg",
+        "panos/dich-vu-hair-salon-nails/left.jpg",
+        "panos/dich-vu-hair-salon-nails/up.jpg",
+        "panos/dich-vu-hair-salon-nails/down.jpg"
+      ],
+      "views": [
+        {
+          "file": "panos/dich-vu-hair-salon-nails/front.jpg",
+          "face": "front",
+          "yawDeg": 0,
+          "pitchDeg": 0,
+          "fovDeg": 90,
+          "tileUrlPattern": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/Tour360data/hairsalon_85/0/0/%v_%u.jpg"
+        },
+        {
+          "file": "panos/dich-vu-hair-salon-nails/right.jpg",
+          "face": "right",
+          "yawDeg": 90,
+          "pitchDeg": 0,
+          "fovDeg": 90,
+          "tileUrlPattern": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/Tour360data/hairsalon_85/1/0/%v_%u.jpg"
+        },
+        {
+          "file": "panos/dich-vu-hair-salon-nails/back.jpg",
+          "face": "back",
+          "yawDeg": 180,
+          "pitchDeg": 0,
+          "fovDeg": 90,
+          "tileUrlPattern": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/Tour360data/hairsalon_85/2/0/%v_%u.jpg"
+        },
+        {
+          "file": "panos/dich-vu-hair-salon-nails/left.jpg",
+          "face": "left",
+          "yawDeg": -90,
+          "pitchDeg": 0,
+          "fovDeg": 90,
+          "tileUrlPattern": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/Tour360data/hairsalon_85/3/0/%v_%u.jpg"
+        },
+        {
+          "file": "panos/dich-vu-hair-salon-nails/up.jpg",
+          "face": "up",
+          "yawDeg": 0,
+          "pitchDeg": -90,
+          "fovDeg": 90,
+          "tileUrlPattern": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/Tour360data/hairsalon_85/4/0/%v_%u.jpg"
+        },
+        {
+          "file": "panos/dich-vu-hair-salon-nails/down.jpg",
+          "face": "down",
+          "yawDeg": 0,
+          "pitchDeg": 90,
+          "fovDeg": 90,
+          "tileUrlPattern": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/Tour360data/hairsalon_85/5/0/%v_%u.jpg"
+        }
+      ]
+    },
+    {
+      "name": "Highlands Coffee",
+      "titleVi": "Highlands Coffee",
+      "titleEn": "Highlands Coffee",
+      "slug": "highlands",
+      "sceneId": "pano86",
+      "groupId": "panogroup80",
+      "group": "Khu dịch vụ",
+      "groupEn": "Campus services",
+      "building": null,
+      "interior": true,
+      "sourceUrl": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/?s=pano86",
+      "location": null,
+      "files": [
+        "panos/highlands/front.jpg",
+        "panos/highlands/right.jpg",
+        "panos/highlands/back.jpg",
+        "panos/highlands/left.jpg",
+        "panos/highlands/up.jpg",
+        "panos/highlands/down.jpg"
+      ],
+      "views": [
+        {
+          "file": "panos/highlands/front.jpg",
+          "face": "front",
+          "yawDeg": 0,
+          "pitchDeg": 0,
+          "fovDeg": 90,
+          "tileUrlPattern": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/Tour360data/highlandscoffee_86/0/0/%v_%u.jpg"
+        },
+        {
+          "file": "panos/highlands/right.jpg",
+          "face": "right",
+          "yawDeg": 90,
+          "pitchDeg": 0,
+          "fovDeg": 90,
+          "tileUrlPattern": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/Tour360data/highlandscoffee_86/1/0/%v_%u.jpg"
+        },
+        {
+          "file": "panos/highlands/back.jpg",
+          "face": "back",
+          "yawDeg": 180,
+          "pitchDeg": 0,
+          "fovDeg": 90,
+          "tileUrlPattern": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/Tour360data/highlandscoffee_86/2/0/%v_%u.jpg"
+        },
+        {
+          "file": "panos/highlands/left.jpg",
+          "face": "left",
+          "yawDeg": -90,
+          "pitchDeg": 0,
+          "fovDeg": 90,
+          "tileUrlPattern": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/Tour360data/highlandscoffee_86/3/0/%v_%u.jpg"
+        },
+        {
+          "file": "panos/highlands/up.jpg",
+          "face": "up",
+          "yawDeg": 0,
+          "pitchDeg": -90,
+          "fovDeg": 90,
+          "tileUrlPattern": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/Tour360data/highlandscoffee_86/4/0/%v_%u.jpg"
+        },
+        {
+          "file": "panos/highlands/down.jpg",
+          "face": "down",
+          "yawDeg": 0,
+          "pitchDeg": 90,
+          "fovDeg": 90,
+          "tileUrlPattern": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/Tour360data/highlandscoffee_86/5/0/%v_%u.jpg"
+        }
+      ]
+    },
+    {
+      "name": "Phòng y tế",
+      "titleVi": "Phòng y tế",
+      "titleEn": "Clinic",
+      "slug": "dich-vu-phong-y-te",
+      "sceneId": "pano88",
+      "groupId": "panogroup80",
+      "group": "Khu dịch vụ",
+      "groupEn": "Campus services",
+      "building": null,
+      "interior": false,
+      "sourceUrl": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/?s=pano88",
+      "location": null,
+      "files": [
+        "panos/dich-vu-phong-y-te/front.jpg",
+        "panos/dich-vu-phong-y-te/right.jpg",
+        "panos/dich-vu-phong-y-te/back.jpg",
+        "panos/dich-vu-phong-y-te/left.jpg",
+        "panos/dich-vu-phong-y-te/up.jpg",
+        "panos/dich-vu-phong-y-te/down.jpg"
+      ],
+      "views": [
+        {
+          "file": "panos/dich-vu-phong-y-te/front.jpg",
+          "face": "front",
+          "yawDeg": 0,
+          "pitchDeg": 0,
+          "fovDeg": 90,
+          "tileUrlPattern": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/Tour360data/phongyte_01_88/0/0/%v_%u.jpg"
+        },
+        {
+          "file": "panos/dich-vu-phong-y-te/right.jpg",
+          "face": "right",
+          "yawDeg": 90,
+          "pitchDeg": 0,
+          "fovDeg": 90,
+          "tileUrlPattern": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/Tour360data/phongyte_01_88/1/0/%v_%u.jpg"
+        },
+        {
+          "file": "panos/dich-vu-phong-y-te/back.jpg",
+          "face": "back",
+          "yawDeg": 180,
+          "pitchDeg": 0,
+          "fovDeg": 90,
+          "tileUrlPattern": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/Tour360data/phongyte_01_88/2/0/%v_%u.jpg"
+        },
+        {
+          "file": "panos/dich-vu-phong-y-te/left.jpg",
+          "face": "left",
+          "yawDeg": -90,
+          "pitchDeg": 0,
+          "fovDeg": 90,
+          "tileUrlPattern": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/Tour360data/phongyte_01_88/3/0/%v_%u.jpg"
+        },
+        {
+          "file": "panos/dich-vu-phong-y-te/up.jpg",
+          "face": "up",
+          "yawDeg": 0,
+          "pitchDeg": -90,
+          "fovDeg": 90,
+          "tileUrlPattern": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/Tour360data/phongyte_01_88/4/0/%v_%u.jpg"
+        },
+        {
+          "file": "panos/dich-vu-phong-y-te/down.jpg",
+          "face": "down",
+          "yawDeg": 0,
+          "pitchDeg": 90,
+          "fovDeg": 90,
+          "tileUrlPattern": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/Tour360data/phongyte_01_88/5/0/%v_%u.jpg"
+        }
+      ]
+    },
+    {
+      "name": "Phòng y tế",
+      "titleVi": "Phòng y tế",
+      "titleEn": "Clinic",
+      "slug": "dich-vu-phong-y-te-pano89",
+      "sceneId": "pano89",
+      "groupId": "panogroup80",
+      "group": "Khu dịch vụ",
+      "groupEn": "Campus services",
+      "building": null,
+      "interior": true,
+      "sourceUrl": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/?s=pano89",
+      "location": null,
+      "files": [
+        "panos/dich-vu-phong-y-te-pano89/front.jpg",
+        "panos/dich-vu-phong-y-te-pano89/right.jpg",
+        "panos/dich-vu-phong-y-te-pano89/back.jpg",
+        "panos/dich-vu-phong-y-te-pano89/left.jpg",
+        "panos/dich-vu-phong-y-te-pano89/up.jpg",
+        "panos/dich-vu-phong-y-te-pano89/down.jpg"
+      ],
+      "views": [
+        {
+          "file": "panos/dich-vu-phong-y-te-pano89/front.jpg",
+          "face": "front",
+          "yawDeg": 0,
+          "pitchDeg": 0,
+          "fovDeg": 90,
+          "tileUrlPattern": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/Tour360data/phongyte_02_89/0/0/%v_%u.jpg"
+        },
+        {
+          "file": "panos/dich-vu-phong-y-te-pano89/right.jpg",
+          "face": "right",
+          "yawDeg": 90,
+          "pitchDeg": 0,
+          "fovDeg": 90,
+          "tileUrlPattern": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/Tour360data/phongyte_02_89/1/0/%v_%u.jpg"
+        },
+        {
+          "file": "panos/dich-vu-phong-y-te-pano89/back.jpg",
+          "face": "back",
+          "yawDeg": 180,
+          "pitchDeg": 0,
+          "fovDeg": 90,
+          "tileUrlPattern": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/Tour360data/phongyte_02_89/2/0/%v_%u.jpg"
+        },
+        {
+          "file": "panos/dich-vu-phong-y-te-pano89/left.jpg",
+          "face": "left",
+          "yawDeg": -90,
+          "pitchDeg": 0,
+          "fovDeg": 90,
+          "tileUrlPattern": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/Tour360data/phongyte_02_89/3/0/%v_%u.jpg"
+        },
+        {
+          "file": "panos/dich-vu-phong-y-te-pano89/up.jpg",
+          "face": "up",
+          "yawDeg": 0,
+          "pitchDeg": -90,
+          "fovDeg": 90,
+          "tileUrlPattern": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/Tour360data/phongyte_02_89/4/0/%v_%u.jpg"
+        },
+        {
+          "file": "panos/dich-vu-phong-y-te-pano89/down.jpg",
+          "face": "down",
+          "yawDeg": 0,
+          "pitchDeg": 90,
+          "fovDeg": 90,
+          "tileUrlPattern": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/Tour360data/phongyte_02_89/5/0/%v_%u.jpg"
+        }
+      ]
+    },
+    {
+      "name": "Phòng y tế",
+      "titleVi": "Phòng y tế",
+      "titleEn": "Clinic",
+      "slug": "dich-vu-phong-y-te-pano90",
+      "sceneId": "pano90",
+      "groupId": "panogroup80",
+      "group": "Khu dịch vụ",
+      "groupEn": "Campus services",
+      "building": null,
+      "interior": true,
+      "sourceUrl": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/?s=pano90",
+      "location": null,
+      "files": [
+        "panos/dich-vu-phong-y-te-pano90/front.jpg",
+        "panos/dich-vu-phong-y-te-pano90/right.jpg",
+        "panos/dich-vu-phong-y-te-pano90/back.jpg",
+        "panos/dich-vu-phong-y-te-pano90/left.jpg",
+        "panos/dich-vu-phong-y-te-pano90/up.jpg",
+        "panos/dich-vu-phong-y-te-pano90/down.jpg"
+      ],
+      "views": [
+        {
+          "file": "panos/dich-vu-phong-y-te-pano90/front.jpg",
+          "face": "front",
+          "yawDeg": 0,
+          "pitchDeg": 0,
+          "fovDeg": 90,
+          "tileUrlPattern": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/Tour360data/phongyte_03_90/0/0/%v_%u.jpg"
+        },
+        {
+          "file": "panos/dich-vu-phong-y-te-pano90/right.jpg",
+          "face": "right",
+          "yawDeg": 90,
+          "pitchDeg": 0,
+          "fovDeg": 90,
+          "tileUrlPattern": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/Tour360data/phongyte_03_90/1/0/%v_%u.jpg"
+        },
+        {
+          "file": "panos/dich-vu-phong-y-te-pano90/back.jpg",
+          "face": "back",
+          "yawDeg": 180,
+          "pitchDeg": 0,
+          "fovDeg": 90,
+          "tileUrlPattern": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/Tour360data/phongyte_03_90/2/0/%v_%u.jpg"
+        },
+        {
+          "file": "panos/dich-vu-phong-y-te-pano90/left.jpg",
+          "face": "left",
+          "yawDeg": -90,
+          "pitchDeg": 0,
+          "fovDeg": 90,
+          "tileUrlPattern": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/Tour360data/phongyte_03_90/3/0/%v_%u.jpg"
+        },
+        {
+          "file": "panos/dich-vu-phong-y-te-pano90/up.jpg",
+          "face": "up",
+          "yawDeg": 0,
+          "pitchDeg": -90,
+          "fovDeg": 90,
+          "tileUrlPattern": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/Tour360data/phongyte_03_90/4/0/%v_%u.jpg"
+        },
+        {
+          "file": "panos/dich-vu-phong-y-te-pano90/down.jpg",
+          "face": "down",
+          "yawDeg": 0,
+          "pitchDeg": 90,
+          "fovDeg": 90,
+          "tileUrlPattern": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/Tour360data/phongyte_03_90/5/0/%v_%u.jpg"
+        }
+      ]
+    },
+    {
+      "name": "Phòng thiền",
+      "titleVi": "Phòng thiền",
+      "titleEn": "Meditation Room",
+      "slug": "dich-vu-phong-thien",
+      "sceneId": "pano87",
+      "groupId": "panogroup80",
+      "group": "Khu dịch vụ",
+      "groupEn": "Campus services",
+      "building": null,
+      "interior": true,
+      "sourceUrl": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/?s=pano87",
+      "location": null,
+      "files": [
+        "panos/dich-vu-phong-thien/front.jpg",
+        "panos/dich-vu-phong-thien/right.jpg",
+        "panos/dich-vu-phong-thien/back.jpg",
+        "panos/dich-vu-phong-thien/left.jpg",
+        "panos/dich-vu-phong-thien/up.jpg",
+        "panos/dich-vu-phong-thien/down.jpg"
+      ],
+      "views": [
+        {
+          "file": "panos/dich-vu-phong-thien/front.jpg",
+          "face": "front",
+          "yawDeg": 0,
+          "pitchDeg": 0,
+          "fovDeg": 90,
+          "tileUrlPattern": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/Tour360data/phongthien_87/0/0/%v_%u.jpg"
+        },
+        {
+          "file": "panos/dich-vu-phong-thien/right.jpg",
+          "face": "right",
+          "yawDeg": 90,
+          "pitchDeg": 0,
+          "fovDeg": 90,
+          "tileUrlPattern": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/Tour360data/phongthien_87/1/0/%v_%u.jpg"
+        },
+        {
+          "file": "panos/dich-vu-phong-thien/back.jpg",
+          "face": "back",
+          "yawDeg": 180,
+          "pitchDeg": 0,
+          "fovDeg": 90,
+          "tileUrlPattern": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/Tour360data/phongthien_87/2/0/%v_%u.jpg"
+        },
+        {
+          "file": "panos/dich-vu-phong-thien/left.jpg",
+          "face": "left",
+          "yawDeg": -90,
+          "pitchDeg": 0,
+          "fovDeg": 90,
+          "tileUrlPattern": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/Tour360data/phongthien_87/3/0/%v_%u.jpg"
+        },
+        {
+          "file": "panos/dich-vu-phong-thien/up.jpg",
+          "face": "up",
+          "yawDeg": 0,
+          "pitchDeg": -90,
+          "fovDeg": 90,
+          "tileUrlPattern": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/Tour360data/phongthien_87/4/0/%v_%u.jpg"
+        },
+        {
+          "file": "panos/dich-vu-phong-thien/down.jpg",
+          "face": "down",
+          "yawDeg": 0,
+          "pitchDeg": 90,
+          "fovDeg": 90,
+          "tileUrlPattern": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/Tour360data/phongthien_87/5/0/%v_%u.jpg"
+        }
+      ]
+    },
+    {
+      "name": "Căn tin 2",
+      "titleVi": "Căn tin 2",
+      "titleEn": "Canteen 2",
+      "slug": "can-tin-2",
+      "sceneId": "pano84",
+      "groupId": "panogroup80",
+      "group": "Khu dịch vụ",
+      "groupEn": "Campus services",
+      "building": null,
+      "interior": true,
+      "sourceUrl": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/?s=pano84",
+      "location": null,
+      "files": [
+        "panos/can-tin-2/front.jpg",
+        "panos/can-tin-2/right.jpg",
+        "panos/can-tin-2/back.jpg",
+        "panos/can-tin-2/left.jpg",
+        "panos/can-tin-2/up.jpg",
+        "panos/can-tin-2/down.jpg"
+      ],
+      "views": [
+        {
+          "file": "panos/can-tin-2/front.jpg",
+          "face": "front",
+          "yawDeg": 0,
+          "pitchDeg": 0,
+          "fovDeg": 90,
+          "tileUrlPattern": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/Tour360data/cangtin2_84/0/0/%v_%u.jpg"
+        },
+        {
+          "file": "panos/can-tin-2/right.jpg",
+          "face": "right",
+          "yawDeg": 90,
+          "pitchDeg": 0,
+          "fovDeg": 90,
+          "tileUrlPattern": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/Tour360data/cangtin2_84/1/0/%v_%u.jpg"
+        },
+        {
+          "file": "panos/can-tin-2/back.jpg",
+          "face": "back",
+          "yawDeg": 180,
+          "pitchDeg": 0,
+          "fovDeg": 90,
+          "tileUrlPattern": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/Tour360data/cangtin2_84/2/0/%v_%u.jpg"
+        },
+        {
+          "file": "panos/can-tin-2/left.jpg",
+          "face": "left",
+          "yawDeg": -90,
+          "pitchDeg": 0,
+          "fovDeg": 90,
+          "tileUrlPattern": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/Tour360data/cangtin2_84/3/0/%v_%u.jpg"
+        },
+        {
+          "file": "panos/can-tin-2/up.jpg",
+          "face": "up",
+          "yawDeg": 0,
+          "pitchDeg": -90,
+          "fovDeg": 90,
+          "tileUrlPattern": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/Tour360data/cangtin2_84/4/0/%v_%u.jpg"
+        },
+        {
+          "file": "panos/can-tin-2/down.jpg",
+          "face": "down",
+          "yawDeg": 0,
+          "pitchDeg": 90,
+          "fovDeg": 90,
+          "tileUrlPattern": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/Tour360data/cangtin2_84/5/0/%v_%u.jpg"
+        }
+      ]
+    },
+    {
+      "name": "Khu KTX A-B-C-D",
+      "titleVi": "Khu KTX A-B-C-D",
+      "titleEn": "Residence Halls A-B-C-D",
+      "slug": "ktx-abcd",
+      "sceneId": "pano108",
+      "groupId": "panogroup105",
+      "group": "Ký túc xá",
+      "groupEn": "Residence halls",
+      "building": null,
+      "interior": false,
+      "sourceUrl": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/?s=pano108",
+      "location": {
+        "latitude": 21.012783333333,
+        "longitude": 105.52636388889
+      },
+      "files": [
+        "panos/ktx-abcd/front.jpg",
+        "panos/ktx-abcd/right.jpg",
+        "panos/ktx-abcd/back.jpg",
+        "panos/ktx-abcd/left.jpg",
+        "panos/ktx-abcd/down.jpg"
+      ],
+      "views": [
+        {
+          "file": "panos/ktx-abcd/front.jpg",
+          "face": "front",
+          "yawDeg": 0,
+          "pitchDeg": 0,
+          "fovDeg": 90,
+          "tileUrlPattern": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/Tour360data/khuabcd_108/0/0/%v_%u.jpg"
+        },
+        {
+          "file": "panos/ktx-abcd/right.jpg",
+          "face": "right",
+          "yawDeg": 90,
+          "pitchDeg": 0,
+          "fovDeg": 90,
+          "tileUrlPattern": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/Tour360data/khuabcd_108/1/0/%v_%u.jpg"
+        },
+        {
+          "file": "panos/ktx-abcd/back.jpg",
+          "face": "back",
+          "yawDeg": 180,
+          "pitchDeg": 0,
+          "fovDeg": 90,
+          "tileUrlPattern": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/Tour360data/khuabcd_108/2/0/%v_%u.jpg"
+        },
+        {
+          "file": "panos/ktx-abcd/left.jpg",
+          "face": "left",
+          "yawDeg": -90,
+          "pitchDeg": 0,
+          "fovDeg": 90,
+          "tileUrlPattern": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/Tour360data/khuabcd_108/3/0/%v_%u.jpg"
+        },
+        {
+          "file": "panos/ktx-abcd/down.jpg",
+          "face": "down",
+          "yawDeg": 0,
+          "pitchDeg": 90,
+          "fovDeg": 90,
+          "tileUrlPattern": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/Tour360data/khuabcd_108/5/0/%v_%u.jpg"
+        }
+      ]
+    },
+    {
+      "name": "Khu KTX E-F-G-H",
+      "titleVi": "Khu KTX E-F-G-H",
+      "titleEn": "Residence Halls E-F-G-H",
+      "slug": "ktx-efgh",
+      "sceneId": "pano110",
+      "groupId": "panogroup105",
+      "group": "Ký túc xá",
+      "groupEn": "Residence halls",
+      "building": null,
+      "interior": false,
+      "sourceUrl": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/?s=pano110",
+      "location": {
+        "latitude": 21.012919444444,
+        "longitude": 105.52324444444
+      },
+      "files": [
+        "panos/ktx-efgh/front.jpg",
+        "panos/ktx-efgh/right.jpg",
+        "panos/ktx-efgh/back.jpg",
+        "panos/ktx-efgh/left.jpg",
+        "panos/ktx-efgh/down.jpg"
+      ],
+      "views": [
+        {
+          "file": "panos/ktx-efgh/front.jpg",
+          "face": "front",
+          "yawDeg": 0,
+          "pitchDeg": 0,
+          "fovDeg": 90,
+          "tileUrlPattern": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/Tour360data/khuefgh_110/0/0/%v_%u.jpg"
+        },
+        {
+          "file": "panos/ktx-efgh/right.jpg",
+          "face": "right",
+          "yawDeg": 90,
+          "pitchDeg": 0,
+          "fovDeg": 90,
+          "tileUrlPattern": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/Tour360data/khuefgh_110/1/0/%v_%u.jpg"
+        },
+        {
+          "file": "panos/ktx-efgh/back.jpg",
+          "face": "back",
+          "yawDeg": 180,
+          "pitchDeg": 0,
+          "fovDeg": 90,
+          "tileUrlPattern": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/Tour360data/khuefgh_110/2/0/%v_%u.jpg"
+        },
+        {
+          "file": "panos/ktx-efgh/left.jpg",
+          "face": "left",
+          "yawDeg": -90,
+          "pitchDeg": 0,
+          "fovDeg": 90,
+          "tileUrlPattern": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/Tour360data/khuefgh_110/3/0/%v_%u.jpg"
+        },
+        {
+          "file": "panos/ktx-efgh/down.jpg",
+          "face": "down",
+          "yawDeg": 0,
+          "pitchDeg": 90,
+          "fovDeg": 90,
+          "tileUrlPattern": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/Tour360data/khuefgh_110/5/0/%v_%u.jpg"
+        }
+      ]
+    },
+    {
+      "name": "Khu giặt là",
+      "titleVi": "Khu giặt là",
+      "titleEn": "Laundry Area",
+      "slug": "ktx-khu-giat-la",
+      "sceneId": "pano111",
+      "groupId": "panogroup105",
+      "group": "Ký túc xá",
+      "groupEn": "Residence halls",
+      "building": null,
+      "interior": false,
+      "sourceUrl": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/?s=pano111",
+      "location": null,
+      "files": [
+        "panos/ktx-khu-giat-la/front.jpg",
+        "panos/ktx-khu-giat-la/right.jpg",
+        "panos/ktx-khu-giat-la/back.jpg",
+        "panos/ktx-khu-giat-la/left.jpg",
+        "panos/ktx-khu-giat-la/up.jpg",
+        "panos/ktx-khu-giat-la/down.jpg"
+      ],
+      "views": [
+        {
+          "file": "panos/ktx-khu-giat-la/front.jpg",
+          "face": "front",
+          "yawDeg": 0,
+          "pitchDeg": 0,
+          "fovDeg": 90,
+          "tileUrlPattern": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/Tour360data/khugiatla_111/0/0/%v_%u.jpg"
+        },
+        {
+          "file": "panos/ktx-khu-giat-la/right.jpg",
+          "face": "right",
+          "yawDeg": 90,
+          "pitchDeg": 0,
+          "fovDeg": 90,
+          "tileUrlPattern": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/Tour360data/khugiatla_111/1/0/%v_%u.jpg"
+        },
+        {
+          "file": "panos/ktx-khu-giat-la/back.jpg",
+          "face": "back",
+          "yawDeg": 180,
+          "pitchDeg": 0,
+          "fovDeg": 90,
+          "tileUrlPattern": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/Tour360data/khugiatla_111/2/0/%v_%u.jpg"
+        },
+        {
+          "file": "panos/ktx-khu-giat-la/left.jpg",
+          "face": "left",
+          "yawDeg": -90,
+          "pitchDeg": 0,
+          "fovDeg": 90,
+          "tileUrlPattern": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/Tour360data/khugiatla_111/3/0/%v_%u.jpg"
+        },
+        {
+          "file": "panos/ktx-khu-giat-la/up.jpg",
+          "face": "up",
+          "yawDeg": 0,
+          "pitchDeg": -90,
+          "fovDeg": 90,
+          "tileUrlPattern": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/Tour360data/khugiatla_111/4/0/%v_%u.jpg"
+        },
+        {
+          "file": "panos/ktx-khu-giat-la/down.jpg",
+          "face": "down",
+          "yawDeg": 0,
+          "pitchDeg": 90,
+          "fovDeg": 90,
+          "tileUrlPattern": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/Tour360data/khugiatla_111/5/0/%v_%u.jpg"
+        }
+      ]
+    },
+    {
+      "name": "Phòng 4 giường",
+      "titleVi": "Phòng 4 giường",
+      "titleEn": "4-bed Room",
+      "slug": "ktx-phong-4-giuong",
+      "sceneId": "pano112",
+      "groupId": "panogroup105",
+      "group": "Ký túc xá",
+      "groupEn": "Residence halls",
+      "building": null,
+      "interior": true,
+      "sourceUrl": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/?s=pano112",
+      "location": null,
+      "files": [
+        "panos/ktx-phong-4-giuong/front.jpg",
+        "panos/ktx-phong-4-giuong/right.jpg",
+        "panos/ktx-phong-4-giuong/back.jpg",
+        "panos/ktx-phong-4-giuong/left.jpg",
+        "panos/ktx-phong-4-giuong/up.jpg",
+        "panos/ktx-phong-4-giuong/down.jpg"
+      ],
+      "views": [
+        {
+          "file": "panos/ktx-phong-4-giuong/front.jpg",
+          "face": "front",
+          "yawDeg": 0,
+          "pitchDeg": 0,
+          "fovDeg": 90,
+          "tileUrlPattern": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/Tour360data/phong4giuong_112/0/0/%v_%u.jpg"
+        },
+        {
+          "file": "panos/ktx-phong-4-giuong/right.jpg",
+          "face": "right",
+          "yawDeg": 90,
+          "pitchDeg": 0,
+          "fovDeg": 90,
+          "tileUrlPattern": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/Tour360data/phong4giuong_112/1/0/%v_%u.jpg"
+        },
+        {
+          "file": "panos/ktx-phong-4-giuong/back.jpg",
+          "face": "back",
+          "yawDeg": 180,
+          "pitchDeg": 0,
+          "fovDeg": 90,
+          "tileUrlPattern": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/Tour360data/phong4giuong_112/2/0/%v_%u.jpg"
+        },
+        {
+          "file": "panos/ktx-phong-4-giuong/left.jpg",
+          "face": "left",
+          "yawDeg": -90,
+          "pitchDeg": 0,
+          "fovDeg": 90,
+          "tileUrlPattern": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/Tour360data/phong4giuong_112/3/0/%v_%u.jpg"
+        },
+        {
+          "file": "panos/ktx-phong-4-giuong/up.jpg",
+          "face": "up",
+          "yawDeg": 0,
+          "pitchDeg": -90,
+          "fovDeg": 90,
+          "tileUrlPattern": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/Tour360data/phong4giuong_112/4/0/%v_%u.jpg"
+        },
+        {
+          "file": "panos/ktx-phong-4-giuong/down.jpg",
+          "face": "down",
+          "yawDeg": 0,
+          "pitchDeg": 90,
+          "fovDeg": 90,
+          "tileUrlPattern": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/Tour360data/phong4giuong_112/5/0/%v_%u.jpg"
+        }
+      ]
+    },
+    {
+      "name": "Phòng 6 giường",
+      "titleVi": "Phòng 6 giường",
+      "titleEn": "6-bed Room",
+      "slug": "ktx-phong-6-giuong",
+      "sceneId": "pano113",
+      "groupId": "panogroup105",
+      "group": "Ký túc xá",
+      "groupEn": "Residence halls",
+      "building": null,
+      "interior": true,
+      "sourceUrl": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/?s=pano113",
+      "location": null,
+      "files": [
+        "panos/ktx-phong-6-giuong/front.jpg",
+        "panos/ktx-phong-6-giuong/right.jpg",
+        "panos/ktx-phong-6-giuong/back.jpg",
+        "panos/ktx-phong-6-giuong/left.jpg",
+        "panos/ktx-phong-6-giuong/up.jpg",
+        "panos/ktx-phong-6-giuong/down.jpg"
+      ],
+      "views": [
+        {
+          "file": "panos/ktx-phong-6-giuong/front.jpg",
+          "face": "front",
+          "yawDeg": 0,
+          "pitchDeg": 0,
+          "fovDeg": 90,
+          "tileUrlPattern": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/Tour360data/phong6giuong_113/0/0/%v_%u.jpg"
+        },
+        {
+          "file": "panos/ktx-phong-6-giuong/right.jpg",
+          "face": "right",
+          "yawDeg": 90,
+          "pitchDeg": 0,
+          "fovDeg": 90,
+          "tileUrlPattern": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/Tour360data/phong6giuong_113/1/0/%v_%u.jpg"
+        },
+        {
+          "file": "panos/ktx-phong-6-giuong/back.jpg",
+          "face": "back",
+          "yawDeg": 180,
+          "pitchDeg": 0,
+          "fovDeg": 90,
+          "tileUrlPattern": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/Tour360data/phong6giuong_113/2/0/%v_%u.jpg"
+        },
+        {
+          "file": "panos/ktx-phong-6-giuong/left.jpg",
+          "face": "left",
+          "yawDeg": -90,
+          "pitchDeg": 0,
+          "fovDeg": 90,
+          "tileUrlPattern": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/Tour360data/phong6giuong_113/3/0/%v_%u.jpg"
+        },
+        {
+          "file": "panos/ktx-phong-6-giuong/up.jpg",
+          "face": "up",
+          "yawDeg": 0,
+          "pitchDeg": -90,
+          "fovDeg": 90,
+          "tileUrlPattern": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/Tour360data/phong6giuong_113/4/0/%v_%u.jpg"
+        },
+        {
+          "file": "panos/ktx-phong-6-giuong/down.jpg",
+          "face": "down",
+          "yawDeg": 0,
+          "pitchDeg": 90,
+          "fovDeg": 90,
+          "tileUrlPattern": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/Tour360data/phong6giuong_113/5/0/%v_%u.jpg"
+        }
+      ]
+    },
+    {
+      "name": "Street Work Out",
+      "titleVi": "Street Work Out",
+      "titleEn": "Street Workout",
+      "slug": "street-workout",
+      "sceneId": "pano100",
+      "groupId": "panogroup93",
+      "group": "Khu thể thao",
+      "groupEn": "Sports facilities",
+      "building": null,
+      "interior": false,
+      "sourceUrl": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/?s=pano100",
+      "location": null,
+      "files": [
+        "panos/street-workout/front.jpg",
+        "panos/street-workout/right.jpg",
+        "panos/street-workout/back.jpg",
+        "panos/street-workout/left.jpg"
+      ],
+      "views": [
+        {
+          "file": "panos/street-workout/front.jpg",
+          "face": "front",
+          "yawDeg": 0,
+          "pitchDeg": 0,
+          "fovDeg": 90,
+          "tileUrlPattern": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/Tour360data/streetworkout_100/0/0/%v_%u.jpg"
+        },
+        {
+          "file": "panos/street-workout/right.jpg",
+          "face": "right",
+          "yawDeg": 90,
+          "pitchDeg": 0,
+          "fovDeg": 90,
+          "tileUrlPattern": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/Tour360data/streetworkout_100/1/0/%v_%u.jpg"
+        },
+        {
+          "file": "panos/street-workout/back.jpg",
+          "face": "back",
+          "yawDeg": 180,
+          "pitchDeg": 0,
+          "fovDeg": 90,
+          "tileUrlPattern": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/Tour360data/streetworkout_100/2/0/%v_%u.jpg"
+        },
+        {
+          "file": "panos/street-workout/left.jpg",
+          "face": "left",
+          "yawDeg": -90,
+          "pitchDeg": 0,
+          "fovDeg": 90,
+          "tileUrlPattern": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/Tour360data/streetworkout_100/3/0/%v_%u.jpg"
+        }
+      ]
+    },
+    {
+      "name": "Sân bóng đá 1",
+      "titleVi": "Sân bóng đá 1",
+      "titleEn": "Football Field 1",
+      "slug": "san-bong-1",
+      "sceneId": "pano96",
+      "groupId": "panogroup93",
+      "group": "Khu thể thao",
+      "groupEn": "Sports facilities",
+      "building": null,
+      "interior": false,
+      "sourceUrl": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/?s=pano96",
+      "location": {
+        "latitude": 21.012138888889,
+        "longitude": 105.52652222222
+      },
+      "files": [
+        "panos/san-bong-1/front.jpg",
+        "panos/san-bong-1/right.jpg",
+        "panos/san-bong-1/back.jpg",
+        "panos/san-bong-1/left.jpg",
+        "panos/san-bong-1/down.jpg"
+      ],
+      "views": [
+        {
+          "file": "panos/san-bong-1/front.jpg",
+          "face": "front",
+          "yawDeg": 0,
+          "pitchDeg": 0,
+          "fovDeg": 90,
+          "tileUrlPattern": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/Tour360data/sanbongda2__96/0/0/%v_%u.jpg"
+        },
+        {
+          "file": "panos/san-bong-1/right.jpg",
+          "face": "right",
+          "yawDeg": 90,
+          "pitchDeg": 0,
+          "fovDeg": 90,
+          "tileUrlPattern": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/Tour360data/sanbongda2__96/1/0/%v_%u.jpg"
+        },
+        {
+          "file": "panos/san-bong-1/back.jpg",
+          "face": "back",
+          "yawDeg": 180,
+          "pitchDeg": 0,
+          "fovDeg": 90,
+          "tileUrlPattern": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/Tour360data/sanbongda2__96/2/0/%v_%u.jpg"
+        },
+        {
+          "file": "panos/san-bong-1/left.jpg",
+          "face": "left",
+          "yawDeg": -90,
+          "pitchDeg": 0,
+          "fovDeg": 90,
+          "tileUrlPattern": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/Tour360data/sanbongda2__96/3/0/%v_%u.jpg"
+        },
+        {
+          "file": "panos/san-bong-1/down.jpg",
+          "face": "down",
+          "yawDeg": 0,
+          "pitchDeg": 90,
+          "fovDeg": 90,
+          "tileUrlPattern": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/Tour360data/sanbongda2__96/5/0/%v_%u.jpg"
+        }
+      ]
+    },
+    {
+      "name": "Sân bóng đá 2",
+      "titleVi": "Sân bóng đá 2",
+      "titleEn": "Football Field 2",
+      "slug": "san-bong-2",
+      "sceneId": "pano94",
+      "groupId": "panogroup93",
+      "group": "Khu thể thao",
+      "groupEn": "Sports facilities",
+      "building": null,
+      "interior": false,
+      "sourceUrl": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/?s=pano94",
+      "location": {
+        "latitude": 21.012702777778,
+        "longitude": 105.52629722222
+      },
+      "files": [
+        "panos/san-bong-2/front.jpg",
+        "panos/san-bong-2/right.jpg",
+        "panos/san-bong-2/back.jpg",
+        "panos/san-bong-2/left.jpg",
+        "panos/san-bong-2/down.jpg"
+      ],
+      "views": [
+        {
+          "file": "panos/san-bong-2/front.jpg",
+          "face": "front",
+          "yawDeg": 0,
+          "pitchDeg": 0,
+          "fovDeg": 90,
+          "tileUrlPattern": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/Tour360data/sanbongda1_94/0/0/%v_%u.jpg"
+        },
+        {
+          "file": "panos/san-bong-2/right.jpg",
+          "face": "right",
+          "yawDeg": 90,
+          "pitchDeg": 0,
+          "fovDeg": 90,
+          "tileUrlPattern": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/Tour360data/sanbongda1_94/1/0/%v_%u.jpg"
+        },
+        {
+          "file": "panos/san-bong-2/back.jpg",
+          "face": "back",
+          "yawDeg": 180,
+          "pitchDeg": 0,
+          "fovDeg": 90,
+          "tileUrlPattern": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/Tour360data/sanbongda1_94/2/0/%v_%u.jpg"
+        },
+        {
+          "file": "panos/san-bong-2/left.jpg",
+          "face": "left",
+          "yawDeg": -90,
+          "pitchDeg": 0,
+          "fovDeg": 90,
+          "tileUrlPattern": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/Tour360data/sanbongda1_94/3/0/%v_%u.jpg"
+        },
+        {
+          "file": "panos/san-bong-2/down.jpg",
+          "face": "down",
+          "yawDeg": 0,
+          "pitchDeg": 90,
+          "fovDeg": 90,
+          "tileUrlPattern": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/Tour360data/sanbongda1_94/5/0/%v_%u.jpg"
+        }
+      ]
+    },
+    {
+      "name": "Sân bóng rỗ - bóng chuyền",
+      "titleVi": "Sân bóng rỗ - bóng chuyền",
+      "titleEn": "Basketball and Volleyball Courts",
+      "slug": "bong-ro-bong-chuyen",
+      "sceneId": "pano98",
+      "groupId": "panogroup93",
+      "group": "Khu thể thao",
+      "groupEn": "Sports facilities",
+      "building": null,
+      "interior": false,
+      "sourceUrl": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/?s=pano98",
+      "location": {
+        "latitude": 21.013477777778,
+        "longitude": 105.52781944444
+      },
+      "files": [
+        "panos/bong-ro-bong-chuyen/front.jpg",
+        "panos/bong-ro-bong-chuyen/right.jpg",
+        "panos/bong-ro-bong-chuyen/back.jpg",
+        "panos/bong-ro-bong-chuyen/left.jpg",
+        "panos/bong-ro-bong-chuyen/down.jpg"
+      ],
+      "views": [
+        {
+          "file": "panos/bong-ro-bong-chuyen/front.jpg",
+          "face": "front",
+          "yawDeg": 0,
+          "pitchDeg": 0,
+          "fovDeg": 90,
+          "tileUrlPattern": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/Tour360data/sanbongro_98/0/0/%v_%u.jpg"
+        },
+        {
+          "file": "panos/bong-ro-bong-chuyen/right.jpg",
+          "face": "right",
+          "yawDeg": 90,
+          "pitchDeg": 0,
+          "fovDeg": 90,
+          "tileUrlPattern": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/Tour360data/sanbongro_98/1/0/%v_%u.jpg"
+        },
+        {
+          "file": "panos/bong-ro-bong-chuyen/back.jpg",
+          "face": "back",
+          "yawDeg": 180,
+          "pitchDeg": 0,
+          "fovDeg": 90,
+          "tileUrlPattern": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/Tour360data/sanbongro_98/2/0/%v_%u.jpg"
+        },
+        {
+          "file": "panos/bong-ro-bong-chuyen/left.jpg",
+          "face": "left",
+          "yawDeg": -90,
+          "pitchDeg": 0,
+          "fovDeg": 90,
+          "tileUrlPattern": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/Tour360data/sanbongro_98/3/0/%v_%u.jpg"
+        },
+        {
+          "file": "panos/bong-ro-bong-chuyen/down.jpg",
+          "face": "down",
+          "yawDeg": 0,
+          "pitchDeg": 90,
+          "fovDeg": 90,
+          "tileUrlPattern": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/Tour360data/sanbongro_98/5/0/%v_%u.jpg"
+        }
+      ]
+    },
+    {
+      "name": "Võ đường 1",
+      "titleVi": "Võ đường 1",
+      "titleEn": "Martial Arts Pavilion 1",
+      "slug": "vo-duong-3",
+      "sceneId": "pano104",
+      "groupId": "panogroup93",
+      "group": "Khu thể thao",
+      "groupEn": "Sports facilities",
+      "building": null,
+      "interior": true,
+      "sourceUrl": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/?s=pano104",
+      "location": null,
+      "files": [
+        "panos/vo-duong-3/front.jpg",
+        "panos/vo-duong-3/right.jpg",
+        "panos/vo-duong-3/back.jpg",
+        "panos/vo-duong-3/left.jpg",
+        "panos/vo-duong-3/up.jpg",
+        "panos/vo-duong-3/down.jpg"
+      ],
+      "views": [
+        {
+          "file": "panos/vo-duong-3/front.jpg",
+          "face": "front",
+          "yawDeg": 0,
+          "pitchDeg": 0,
+          "fovDeg": 90,
+          "tileUrlPattern": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/Tour360data/voduong3_104/0/0/%v_%u.jpg"
+        },
+        {
+          "file": "panos/vo-duong-3/right.jpg",
+          "face": "right",
+          "yawDeg": 90,
+          "pitchDeg": 0,
+          "fovDeg": 90,
+          "tileUrlPattern": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/Tour360data/voduong3_104/1/0/%v_%u.jpg"
+        },
+        {
+          "file": "panos/vo-duong-3/back.jpg",
+          "face": "back",
+          "yawDeg": 180,
+          "pitchDeg": 0,
+          "fovDeg": 90,
+          "tileUrlPattern": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/Tour360data/voduong3_104/2/0/%v_%u.jpg"
+        },
+        {
+          "file": "panos/vo-duong-3/left.jpg",
+          "face": "left",
+          "yawDeg": -90,
+          "pitchDeg": 0,
+          "fovDeg": 90,
+          "tileUrlPattern": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/Tour360data/voduong3_104/3/0/%v_%u.jpg"
+        },
+        {
+          "file": "panos/vo-duong-3/up.jpg",
+          "face": "up",
+          "yawDeg": 0,
+          "pitchDeg": -90,
+          "fovDeg": 90,
+          "tileUrlPattern": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/Tour360data/voduong3_104/4/0/%v_%u.jpg"
+        },
+        {
+          "file": "panos/vo-duong-3/down.jpg",
+          "face": "down",
+          "yawDeg": 0,
+          "pitchDeg": 90,
+          "fovDeg": 90,
+          "tileUrlPattern": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/Tour360data/voduong3_104/5/0/%v_%u.jpg"
+        }
+      ]
+    },
+    {
+      "name": "Võ đường 2",
+      "titleVi": "Võ đường 2",
+      "titleEn": "Martial Arts Pavilion 2",
+      "slug": "vo-duong-2",
+      "sceneId": "pano103",
+      "groupId": "panogroup93",
+      "group": "Khu thể thao",
+      "groupEn": "Sports facilities",
+      "building": null,
+      "interior": true,
+      "sourceUrl": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/?s=pano103",
+      "location": null,
+      "files": [
+        "panos/vo-duong-2/front.jpg",
+        "panos/vo-duong-2/right.jpg",
+        "panos/vo-duong-2/back.jpg",
+        "panos/vo-duong-2/left.jpg",
+        "panos/vo-duong-2/up.jpg",
+        "panos/vo-duong-2/down.jpg"
+      ],
+      "views": [
+        {
+          "file": "panos/vo-duong-2/front.jpg",
+          "face": "front",
+          "yawDeg": 0,
+          "pitchDeg": 0,
+          "fovDeg": 90,
+          "tileUrlPattern": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/Tour360data/voduong2__2__103/0/0/%v_%u.jpg"
+        },
+        {
+          "file": "panos/vo-duong-2/right.jpg",
+          "face": "right",
+          "yawDeg": 90,
+          "pitchDeg": 0,
+          "fovDeg": 90,
+          "tileUrlPattern": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/Tour360data/voduong2__2__103/1/0/%v_%u.jpg"
+        },
+        {
+          "file": "panos/vo-duong-2/back.jpg",
+          "face": "back",
+          "yawDeg": 180,
+          "pitchDeg": 0,
+          "fovDeg": 90,
+          "tileUrlPattern": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/Tour360data/voduong2__2__103/2/0/%v_%u.jpg"
+        },
+        {
+          "file": "panos/vo-duong-2/left.jpg",
+          "face": "left",
+          "yawDeg": -90,
+          "pitchDeg": 0,
+          "fovDeg": 90,
+          "tileUrlPattern": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/Tour360data/voduong2__2__103/3/0/%v_%u.jpg"
+        },
+        {
+          "file": "panos/vo-duong-2/up.jpg",
+          "face": "up",
+          "yawDeg": 0,
+          "pitchDeg": -90,
+          "fovDeg": 90,
+          "tileUrlPattern": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/Tour360data/voduong2__2__103/4/0/%v_%u.jpg"
+        },
+        {
+          "file": "panos/vo-duong-2/down.jpg",
+          "face": "down",
+          "yawDeg": 0,
+          "pitchDeg": 90,
+          "fovDeg": 90,
+          "tileUrlPattern": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/Tour360data/voduong2__2__103/5/0/%v_%u.jpg"
+        }
+      ]
+    },
+    {
+      "name": "Võ đường 3",
+      "titleVi": "Võ đường 3",
+      "titleEn": "Martial Arts Pavilion 3",
+      "slug": "vo-duong-1",
+      "sceneId": "pano102",
+      "groupId": "panogroup93",
+      "group": "Khu thể thao",
+      "groupEn": "Sports facilities",
+      "building": null,
+      "interior": true,
+      "sourceUrl": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/?s=pano102",
+      "location": null,
+      "files": [
+        "panos/vo-duong-1/front.jpg",
+        "panos/vo-duong-1/right.jpg",
+        "panos/vo-duong-1/back.jpg",
+        "panos/vo-duong-1/left.jpg",
+        "panos/vo-duong-1/up.jpg",
+        "panos/vo-duong-1/down.jpg"
+      ],
+      "views": [
+        {
+          "file": "panos/vo-duong-1/front.jpg",
+          "face": "front",
+          "yawDeg": 0,
+          "pitchDeg": 0,
+          "fovDeg": 90,
+          "tileUrlPattern": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/Tour360data/voduong1_102/0/0/%v_%u.jpg"
+        },
+        {
+          "file": "panos/vo-duong-1/right.jpg",
+          "face": "right",
+          "yawDeg": 90,
+          "pitchDeg": 0,
+          "fovDeg": 90,
+          "tileUrlPattern": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/Tour360data/voduong1_102/1/0/%v_%u.jpg"
+        },
+        {
+          "file": "panos/vo-duong-1/back.jpg",
+          "face": "back",
+          "yawDeg": 180,
+          "pitchDeg": 0,
+          "fovDeg": 90,
+          "tileUrlPattern": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/Tour360data/voduong1_102/2/0/%v_%u.jpg"
+        },
+        {
+          "file": "panos/vo-duong-1/left.jpg",
+          "face": "left",
+          "yawDeg": -90,
+          "pitchDeg": 0,
+          "fovDeg": 90,
+          "tileUrlPattern": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/Tour360data/voduong1_102/3/0/%v_%u.jpg"
+        },
+        {
+          "file": "panos/vo-duong-1/up.jpg",
+          "face": "up",
+          "yawDeg": 0,
+          "pitchDeg": -90,
+          "fovDeg": 90,
+          "tileUrlPattern": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/Tour360data/voduong1_102/4/0/%v_%u.jpg"
+        },
+        {
+          "file": "panos/vo-duong-1/down.jpg",
+          "face": "down",
+          "yawDeg": 0,
+          "pitchDeg": 90,
+          "fovDeg": 90,
+          "tileUrlPattern": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/Tour360data/voduong1_102/5/0/%v_%u.jpg"
+        }
+      ]
+    },
+    {
+      "name": "Sân bóng đá 3 & 4",
+      "titleVi": "Sân bóng đá 3 & 4",
+      "titleEn": "Football Field 3 & 4",
+      "slug": "san-bong-3-va-4",
+      "sceneId": "pano97",
+      "groupId": "panogroup93",
+      "group": "Khu thể thao",
+      "groupEn": "Sports facilities",
+      "building": null,
+      "interior": false,
+      "sourceUrl": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/?s=pano97",
+      "location": {
+        "latitude": 21.014202777778,
+        "longitude": 105.52304166667
+      },
+      "files": [
+        "panos/san-bong-3-va-4/front.jpg",
+        "panos/san-bong-3-va-4/right.jpg",
+        "panos/san-bong-3-va-4/back.jpg",
+        "panos/san-bong-3-va-4/left.jpg",
+        "panos/san-bong-3-va-4/down.jpg"
+      ],
+      "views": [
+        {
+          "file": "panos/san-bong-3-va-4/front.jpg",
+          "face": "front",
+          "yawDeg": 0,
+          "pitchDeg": 0,
+          "fovDeg": 90,
+          "tileUrlPattern": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/Tour360data/sanbongda34_97/0/0/%v_%u.jpg"
+        },
+        {
+          "file": "panos/san-bong-3-va-4/right.jpg",
+          "face": "right",
+          "yawDeg": 90,
+          "pitchDeg": 0,
+          "fovDeg": 90,
+          "tileUrlPattern": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/Tour360data/sanbongda34_97/1/0/%v_%u.jpg"
+        },
+        {
+          "file": "panos/san-bong-3-va-4/back.jpg",
+          "face": "back",
+          "yawDeg": 180,
+          "pitchDeg": 0,
+          "fovDeg": 90,
+          "tileUrlPattern": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/Tour360data/sanbongda34_97/2/0/%v_%u.jpg"
+        },
+        {
+          "file": "panos/san-bong-3-va-4/left.jpg",
+          "face": "left",
+          "yawDeg": -90,
+          "pitchDeg": 0,
+          "fovDeg": 90,
+          "tileUrlPattern": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/Tour360data/sanbongda34_97/3/0/%v_%u.jpg"
+        },
+        {
+          "file": "panos/san-bong-3-va-4/down.jpg",
+          "face": "down",
+          "yawDeg": 0,
+          "pitchDeg": 90,
+          "fovDeg": 90,
+          "tileUrlPattern": "https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/Tour360data/sanbongda34_97/5/0/%v_%u.jpg"
+        }
+      ]
+    }
+  ]
+}

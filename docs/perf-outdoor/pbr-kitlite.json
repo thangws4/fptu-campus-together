@@ -1,0 +1,111 @@
+{
+  "chromeRoots": [
+    "12987 /opt/google/chrome/chrome http://localhost:5173/",
+    "2213213 /opt/google/chrome/chrome --disable-field-trial-config --disable-background-networking --disable-background-timer-throttling --disable-backgrounding-occluded-windows --disable-back-forward-cache --disable-breakpad --disable-component-extensions-with-background-pages --disable-component-update --no-default-browser-check --disable-default-apps --disable-dev-shm-usage --disable-edgeupdater --disable-extensions --disable-features=AvoidUnnecessaryBeforeUnloadCheckSync,DestroyProfileOnBrowserClose,HttpsUpgrades,HttpsFirstBalancedModeAutoEnable,LensOverlay,MediaRouter,PaintHolding,ThirdPartyStoragePartitioning,AvoidCorsURLLoaderRestartOnRedirect,TcpPortRandomizationWin,OptimizationHints,NetworkTimeServiceQuerying,AimEnabled,PreconnectToSearch,msForceBrowserSignIn,msEdgeUpdateLaunchServicesPreferredVersion --enable-features=CDPScreenshotNewSurface,SkipListAccountsWithoutGaiaCookies --allow-pre-commit-input --disable-hang-monitor --disable-ipc-flooding-protection --disable-popup-blocking --disable-prompt-on-repost --disable-renderer-backgrounding --disable-updater-scheduler --force-color-profile=srgb --metrics-recording-only --optimization-guide-performance-class=8 --no-first-run --password-store=basic --use-mock-keychain --no-service-autorun --disable-search-engine-choice-screen --unsafely-disable-devtools-self-xss-warnings --enable-unsafe-swiftshader --edge-skip-compat-layer-relaunch --disable-stack-profiler --disable-infobars --disable-sync --do-not-de-elevate --headless --hide-scrollbars --mute-audio --blink-settings=primaryHoverType=2,availableHoverTypes=2,primaryPointerType=4,availablePointerTypes=4 --disable-blink-features=AutomationControlled --user-data-dir=/tmp/playwright_chromiumdev_profile-SBmyyj --remote-debugging-pipe --no-startup-window",
+    "2273468 /opt/google/chrome/chrome --disable-field-trial-config --disable-background-networking --disable-background-timer-throttling --disable-backgrounding-occluded-windows --disable-back-forward-cache --disable-breakpad --disable-component-extensions-with-background-pages --disable-component-update --no-default-browser-check --disable-default-apps --disable-dev-shm-usage --disable-edgeupdater --disable-extensions --disable-features=AvoidUnnecessaryBeforeUnloadCheckSync,DestroyProfileOnBrowserClose,HttpsUpgrades,HttpsFirstBalancedModeAutoEnable,LensOverlay,MediaRouter,PaintHolding,ThirdPartyStoragePartitioning,AvoidCorsURLLoaderRestartOnRedirect,TcpPortRandomizationWin,OptimizationHints,NetworkTimeServiceQuerying,AimEnabled,PreconnectToSearch,msForceBrowserSignIn,msEdgeUpdateLaunchServicesPreferredVersion --enable-features=CDPScreenshotNewSurface,SkipListAccountsWithoutGaiaCookies --allow-pre-commit-input --disable-hang-monitor --disable-ipc-flooding-protection --disable-popup-blocking --disable-prompt-on-repost --disable-renderer-backgrounding --disable-updater-scheduler --force-color-profile=srgb --metrics-recording-only --optimization-guide-performance-class=8 --no-first-run --password-store=basic --use-mock-keychain --no-service-autorun --disable-search-engine-choice-screen --unsafely-disable-devtools-self-xss-warnings --enable-unsafe-swiftshader --edge-skip-compat-layer-relaunch --disable-stack-profiler --disable-infobars --disable-sync --do-not-de-elevate --headless --hide-scrollbars --mute-audio --blink-settings=primaryHoverType=2,availableHoverTypes=2,primaryPointerType=4,availablePointerTypes=4 --disable-blink-features=AutomationControlled --user-data-dir=/tmp/playwright_chromiumdev_profile-dKOiUF --remote-debugging-pipe --no-startup-window"
+  ],
+  "rows": [
+    {
+      "tabs": 1,
+      "tab": 1,
+      "view": "Alpha",
+      "fps": 47.89,
+      "p95": 50,
+      "cpuP95": 27.4,
+      "submitP95": 27,
+      "gpuP95": 17.93,
+      "calls": 199,
+      "triangles": 452255,
+      "programs": 63,
+      "scale": 1,
+      "gpu": "ANGLE (Intel, Mesa Intel(R) Iris(R) Xe Graphics (TGL GT2), OpenGL ES 3.2)",
+      "timer": true,
+      "three": "183",
+      "visible": "visible",
+      "resolution": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "tabs": 1,
+      "tab": 1,
+      "view": "Đường 30m",
+      "fps": 47.4,
+      "p95": 33.4,
+      "cpuP95": 32.9,
+      "submitP95": 31.5,
+      "gpuP95": 14.79,
+      "calls": 253,
+      "triangles": 683169,
+      "programs": 63,
+      "scale": 1,
+      "gpu": "ANGLE (Intel, Mesa Intel(R) Iris(R) Xe Graphics (TGL GT2), OpenGL ES 3.2)",
+      "timer": true,
+      "three": "183",
+      "visible": "visible",
+      "resolution": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "tabs": 1,
+      "tab": 1,
+      "view": "Topview",
+      "fps": 49.32,
+      "p95": 33.4,
+      "cpuP95": 29.1,
+      "submitP95": 28.9,
+      "gpuP95": 16.98,
+      "calls": 638,
+      "triangles": 928405,
+      "programs": 63,
+      "scale": 1,
+      "gpu": "ANGLE (Intel, Mesa Intel(R) Iris(R) Xe Graphics (TGL GT2), OpenGL ES 3.2)",
+      "timer": true,
+      "three": "183",
+      "visible": "visible",
+      "resolution": [
+        1920,
+        1080
+      ]
+    }
+  ],
+  "views": [
+    {
+      "id": "alpha",
+      "name": "Alpha",
+      "eye": [
+        254.57111735701983,
+        9,
+        110.63326511441657
+      ],
+      "aim": [
+        244.3,
+        9,
+        59.6
+      ]
+    },
+    {
+      "id": "avenue",
+      "name": "Đường 30m",
+      "eye": [
+        -12,
+        4.4,
+        24
+      ],
+      "aim": [
+        112,
+        4.7,
+        24
+      ]
+    },
+    {
+      "id": "topview",
+      "name": "Topview",
+      "overhead": true
+    }
+  ],
+  "errors": []
+}

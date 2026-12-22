@@ -1,0 +1,82 @@
+{
+  "chromeRoots": [
+    "12987 /opt/google/chrome/chrome http://localhost:5173/"
+  ],
+  "rows": [
+    {
+      "tabs": 1,
+      "tab": 1,
+      "view": "Alpha",
+      "fps": 60,
+      "p95": 16.8,
+      "cpuP95": 3.4,
+      "submitP95": 2.9,
+      "gpuP95": 9.21,
+      "calls": 131,
+      "triangles": 272168,
+      "programs": 28,
+      "scale": 1,
+      "gpu": "ANGLE (Intel, Mesa Intel(R) Iris(R) Xe Graphics (TGL GT2), OpenGL ES 3.2)",
+      "timer": true,
+      "three": "183",
+      "visible": "visible",
+      "resolution": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "tabs": 1,
+      "tab": 1,
+      "view": "Đường 30m",
+      "fps": 60,
+      "p95": 16.8,
+      "cpuP95": 4.1,
+      "submitP95": 3.7,
+      "gpuP95": 13.28,
+      "calls": 171,
+      "triangles": 424820,
+      "programs": 28,
+      "scale": 1,
+      "gpu": "ANGLE (Intel, Mesa Intel(R) Iris(R) Xe Graphics (TGL GT2), OpenGL ES 3.2)",
+      "timer": true,
+      "three": "183",
+      "visible": "visible",
+      "resolution": [
+        1920,
+        1080
+      ]
+    }
+  ],
+  "views": [
+    {
+      "id": "alpha",
+      "name": "Alpha",
+      "eye": [
+        254.57111735701983,
+        9,
+        110.63326511441657
+      ],
+      "aim": [
+        244.3,
+        9,
+        59.6
+      ]
+    },
+    {
+      "id": "avenue",
+      "name": "Đường 30m",
+      "eye": [
+        -12,
+        4.4,
+        24
+      ],
+      "aim": [
+        112,
+        4.7,
+        24
+      ]
+    }
+  ],
+  "errors": []
+}

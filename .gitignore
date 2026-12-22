@@ -1,0 +1,22 @@
+node_modules/
+dist/
+.wrangler/
+.playwright-cli/
+graphify-out/
+__pycache__/
+tools/.tmp/
+.env*
+.dev.vars*
+*.log
+.DS_Store
+
+# Downloaded tour strings; contains the tour vendor's API key
+reference/.messages.xml
+
+# Bulk review captures (~1 GB); notes and poses stay tracked
+docs/screenshots/review-opus/**/*.png
+docs/screenshots/review-opus/**/*.jpg
+docs/screenshots/review-campus/**/*.png
+docs/screenshots/review-campus/**/*.jpg
+docs/screenshots/audit/**/*.png
+docs/screenshots/audit/**/*.jpg

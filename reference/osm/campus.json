@@ -1,0 +1,5333 @@
+{
+ "source": "© OpenStreetMap contributors, ODbL 1.0",
+ "origin": {
+  "lat": 21.01386573,
+  "lon": 105.524827895
+ },
+ "axes": "x = đông (m), z = nam (m); angleDeg = góc cạnh dài so với trục +x, chiều kim đồng hồ khi nhìn từ trên xuống",
+ "features": [
+  {
+   "osm": "way/544568413",
+   "kind": "highway:service",
+   "name": "",
+   "tags": {
+    "highway": "service",
+    "lit": "no",
+    "service": "driveway",
+    "surface": "paving_stones"
+   },
+   "closed": false,
+   "points": [
+    [
+     138.64,
+     96.18
+    ],
+    [
+     111.7,
+     106.59
+    ]
+   ]
+  },
+  {
+   "osm": "way/544568414",
+   "kind": "highway:service",
+   "name": "",
+   "tags": {
+    "highway": "service",
+    "lit": "no",
+    "parking:both": "no",
+    "service": "driveway",
+    "surface": "paving_stones"
+   },
+   "closed": false,
+   "points": [
+    [
+     51.38,
+     184.26
+    ],
+    [
+     44.36,
+     175.61
+    ],
+    [
+     35.26,
+     164.4
+    ],
+    [
+     8.13,
+     130.97
+    ],
+    [
+     -7.31,
+     111.94
+    ],
+    [
+     -41.75,
+     69.49
+    ],
+    [
+     -61.55,
+     45.09
+    ]
+   ]
+  },
+  {
+   "osm": "way/544568416",
+   "kind": "highway:service",
+   "name": "",
+   "tags": {
+    "cycleway:both": "shared_lane",
+    "cycleway:both:lane": "pictogram",
+    "highway": "service",
+    "lit": "no",
+    "service": "driveway",
+    "smoothness": "excellent",
+    "surface": "paving_stones"
+   },
+   "closed": false,
+   "points": [
+    [
+     -226.15,
+     22.46
+    ],
+    [
+     -217.68,
+     36.24
+    ],
+    [
+     -182.97,
+     82.44
+    ],
+    [
+     -152.39,
+     117.85
+    ],
+    [
+     -148.81,
+     121.99
+    ],
+    [
+     -119.12,
+     156.4
+    ],
+    [
+     -106.43,
+     171.44
+    ],
+    [
+     -82.89,
+     197.98
+    ]
+   ]
+  },
+  {
+   "osm": "way/544568417",
+   "kind": "highway:service",
+   "name": "",
+   "tags": {
+    "highway": "service",
+    "service": "driveway",
+    "surface": "paving_stones"
+   },
+   "closed": false,
+   "points": [
+    [
+     51.38,
+     184.26
+    ],
+    [
+     51.76,
+     189.68
+    ],
+    [
+     48.58,
+     195.52
+    ]
+   ]
+  },
+  {
+   "osm": "way/544568418",
+   "kind": "highway:footway",
+   "name": "",
+   "tags": {
+    "highway": "footway"
+   },
+   "closed": false,
+   "points": [
+    [
+     -148.81,
+     121.99
+    ],
+    [
+     -133.91,
+     122.02
+    ]
+   ]
+  },
+  {
+   "osm": "way/544568419",
+   "kind": "highway:footway",
+   "name": "",
+   "tags": {
+    "highway": "footway"
+   },
+   "closed": false,
+   "points": [
+    [
+     -119.12,
+     156.4
+    ],
+    [
+     -105.47,
+     156.81
+    ]
+   ]
+  },
+  {
+   "osm": "way/544568420",
+   "kind": "highway:footway",
+   "name": "",
+   "tags": {
+    "highway": "footway",
+    "lit": "yes",
+    "smoothness": "excellent",
+    "surface": "paving_stones"
+   },
+   "closed": false,
+   "points": [
+    [
+     -107.39,
+     81.8
+    ],
+    [
+     -40.23,
+     170.95
+    ],
+    [
+     -14.41,
+     197.14
+    ]
+   ]
+  },
+  {
+   "osm": "way/544568422",
+   "kind": "highway:service",
+   "name": "",
+   "tags": {
+    "cycleway:both": "shared_lane",
+    "cycleway:both:lane": "pictogram",
+    "highway": "service",
+    "lit": "no",
+    "service": "driveway",
+    "surface": "paving_stones"
+   },
+   "closed": false,
+   "points": [
+    [
+     -61.55,
+     45.09
+    ],
+    [
+     -61.49,
+     36.71
+    ],
+    [
+     -61.39,
+     23.36
+    ]
+   ]
+  },
+  {
+   "osm": "way/544568423",
+   "kind": "highway:footway",
+   "name": "",
+   "tags": {
+    "highway": "footway",
+    "lit": "no",
+    "surface": "paving_stones"
+   },
+   "closed": false,
+   "points": [
+    [
+     123.33,
+     189.79
+    ],
+    [
+     92.85,
+     155.85
+    ],
+    [
+     73.77,
+     133.19
+    ],
+    [
+     42.01,
+     95.46
+    ],
+    [
+     14.85,
+     63.19
+    ],
+    [
+     -3.0,
+     37.03
+    ],
+    [
+     -12.14,
+     23.63
+    ]
+   ]
+  },
+  {
+   "osm": "way/544568426",
+   "kind": "highway:footway",
+   "name": "",
+   "tags": {
+    "highway": "footway",
+    "lit": "yes",
+    "smoothness": "excellent",
+    "surface": "paving_stones"
+   },
+   "closed": false,
+   "points": [
+    [
+     27.23,
+     -7.13
+    ],
+    [
+     41.27,
+     -18.12
+    ],
+    [
+     106.44,
+     -70.38
+    ],
+    [
+     118.42,
+     -80.13
+    ],
+    [
+     177.21,
+     -132.1
+    ]
+   ]
+  },
+  {
+   "osm": "way/544568431",
+   "kind": "natural:water",
+   "name": "",
+   "tags": {
+    "natural": "water",
+    "water": "pond"
+   },
+   "closed": true,
+   "points": [
+    [
+     -47.98,
+     79.27
+    ],
+    [
+     -56.46,
+     81.89
+    ],
+    [
+     -62.71,
+     89.62
+    ],
+    [
+     -63.82,
+     97.04
+    ],
+    [
+     -62.3,
+     104.99
+    ],
+    [
+     -66.54,
+     111.35
+    ],
+    [
+     -67.99,
+     120.51
+    ],
+    [
+     -64.31,
+     127.51
+    ],
+    [
+     -58.71,
+     131.01
+    ],
+    [
+     -47.97,
+     133.88
+    ],
+    [
+     -41.08,
+     140.89
+    ],
+    [
+     -32.44,
+     160.31
+    ],
+    [
+     -23.84,
+     168.32
+    ],
+    [
+     -14.81,
+     174.64
+    ],
+    [
+     -6.65,
+     185.3
+    ],
+    [
+     5.32,
+     188.37
+    ],
+    [
+     21.22,
+     189.29
+    ],
+    [
+     26.18,
+     188.73
+    ],
+    [
+     29.22,
+     185.3
+    ],
+    [
+     29.7,
+     177.35
+    ],
+    [
+     20.9,
+     169.07
+    ],
+    [
+     18.33,
+     163.01
+    ],
+    [
+     16.73,
+     156.65
+    ],
+    [
+     2.96,
+     138.33
+    ],
+    [
+     -21.04,
+     109.61
+    ],
+    [
+     -38.64,
+     86.4
+    ],
+    [
+     -47.98,
+     79.27
+    ]
+   ],
+   "center": [
+    -23.4,
+    142.0
+   ],
+   "length": 135.1,
+   "width": 45.7,
+   "angleDeg": 51.3,
+   "areaM2": 4605
+  },
+  {
+   "osm": "way/544568432",
+   "kind": "leisure:pitch:soccer",
+   "name": "",
+   "tags": {
+    "leisure": "pitch",
+    "sport": "soccer"
+   },
+   "closed": true,
+   "points": [
+    [
+     141.18,
+     131.46
+    ],
+    [
+     154.28,
+     147.42
+    ],
+    [
+     124.26,
+     173.48
+    ],
+    [
+     110.74,
+     156.46
+    ],
+    [
+     141.18,
+     131.46
+    ]
+   ],
+   "center": [
+    132.7,
+    152.5
+   ],
+   "length": 39.7,
+   "width": 21.7,
+   "angleDeg": -39.4,
+   "areaM2": 838
+  },
+  {
+   "osm": "way/550534421",
+   "kind": "building:yes",
+   "name": "Căng tin 1",
+   "tags": {
+    "air_conditioning": "no",
+    "amenity": "fast_food",
+    "building": "yes",
+    "building:colour": "#ffe0a0",
+    "cuisine": "vietnamese",
+    "diet:kosher": "no",
+    "diet:vegetarian": "no",
+    "fast_food": "cafeteria",
+    "indoor_seating": "yes",
+    "name": "Căng tin 1",
+    "name:en": "Canteen 1",
+    "outdoor_seating": "pedestrian_zone",
+    "smoking": "no",
+    "wheelchair": "no"
+   },
+   "closed": true,
+   "points": [
+    [
+     -35.45,
+     67.16
+    ],
+    [
+     -4.92,
+     41.11
+    ],
+    [
+     31.54,
+     85.65
+    ],
+    [
+     -1.22,
+     111.61
+    ],
+    [
+     -35.45,
+     67.16
+    ]
+   ],
+   "center": [
+    -2.9,
+    76.6
+   ],
+   "length": 57.6,
+   "width": 41.8,
+   "angleDeg": 50.7,
+   "areaM2": 2327
+  },
+  {
+   "osm": "way/550534422",
+   "kind": "building:dormitory",
+   "name": "Dom A",
+   "tags": {
+    "building": "dormitory",
+    "name": "Dom A"
+   },
+   "closed": true,
+   "points": [
+    [
+     22.29,
+     69.42
+    ],
+    [
+     35.89,
+     86.33
+    ],
+    [
+     81.47,
+     86.89
+    ],
+    [
+     81.45,
+     77.99
+    ],
+    [
+     81.43,
+     69.91
+    ],
+    [
+     22.29,
+     69.42
+    ]
+   ],
+   "center": [
+    51.9,
+    78.2
+   ],
+   "length": 59.3,
+   "width": 17.0,
+   "angleDeg": 0.5,
+   "areaM2": 884
+  },
+  {
+   "osm": "way/550534423",
+   "kind": "building:dormitory",
+   "name": "Dom B",
+   "tags": {
+    "building": "dormitory",
+    "name": "Dom B"
+   },
+   "closed": true,
+   "points": [
+    [
+     50.95,
+     103.3
+    ],
+    [
+     64.55,
+     120.22
+    ],
+    [
+     110.14,
+     120.77
+    ],
+    [
+     110.12,
+     112.69
+    ],
+    [
+     110.08,
+     103.79
+    ],
+    [
+     50.95,
+     103.3
+    ]
+   ],
+   "center": [
+    80.5,
+    112.0
+   ],
+   "length": 59.3,
+   "width": 17.0,
+   "angleDeg": 0.5,
+   "areaM2": 884
+  },
+  {
+   "osm": "way/550534424",
+   "kind": "building:dormitory",
+   "name": "Dom F",
+   "tags": {
+    "building": "dormitory",
+    "name": "Dom F"
+   },
+   "closed": true,
+   "points": [
+    [
+     -52.04,
+     167.73
+    ],
+    [
+     -65.96,
+     149.99
+    ],
+    [
+     -105.7,
+     149.94
+    ],
+    [
+     -105.47,
+     156.81
+    ],
+    [
+     -105.61,
+     168.16
+    ],
+    [
+     -52.04,
+     167.73
+    ]
+   ],
+   "center": [
+    -78.9,
+    158.8
+   ],
+   "length": 53.6,
+   "width": 18.2,
+   "angleDeg": -0.5,
+   "areaM2": 838
+  },
+  {
+   "osm": "way/550534425",
+   "kind": "building:dormitory",
+   "name": "Dom E",
+   "tags": {
+    "building": "dormitory",
+    "name": "Dom E"
+   },
+   "closed": true,
+   "points": [
+    [
+     -74.43,
+     132.65
+    ],
+    [
+     -88.21,
+     115.9
+    ],
+    [
+     -133.81,
+     115.84
+    ],
+    [
+     -133.91,
+     122.02
+    ],
+    [
+     -133.57,
+     132.82
+    ],
+    [
+     -74.43,
+     132.65
+    ]
+   ],
+   "center": [
+    -104.2,
+    124.2
+   ],
+   "length": 59.5,
+   "width": 17.0,
+   "angleDeg": -0.2,
+   "areaM2": 885
+  },
+  {
+   "osm": "way/550534429",
+   "kind": "building:dormitory",
+   "name": "Dom C",
+   "tags": {
+    "building": "dormitory",
+    "name": "Dom C"
+   },
+   "closed": true,
+   "points": [
+    [
+     78.35,
+     141.0
+    ],
+    [
+     64.76,
+     124.07
+    ],
+    [
+     19.17,
+     123.49
+    ],
+    [
+     19.19,
+     130.42
+    ],
+    [
+     19.21,
+     140.47
+    ],
+    [
+     78.35,
+     141.0
+    ]
+   ],
+   "center": [
+    48.8,
+    132.2
+   ],
+   "length": 59.3,
+   "width": 17.0,
+   "angleDeg": 0.5,
+   "areaM2": 884
+  },
+  {
+   "osm": "way/550534430",
+   "kind": "building:dormitory",
+   "name": "Dom D",
+   "tags": {
+    "building": "dormitory",
+    "name": "Dom D"
+   },
+   "closed": true,
+   "points": [
+    [
+     107.08,
+     175.82
+    ],
+    [
+     105.41,
+     173.73
+    ],
+    [
+     93.5,
+     158.9
+    ],
+    [
+     47.91,
+     158.32
+    ],
+    [
+     47.92,
+     164.39
+    ],
+    [
+     47.95,
+     175.29
+    ],
+    [
+     107.08,
+     175.82
+    ]
+   ],
+   "center": [
+    77.5,
+    167.1
+   ],
+   "length": 59.3,
+   "width": 17.0,
+   "angleDeg": 0.5,
+   "areaM2": 884
+  },
+  {
+   "osm": "way/550534432",
+   "kind": "highway:path",
+   "name": "",
+   "tags": {
+    "highway": "path",
+    "smoothness": "excellent",
+    "surface": "paving_stones"
+   },
+   "closed": false,
+   "points": [
+    [
+     41.16,
+     176.49
+    ],
+    [
+     44.36,
+     175.61
+    ]
+   ]
+  },
+  {
+   "osm": "way/550534434",
+   "kind": "highway:path",
+   "name": "",
+   "tags": {
+    "highway": "path",
+    "smoothness": "excellent",
+    "surface": "paving_stones"
+   },
+   "closed": false,
+   "points": [
+    [
+     -10.02,
+     112.91
+    ],
+    [
+     -7.31,
+     111.94
+    ]
+   ]
+  },
+  {
+   "osm": "way/550534436",
+   "kind": "highway:service",
+   "name": "",
+   "tags": {
+    "highway": "service",
+    "lit": "yes",
+    "service": "driveway",
+    "smoothness": "excellent",
+    "surface": "paving_stones"
+   },
+   "closed": false,
+   "points": [
+    [
+     277.68,
+     63.01
+    ],
+    [
+     311.62,
+     103.86
+    ]
+   ]
+  },
+  {
+   "osm": "way/550534437",
+   "kind": "highway:footway",
+   "name": "",
+   "tags": {
+    "highway": "footway",
+    "lit": "no",
+    "smoothness": "excellent",
+    "surface": "paving_stones"
+   },
+   "closed": false,
+   "points": [
+    [
+     73.77,
+     133.19
+    ],
+    [
+     82.59,
+     129.23
+    ],
+    [
+     91.05,
+     127.95
+    ],
+    [
+     100.43,
+     127.22
+    ],
+    [
+     109.44,
+     128.32
+    ],
+    [
+     115.89,
+     130.52
+    ],
+    [
+     122.13,
+     134.54
+    ],
+    [
+     127.1,
+     132.71
+    ],
+    [
+     133.91,
+     130.52
+    ],
+    [
+     143.3,
+     128.87
+    ],
+    [
+     160.07,
+     122.61
+    ]
+   ]
+  },
+  {
+   "osm": "way/550534438",
+   "kind": "highway:path",
+   "name": "",
+   "tags": {
+    "highway": "path",
+    "lit": "no",
+    "smoothness": "excellent",
+    "surface": "paving_stones"
+   },
+   "closed": false,
+   "points": [
+    [
+     92.85,
+     155.85
+    ],
+    [
+     101.9,
+     153.01
+    ],
+    [
+     110.18,
+     148.81
+    ],
+    [
+     117.35,
+     143.14
+    ],
+    [
+     121.22,
+     137.46
+    ],
+    [
+     122.13,
+     134.54
+    ]
+   ]
+  },
+  {
+   "osm": "way/550534439",
+   "kind": "highway:footway",
+   "name": "",
+   "tags": {
+    "highway": "footway",
+    "lit": "yes",
+    "smoothness": "excellent",
+    "surface": "paving_stones"
+   },
+   "closed": false,
+   "points": [
+    [
+     14.85,
+     63.19
+    ],
+    [
+     24.21,
+     56.95
+    ],
+    [
+     35.87,
+     52.61
+    ],
+    [
+     45.34,
+     50.67
+    ],
+    [
+     56.25,
+     52.12
+    ],
+    [
+     67.42,
+     55.01
+    ],
+    [
+     75.67,
+     58.63
+    ],
+    [
+     84.42,
+     65.64
+    ],
+    [
+     89.79,
+     71.4
+    ]
+   ]
+  },
+  {
+   "osm": "way/550534440",
+   "kind": "highway:footway",
+   "name": "",
+   "tags": {
+    "highway": "footway",
+    "lit": "no",
+    "smoothness": "excellent",
+    "surface": "paving_stones"
+   },
+   "closed": false,
+   "points": [
+    [
+     56.21,
+     187.25
+    ],
+    [
+     65.0,
+     185.09
+    ],
+    [
+     73.73,
+     184.13
+    ],
+    [
+     82.23,
+     184.13
+    ],
+    [
+     89.76,
+     185.33
+    ],
+    [
+     96.07,
+     188.23
+    ],
+    [
+     102.13,
+     192.57
+    ],
+    [
+     106.06,
+     194.22
+    ]
+   ]
+  },
+  {
+   "osm": "way/550534444",
+   "kind": "highway:path",
+   "name": "",
+   "tags": {
+    "highway": "path"
+   },
+   "closed": false,
+   "points": [
+    [
+     8.13,
+     130.97
+    ],
+    [
+     19.19,
+     130.42
+    ]
+   ]
+  },
+  {
+   "osm": "way/550534445",
+   "kind": "highway:path",
+   "name": "",
+   "tags": {
+    "highway": "path"
+   },
+   "closed": false,
+   "points": [
+    [
+     35.26,
+     164.4
+    ],
+    [
+     47.92,
+     164.39
+    ]
+   ]
+  },
+  {
+   "osm": "way/550534452",
+   "kind": "highway:footway",
+   "name": "",
+   "tags": {
+    "highway": "footway",
+    "lit": "yes"
+   },
+   "closed": false,
+   "points": [
+    [
+     -106.43,
+     171.44
+    ],
+    [
+     -40.23,
+     170.95
+    ]
+   ]
+  },
+  {
+   "osm": "way/550535266",
+   "kind": "building:university",
+   "name": "Alpha",
+   "tags": {
+    "building": "university",
+    "name": "Alpha"
+   },
+   "closed": true,
+   "points": [
+    [
+     186.87,
+     90.43
+    ],
+    [
+     200.81,
+     106.68
+    ],
+    [
+     235.86,
+     79.65
+    ],
+    [
+     259.76,
+     60.32
+    ],
+    [
+     300.63,
+     27.26
+    ],
+    [
+     288.23,
+     12.69
+    ],
+    [
+     246.43,
+     46.06
+    ],
+    [
+     186.87,
+     90.43
+    ]
+   ],
+   "center": [
+    244.3,
+    59.6
+   ],
+   "length": 128.7,
+   "width": 21.4,
+   "angleDeg": -37.6,
+   "areaM2": 2561
+  },
+  {
+   "osm": "way/550535267",
+   "kind": "highway:footway",
+   "name": "",
+   "tags": {
+    "highway": "footway",
+    "lit": "yes",
+    "smoothness": "excellent",
+    "surface": "paving_stones"
+   },
+   "closed": false,
+   "points": [
+    [
+     118.14,
+     12.64
+    ],
+    [
+     116.62,
+     -0.42
+    ],
+    [
+     107.02,
+     -10.67
+    ],
+    [
+     99.65,
+     -19.27
+    ],
+    [
+     97.25,
+     -28.51
+    ],
+    [
+     98.85,
+     -36.79
+    ],
+    [
+     101.73,
+     -43.95
+    ],
+    [
+     105.25,
+     -50.0
+    ],
+    [
+     107.82,
+     -56.85
+    ],
+    [
+     106.44,
+     -70.38
+    ]
+   ]
+  },
+  {
+   "osm": "way/550535268",
+   "kind": "highway:footway",
+   "name": "",
+   "tags": {
+    "highway": "footway",
+    "lit": "yes",
+    "smoothness": "excellent",
+    "surface": "paving_stones"
+   },
+   "closed": false,
+   "points": [
+    [
+     106.93,
+     52.69
+    ],
+    [
+     113.83,
+     49.1
+    ],
+    [
+     119.68,
+     46.46
+    ],
+    [
+     125.82,
+     45.35
+    ],
+    [
+     130.84,
+     45.91
+    ],
+    [
+     138.09,
+     48.95
+    ],
+    [
+     141.9,
+     50.68
+    ],
+    [
+     146.92,
+     52.34
+    ],
+    [
+     155.84,
+     54.07
+    ],
+    [
+     163.79,
+     54.28
+    ],
+    [
+     172.99,
+     51.37
+    ],
+    [
+     179.12,
+     48.18
+    ],
+    [
+     182.61,
+     45.96
+    ],
+    [
+     185.75,
+     39.02
+    ],
+    [
+     190.56,
+     28.38
+    ]
+   ]
+  },
+  {
+   "osm": "way/550535269",
+   "kind": "highway:path",
+   "name": "",
+   "tags": {
+    "highway": "path",
+    "lit": "yes",
+    "smoothness": "excellent",
+    "surface": "paving_stones"
+   },
+   "closed": false,
+   "points": [
+    [
+     210.25,
+     117.83
+    ],
+    [
+     208.05,
+     115.24
+    ],
+    [
+     200.81,
+     106.68
+    ],
+    [
+     186.87,
+     90.43
+    ],
+    [
+     182.92,
+     85.8
+    ],
+    [
+     155.84,
+     54.07
+    ]
+   ]
+  },
+  {
+   "osm": "way/550535281",
+   "kind": "building:university",
+   "name": "Beta",
+   "tags": {
+    "building": "university",
+    "name": "Beta"
+   },
+   "closed": true,
+   "points": [
+    [
+     40.23,
+     -9.21
+    ],
+    [
+     51.07,
+     4.69
+    ],
+    [
+     68.0,
+     27.07
+    ],
+    [
+     89.73,
+     12.34
+    ],
+    [
+     104.34,
+     -1.75
+    ],
+    [
+     73.98,
+     -36.31
+    ],
+    [
+     40.23,
+     -9.21
+    ]
+   ],
+   "center": [
+    72.4,
+    -4.4
+   ],
+   "length": 47.8,
+   "width": 46.4,
+   "angleDeg": 51.2,
+   "areaM2": 2096
+  },
+  {
+   "osm": "way/550535283",
+   "kind": "highway:footway",
+   "name": "",
+   "tags": {
+    "highway": "footway",
+    "lit": "no",
+    "smoothness": "excellent",
+    "surface": "paving_stones"
+   },
+   "closed": false,
+   "points": [
+    [
+     42.01,
+     95.46
+    ],
+    [
+     47.74,
+     92.15
+    ],
+    [
+     56.39,
+     92.15
+    ],
+    [
+     63.43,
+     94.85
+    ],
+    [
+     73.52,
+     96.45
+    ],
+    [
+     93.06,
+     96.29
+    ],
+    [
+     109.08,
+     95.33
+    ],
+    [
+     126.96,
+     81.76
+    ]
+   ]
+  },
+  {
+   "osm": "way/569386679",
+   "kind": "leisure:pitch:soccer",
+   "name": "",
+   "tags": {
+    "leisure": "pitch",
+    "lit": "yes",
+    "sport": "soccer",
+    "surface": "grass"
+   },
+   "closed": true,
+   "points": [
+    [
+     133.32,
+     194.05
+    ],
+    [
+     172.63,
+     162.54
+    ],
+    [
+     189.12,
+     181.44
+    ],
+    [
+     150.22,
+     215.05
+    ],
+    [
+     133.32,
+     194.05
+    ]
+   ],
+   "center": [
+    160.9,
+    188.0
+   ],
+   "length": 51.4,
+   "width": 26.9,
+   "angleDeg": -40.8,
+   "areaM2": 1324
+  },
+  {
+   "osm": "way/737887574",
+   "kind": "amenity:driver_training",
+   "name": "Sân tập lái ô tô Hòa Lạc",
+   "tags": {
+    "amenity": "driver_training",
+    "landuse": "commercial",
+    "name": "Sân tập lái ô tô Hòa Lạc"
+   },
+   "closed": true,
+   "points": [
+    [
+     -108.44,
+     210.47
+    ],
+    [
+     -104.38,
+     220.53
+    ],
+    [
+     -43.18,
+     372.08
+    ],
+    [
+     24.85,
+     315.54
+    ],
+    [
+     -36.22,
+     212.13
+    ],
+    [
+     -108.44,
+     210.47
+    ]
+   ],
+   "center": [
+    -36.8,
+    275.5
+   ],
+   "length": 174.3,
+   "width": 84.3,
+   "angleDeg": 68.0,
+   "areaM2": 11026
+  },
+  {
+   "osm": "way/800878327",
+   "kind": "amenity:university",
+   "name": "Trường Đại học FPT",
+   "tags": {
+    "amenity": "university",
+    "check_date": "2025-01-06",
+    "education": "university",
+    "name": "Trường Đại học FPT",
+    "name:en": "FPT University",
+    "opening_hours": "Mo-Su 07:00-22:00",
+    "website": "https://hanoi.fpt.edu.vn/",
+    "wikidata": "Q610220",
+    "wikipedia": "en:FPT University"
+   },
+   "closed": true,
+   "points": [
+    [
+     -284.65,
+     -74.03
+    ],
+    [
+     -268.69,
+     86.07
+    ],
+    [
+     -254.57,
+     119.38
+    ],
+    [
+     -181.73,
+     208.17
+    ],
+    [
+     -122.63,
+     207.0
+    ],
+    [
+     124.95,
+     199.67
+    ],
+    [
+     146.16,
+     224.75
+    ],
+    [
+     264.82,
+     125.66
+    ],
+    [
+     365.27,
+     39.35
+    ],
+    [
+     362.13,
+     35.51
+    ],
+    [
+     314.15,
+     -19.93
+    ],
+    [
+     207.38,
+     -147.34
+    ],
+    [
+     200.45,
+     -149.0
+    ],
+    [
+     68.07,
+     -151.44
+    ],
+    [
+     -24.36,
+     -149.77
+    ],
+    [
+     -166.78,
+     -152.18
+    ],
+    [
+     -166.45,
+     -136.57
+    ],
+    [
+     -165.6,
+     -96.69
+    ],
+    [
+     -165.45,
+     -89.54
+    ],
+    [
+     -252.46,
+     -79.08
+    ],
+    [
+     -284.65,
+     -74.03
+    ]
+   ],
+   "center": [
+    39.3,
+    35.4
+   ],
+   "length": 651.9,
+   "width": 374.7,
+   "angleDeg": 1.1,
+   "areaM2": 184077
+  },
+  {
+   "osm": "way/845086914",
+   "kind": "natural:water",
+   "name": "",
+   "tags": {
+    "natural": "water"
+   },
+   "closed": true,
+   "points": [
+    [
+     -21.29,
+     217.26
+    ],
+    [
+     -2.89,
+     254.41
+    ],
+    [
+     8.27,
+     263.0
+    ],
+    [
+     20.53,
+     253.58
+    ],
+    [
+     11.05,
+     236.67
+    ],
+    [
+     14.4,
+     234.46
+    ],
+    [
+     24.03,
+     252.47
+    ],
+    [
+     22.35,
+     257.87
+    ],
+    [
+     17.61,
+     261.76
+    ],
+    [
+     14.96,
+     265.64
+    ],
+    [
+     11.2,
+     270.22
+    ],
+    [
+     13.98,
+     273.26
+    ],
+    [
+     24.86,
+     270.5
+    ],
+    [
+     33.78,
+     276.31
+    ],
+    [
+     39.64,
+     279.5
+    ],
+    [
+     44.93,
+     282.0
+    ],
+    [
+     55.67,
+     281.58
+    ],
+    [
+     62.5,
+     277.98
+    ],
+    [
+     69.89,
+     270.91
+    ],
+    [
+     72.96,
+     261.48
+    ],
+    [
+     73.24,
+     250.67
+    ],
+    [
+     74.07,
+     240.69
+    ],
+    [
+     76.31,
+     234.31
+    ],
+    [
+     79.51,
+     230.99
+    ],
+    [
+     75.75,
+     225.17
+    ],
+    [
+     71.57,
+     220.18
+    ],
+    [
+     68.35,
+     214.35
+    ],
+    [
+     64.18,
+     212.41
+    ],
+    [
+     44.24,
+     212.41
+    ],
+    [
+     23.32,
+     212.27
+    ],
+    [
+     -9.72,
+     211.03
+    ],
+    [
+     -18.64,
+     211.31
+    ],
+    [
+     -21.29,
+     217.26
+    ]
+   ],
+   "center": [
+    28.7,
+    246.7
+   ],
+   "length": 101.0,
+   "width": 69.9,
+   "angleDeg": 1.1,
+   "areaM2": 4938
+  },
+  {
+   "osm": "way/896482616",
+   "kind": "highway:residential",
+   "name": "",
+   "tags": {
+    "cycleway:both": "shared_lane",
+    "cycleway:both:lane": "pictogram",
+    "destination": "Đường Vào FPT Cụm 1 Thôn 3",
+    "highway": "residential",
+    "lit": "no",
+    "maxspeed": "50",
+    "parking:both": "no",
+    "sidewalk": "no",
+    "surface": "asphalt"
+   },
+   "closed": false,
+   "points": [
+    [
+     -578.31,
+     -62.85
+    ],
+    [
+     -491.41,
+     -62.04
+    ],
+    [
+     -431.55,
+     -65.07
+    ],
+    [
+     -358.78,
+     -66.68
+    ],
+    [
+     -333.86,
+     -69.28
+    ],
+    [
+     -320.72,
+     -72.88
+    ],
+    [
+     -308.8,
+     -77.96
+    ]
+   ]
+  },
+  {
+   "osm": "way/896532095",
+   "kind": "highway:service",
+   "name": "",
+   "tags": {
+    "highway": "service",
+    "lit": "no",
+    "smoothness": "intermediate",
+    "surface": "asphalt"
+   },
+   "closed": false,
+   "points": [
+    [
+     -68.0,
+     272.29
+    ],
+    [
+     -63.65,
+     269.64
+    ],
+    [
+     -47.08,
+     259.55
+    ],
+    [
+     -20.25,
+     247.63
+    ]
+   ]
+  },
+  {
+   "osm": "way/896532096",
+   "kind": "highway:service",
+   "name": "",
+   "tags": {
+    "highway": "service",
+    "lit": "no",
+    "smoothness": "intermediate",
+    "surface": "asphalt"
+   },
+   "closed": false,
+   "points": [
+    [
+     -20.4,
+     336.47
+    ],
+    [
+     -34.54,
+     311.94
+    ],
+    [
+     -37.19,
+     309.03
+    ],
+    [
+     -45.13,
+     310.0
+    ],
+    [
+     -50.43,
+     310.28
+    ],
+    [
+     -53.5,
+     307.09
+    ],
+    [
+     -68.0,
+     272.29
+    ],
+    [
+     -71.9,
+     257.19
+    ],
+    [
+     -75.81,
+     235.42
+    ]
+   ]
+  },
+  {
+   "osm": "way/896532097",
+   "kind": "highway:service",
+   "name": "",
+   "tags": {
+    "highway": "service",
+    "lit": "no",
+    "smoothness": "intermediate",
+    "surface": "asphalt"
+   },
+   "closed": false,
+   "points": [
+    [
+     -12.83,
+     331.57
+    ],
+    [
+     -47.08,
+     259.55
+    ],
+    [
+     -71.6,
+     213.73
+    ]
+   ]
+  },
+  {
+   "osm": "way/896532098",
+   "kind": "highway:service",
+   "name": "",
+   "tags": {
+    "highway": "service",
+    "lit": "no",
+    "smoothness": "intermediate",
+    "surface": "asphalt"
+   },
+   "closed": false,
+   "points": [
+    [
+     -44.71,
+     348.66
+    ],
+    [
+     -38.58,
+     348.25
+    ],
+    [
+     -20.4,
+     336.47
+    ],
+    [
+     -16.77,
+     334.11
+    ],
+    [
+     -12.83,
+     331.57
+    ],
+    [
+     18.03,
+     311.57
+    ]
+   ]
+  },
+  {
+   "osm": "way/896532099",
+   "kind": "highway:service",
+   "name": "",
+   "tags": {
+    "highway": "service",
+    "smoothness": "excellent",
+    "surface": "asphalt"
+   },
+   "closed": false,
+   "points": [
+    [
+     30.34,
+     333.38
+    ],
+    [
+     18.03,
+     311.57
+    ]
+   ]
+  },
+  {
+   "osm": "way/896532100",
+   "kind": "highway:service",
+   "name": "",
+   "tags": {
+    "highway": "service",
+    "lit": "no",
+    "smoothness": "intermediate",
+    "surface": "asphalt"
+   },
+   "closed": false,
+   "points": [
+    [
+     18.03,
+     311.57
+    ],
+    [
+     -20.25,
+     247.63
+    ],
+    [
+     -34.12,
+     224.47
+    ],
+    [
+     -36.62,
+     217.82
+    ],
+    [
+     -40.53,
+     214.91
+    ],
+    [
+     -71.6,
+     213.73
+    ],
+    [
+     -99.23,
+     212.69
+    ],
+    [
+     -102.71,
+     214.35
+    ],
+    [
+     -104.38,
+     220.53
+    ],
+    [
+     -82.36,
+     270.22
+    ],
+    [
+     -47.64,
+     346.73
+    ],
+    [
+     -44.71,
+     348.66
+    ]
+   ]
+  },
+  {
+   "osm": "way/954172767",
+   "kind": "highway:track",
+   "name": "",
+   "tags": {
+    "cycleway:both": "shared_lane",
+    "cycleway:both:lane": "pictogram",
+    "highway": "track",
+    "lit": "no",
+    "parking:both": "no",
+    "sidewalk": "no"
+   },
+   "closed": false,
+   "points": [
+    [
+     -175.78,
+     -485.19
+    ],
+    [
+     -196.4,
+     -414.51
+    ],
+    [
+     -204.77,
+     -385.68
+    ],
+    [
+     -211.75,
+     -357.68
+    ],
+    [
+     -213.69,
+     -347.7
+    ],
+    [
+     -212.02,
+     -339.1
+    ],
+    [
+     -207.56,
+     -322.47
+    ],
+    [
+     -207.28,
+     -311.11
+    ],
+    [
+     -203.1,
+     -282.0
+    ],
+    [
+     -179.39,
+     -200.23
+    ],
+    [
+     -175.78,
+     -192.73
+    ],
+    [
+     -168.52,
+     -188.86
+    ],
+    [
+     -153.19,
+     -189.97
+    ],
+    [
+     -104.11,
+     -202.44
+    ],
+    [
+     -91.01,
+     -207.43
+    ],
+    [
+     -81.24,
+     -207.71
+    ],
+    [
+     -63.68,
+     -203.55
+    ],
+    [
+     13.29,
+     -177.76
+    ]
+   ]
+  },
+  {
+   "osm": "way/954174292",
+   "kind": "highway:residential",
+   "name": "",
+   "tags": {
+    "cycleway:both": "shared_lane",
+    "cycleway:both:lane": "pictogram",
+    "highway": "residential",
+    "lane_markings": "no",
+    "lit": "no",
+    "maxspeed": "50",
+    "maxspeed:type": "VN:urban",
+    "parking:both": "no",
+    "sidewalk": "no",
+    "smoothness": "excellent",
+    "surface": "asphalt"
+   },
+   "closed": false,
+   "points": [
+    [
+     -509.14,
+     106.1
+    ],
+    [
+     -446.25,
+     113.31
+    ],
+    [
+     -363.31,
+     120.52
+    ],
+    [
+     -312.68,
+     123.56
+    ]
+   ]
+  },
+  {
+   "osm": "way/954175278",
+   "kind": "highway:residential",
+   "name": "",
+   "tags": {
+    "cycleway:both": "shared_lane",
+    "cycleway:both:lane": "pictogram",
+    "highway": "residential",
+    "lane_markings": "no",
+    "lit": "no",
+    "maxspeed": "50",
+    "parking:both": "no",
+    "sidewalk": "no",
+    "surface": "asphalt"
+   },
+   "closed": false,
+   "points": [
+    [
+     -358.78,
+     -66.68
+    ],
+    [
+     -357.56,
+     -29.28
+    ],
+    [
+     -354.1,
+     -13.35
+    ],
+    [
+     -350.59,
+     49.44
+    ],
+    [
+     -357.53,
+     108.62
+    ],
+    [
+     -363.31,
+     120.52
+    ]
+   ]
+  },
+  {
+   "osm": "way/957207342",
+   "kind": "highway:track",
+   "name": "",
+   "tags": {
+    "highway": "track",
+    "lit": "no",
+    "sac_scale": "hiking",
+    "source": "maxar",
+    "surface": "dirt"
+   },
+   "closed": false,
+   "points": [
+    [
+     -403.59,
+     445.95
+    ],
+    [
+     -416.99,
+     286.38
+    ]
+   ]
+  },
+  {
+   "osm": "way/973583622",
+   "kind": "highway:tertiary",
+   "name": "Vòng Xoay Đường N16 - Đường N14",
+   "tags": {
+    "cycleway:left": "no",
+    "cycleway:right": "shared_lane",
+    "cycleway:right:lane": "pictogram",
+    "highway": "tertiary",
+    "junction": "roundabout",
+    "lanes": "2",
+    "lit": "yes",
+    "maxspeed": "50",
+    "maxspeed:type": "VN:urban",
+    "name": "Vòng Xoay Đường N16 - Đường N14",
+    "parking:both": "no",
+    "sidewalk:left": "separate",
+    "sidewalk:right": "yes",
+    "sidewalk:right:surface": "paving_stones",
+    "smoothness": "excellent",
+    "surface": "asphalt"
+   },
+   "closed": false,
+   "points": [
+    [
+     -78.02,
+     419.74
+    ],
+    [
+     -85.44,
+     413.52
+    ],
+    [
+     -95.45,
+     409.51
+    ],
+    [
+     -106.21,
+     408.9
+    ],
+    [
+     -116.6,
+     411.77
+    ],
+    [
+     -125.52,
+     417.78
+    ],
+    [
+     -132.03,
+     426.33
+    ],
+    [
+     -135.44,
+     436.51
+    ]
+   ]
+  },
+  {
+   "osm": "way/1143860950",
+   "kind": "highway:footway",
+   "name": "",
+   "tags": {
+    "highway": "footway",
+    "lit": "yes",
+    "smoothness": "excellent",
+    "surface": "paving_stones"
+   },
+   "closed": false,
+   "points": [
+    [
+     137.28,
+     -132.13
+    ],
+    [
+     102.95,
+     -93.14
+    ],
+    [
+     27.23,
+     -7.13
+    ]
+   ]
+  },
+  {
+   "osm": "way/1143860951",
+   "kind": "highway:service",
+   "name": "",
+   "tags": {
+    "highway": "service",
+    "lit": "no",
+    "service": "driveway",
+    "surface": "paving_stones"
+   },
+   "closed": false,
+   "points": [
+    [
+     303.42,
+     -9.32
+    ],
+    [
+     206.14,
+     -125.28
+    ],
+    [
+     201.03,
+     -130.09
+    ],
+    [
+     195.61,
+     -131.45
+    ],
+    [
+     177.21,
+     -132.1
+    ],
+    [
+     137.28,
+     -132.13
+    ],
+    [
+     124.2,
+     -132.22
+    ],
+    [
+     58.55,
+     -132.68
+    ],
+    [
+     48.75,
+     -133.39
+    ],
+    [
+     9.53,
+     -133.96
+    ],
+    [
+     -135.05,
+     -136.1
+    ],
+    [
+     -166.45,
+     -136.57
+    ],
+    [
+     -417.03,
+     -138.39
+    ],
+    [
+     -426.37,
+     -82.65
+    ],
+    [
+     -501.77,
+     -80.79
+    ]
+   ]
+  },
+  {
+   "osm": "way/1143860952",
+   "kind": "highway:service",
+   "name": "",
+   "tags": {
+    "highway": "service",
+    "lit": "no",
+    "service": "driveway"
+   },
+   "closed": false,
+   "points": [
+    [
+     65.16,
+     -146.23
+    ],
+    [
+     64.63,
+     -140.53
+    ],
+    [
+     58.55,
+     -132.68
+    ]
+   ]
+  },
+  {
+   "osm": "way/1143860953",
+   "kind": "highway:footway",
+   "name": "",
+   "tags": {
+    "highway": "footway",
+    "lit": "yes",
+    "smoothness": "excellent",
+    "surface": "paving_stones"
+   },
+   "closed": false,
+   "points": [
+    [
+     45.97,
+     23.95
+    ],
+    [
+     42.3,
+     10.94
+    ],
+    [
+     37.01,
+     5.47
+    ],
+    [
+     27.23,
+     -7.13
+    ],
+    [
+     13.47,
+     -20.84
+    ],
+    [
+     2.55,
+     -30.39
+    ],
+    [
+     -11.29,
+     -41.03
+    ],
+    [
+     -23.34,
+     -49.23
+    ],
+    [
+     -39.4,
+     -57.44
+    ],
+    [
+     -54.88,
+     -63.59
+    ],
+    [
+     -58.35,
+     -64.98
+    ],
+    [
+     -82.45,
+     -71.19
+    ],
+    [
+     -94.52,
+     -72.45
+    ],
+    [
+     -105.87,
+     -73.63
+    ],
+    [
+     -129.51,
+     -72.97
+    ],
+    [
+     -154.72,
+     -67.64
+    ],
+    [
+     -177.25,
+     -59.88
+    ],
+    [
+     -198.22,
+     -49.01
+    ],
+    [
+     -219.19,
+     -33.49
+    ],
+    [
+     -232.45,
+     -21.72
+    ],
+    [
+     -238.6,
+     -12.33
+    ],
+    [
+     -243.51,
+     -0.23
+    ],
+    [
+     -246.54,
+     10.18
+    ],
+    [
+     -250.31,
+     22.32
+    ]
+   ]
+  },
+  {
+   "osm": "way/1143860954",
+   "kind": "building:university",
+   "name": "Gamma",
+   "tags": {
+    "building": "university",
+    "name": "Gamma"
+   },
+   "closed": true,
+   "points": [
+    [
+     -177.34,
+     53.1
+    ],
+    [
+     -148.68,
+     89.24
+    ],
+    [
+     -110.74,
+     59.37
+    ],
+    [
+     -120.0,
+     48.02
+    ],
+    [
+     -141.2,
+     23.63
+    ],
+    [
+     -157.3,
+     37.07
+    ],
+    [
+     -177.34,
+     53.1
+    ]
+   ],
+   "center": [
+    -144.2,
+    56.0
+   ],
+   "length": 48.3,
+   "width": 46.9,
+   "angleDeg": -38.4,
+   "areaM2": 2210
+  },
+  {
+   "osm": "way/1143860955",
+   "kind": "building:yes",
+   "name": "Căng tin 2",
+   "tags": {
+    "amenity": "fast_food",
+    "building": "yes",
+    "fast_food": "cafeteria",
+    "name": "Căng tin 2",
+    "name:en": "Canteen 2",
+    "official_name": "Mango Food Center"
+   },
+   "closed": true,
+   "points": [
+    [
+     -264.99,
+     66.22
+    ],
+    [
+     -239.81,
+     96.76
+    ],
+    [
+     -234.82,
+     102.8
+    ],
+    [
+     -225.78,
+     113.77
+    ],
+    [
+     -196.99,
+     90.3
+    ],
+    [
+     -236.21,
+     42.76
+    ],
+    [
+     -264.99,
+     66.22
+    ]
+   ],
+   "center": [
+    -231.0,
+    78.3
+   ],
+   "length": 61.8,
+   "width": 37.1,
+   "angleDeg": 50.5,
+   "areaM2": 2288
+  },
+  {
+   "osm": "way/1143860956",
+   "kind": "highway:footway",
+   "name": "",
+   "tags": {
+    "highway": "footway",
+    "lit": "yes",
+    "smoothness": "excellent",
+    "surface": "paving_stones"
+   },
+   "closed": false,
+   "points": [
+    [
+     -152.39,
+     117.85
+    ],
+    [
+     -107.39,
+     81.8
+    ],
+    [
+     -61.55,
+     45.09
+    ]
+   ]
+  },
+  {
+   "osm": "way/1143860958",
+   "kind": "highway:service",
+   "name": "",
+   "tags": {
+    "cycleway:both": "shared_lane",
+    "cycleway:both:lane": "pictogram",
+    "highway": "service",
+    "lit": "no",
+    "service": "driveway",
+    "surface": "paving_stones"
+   },
+   "closed": false,
+   "points": [
+    [
+     -254.68,
+     97.51
+    ],
+    [
+     -247.44,
+     115.25
+    ],
+    [
+     -238.87,
+     127.58
+    ],
+    [
+     -222.68,
+     146.47
+    ],
+    [
+     -192.22,
+     182.72
+    ],
+    [
+     -177.44,
+     199.21
+    ],
+    [
+     -82.89,
+     197.98
+    ],
+    [
+     -14.41,
+     197.14
+    ],
+    [
+     17.92,
+     196.74
+    ],
+    [
+     48.58,
+     195.52
+    ],
+    [
+     75.02,
+     196.16
+    ],
+    [
+     97.95,
+     196.73
+    ],
+    [
+     106.06,
+     194.22
+    ],
+    [
+     123.33,
+     189.79
+    ],
+    [
+     177.8,
+     144.5
+    ]
+   ]
+  },
+  {
+   "osm": "way/1143860959",
+   "kind": "building:dormitory",
+   "name": "Dom G",
+   "tags": {
+    "building": "dormitory",
+    "name": "Dom G"
+   },
+   "closed": true,
+   "points": [
+    [
+     -204.74,
+     142.03
+    ],
+    [
+     -147.31,
+     141.51
+    ],
+    [
+     -146.91,
+     157.33
+    ],
+    [
+     -192.27,
+     157.33
+    ],
+    [
+     -200.7,
+     147.0
+    ],
+    [
+     -204.74,
+     142.03
+    ]
+   ],
+   "center": [
+    -175.8,
+    149.7
+   ],
+   "length": 57.7,
+   "width": 15.8,
+   "angleDeg": -0.5,
+   "areaM2": 802
+  },
+  {
+   "osm": "way/1143860960",
+   "kind": "building:dormitory",
+   "name": "Dom H",
+   "tags": {
+    "building": "dormitory",
+    "name": "Dom H"
+   },
+   "closed": true,
+   "points": [
+    [
+     -175.69,
+     175.66
+    ],
+    [
+     -117.46,
+     175.79
+    ],
+    [
+     -117.33,
+     192.14
+    ],
+    [
+     -162.17,
+     192.01
+    ],
+    [
+     -169.72,
+     182.89
+    ],
+    [
+     -175.69,
+     175.66
+    ]
+   ],
+   "center": [
+    -146.5,
+    183.9
+   ],
+   "length": 58.4,
+   "width": 16.4,
+   "angleDeg": 0.1,
+   "areaM2": 842
+  },
+  {
+   "osm": "way/1143860961",
+   "kind": "highway:footway",
+   "name": "",
+   "tags": {
+    "highway": "footway",
+    "lit": "yes",
+    "smoothness": "excellent",
+    "surface": "paving_stones"
+   },
+   "closed": false,
+   "points": [
+    [
+     -200.7,
+     147.0
+    ],
+    [
+     -222.68,
+     146.47
+    ]
+   ]
+  },
+  {
+   "osm": "way/1143860962",
+   "kind": "highway:footway",
+   "name": "",
+   "tags": {
+    "highway": "footway",
+    "surface": "paving_stones"
+   },
+   "closed": false,
+   "points": [
+    [
+     -192.22,
+     182.72
+    ],
+    [
+     -169.72,
+     182.89
+    ]
+   ]
+  },
+  {
+   "osm": "way/1143860965",
+   "kind": "building:university",
+   "name": "Delta",
+   "tags": {
+    "building": "university",
+    "name": "Delta"
+   },
+   "closed": true,
+   "points": [
+    [
+     57.88,
+     -125.06
+    ],
+    [
+     -0.62,
+     -59.23
+    ],
+    [
+     15.19,
+     -45.35
+    ],
+    [
+     33.09,
+     -29.64
+    ],
+    [
+     91.57,
+     -95.48
+    ],
+    [
+     57.88,
+     -125.06
+    ]
+   ],
+   "center": [
+    45.5,
+    -77.4
+   ],
+   "length": 88.3,
+   "width": 44.9,
+   "angleDeg": -48.4,
+   "areaM2": 3950
+  },
+  {
+   "osm": "way/1143860966",
+   "kind": "natural:water",
+   "name": "",
+   "tags": {
+    "natural": "water",
+    "water": "lake"
+   },
+   "closed": true,
+   "points": [
+    [
+     -81.49,
+     -56.76
+    ],
+    [
+     -76.45,
+     -58.87
+    ],
+    [
+     -69.82,
+     -59.26
+    ],
+    [
+     -62.66,
+     -58.21
+    ],
+    [
+     -56.42,
+     -56.5
+    ],
+    [
+     -49.79,
+     -53.86
+    ],
+    [
+     -41.83,
+     -50.16
+    ],
+    [
+     -35.2,
+     -45.29
+    ],
+    [
+     -30.69,
+     -39.49
+    ],
+    [
+     -28.7,
+     -33.56
+    ],
+    [
+     -27.63,
+     -25.51
+    ],
+    [
+     -28.04,
+     -17.86
+    ],
+    [
+     -30.69,
+     -10.08
+    ],
+    [
+     -34.26,
+     -3.35
+    ],
+    [
+     -40.24,
+     0.87
+    ],
+    [
+     -46.61,
+     2.72
+    ],
+    [
+     -53.24,
+     2.85
+    ],
+    [
+     -62.26,
+     0.2
+    ],
+    [
+     -69.55,
+     -5.33
+    ],
+    [
+     -76.58,
+     -12.85
+    ],
+    [
+     -83.34,
+     -24.06
+    ],
+    [
+     -86.27,
+     -31.57
+    ],
+    [
+     -87.33,
+     -40.01
+    ],
+    [
+     -86.8,
+     -47.53
+    ],
+    [
+     -84.81,
+     -52.41
+    ],
+    [
+     -81.49,
+     -56.76
+    ]
+   ],
+   "center": [
+    -59.1,
+    -28.0
+   ],
+   "length": 66.0,
+   "width": 54.8,
+   "angleDeg": 21.7,
+   "areaM2": 2796
+  },
+  {
+   "osm": "way/1143860967",
+   "kind": "natural:wood",
+   "name": "Đảo Cóc",
+   "tags": {
+    "leaf_type": "mixed",
+    "name": "Đảo Cóc",
+    "natural": "wood",
+    "place": "islet"
+   },
+   "closed": true,
+   "points": [
+    [
+     150.33,
+     -73.79
+    ],
+    [
+     145.75,
+     -67.51
+    ],
+    [
+     142.59,
+     -60.92
+    ],
+    [
+     142.91,
+     -50.89
+    ],
+    [
+     146.38,
+     -44.31
+    ],
+    [
+     152.38,
+     -38.97
+    ],
+    [
+     160.58,
+     -36.31
+    ],
+    [
+     170.98,
+     -36.15
+    ],
+    [
+     181.71,
+     -39.45
+    ],
+    [
+     194.8,
+     -44.15
+    ],
+    [
+     211.69,
+     -50.26
+    ],
+    [
+     221.47,
+     -55.6
+    ],
+    [
+     224.31,
+     -63.9
+    ],
+    [
+     223.95,
+     -71.59
+    ],
+    [
+     220.99,
+     -76.77
+    ],
+    [
+     212.48,
+     -85.39
+    ],
+    [
+     196.86,
+     -97.94
+    ],
+    [
+     189.92,
+     -101.38
+    ],
+    [
+     182.82,
+     -102.49
+    ],
+    [
+     176.66,
+     -101.7
+    ],
+    [
+     170.78,
+     -99.66
+    ],
+    [
+     168.46,
+     -98.09
+    ],
+    [
+     165.79,
+     -95.27
+    ],
+    [
+     160.73,
+     -88.37
+    ],
+    [
+     150.33,
+     -73.79
+    ]
+   ],
+   "center": [
+    179.9,
+    -70.9
+   ],
+   "length": 83.3,
+   "width": 60.4,
+   "angleDeg": -19.9,
+   "areaM2": 3768
+  },
+  {
+   "osm": "way/1143868581",
+   "kind": "highway:service",
+   "name": "",
+   "tags": {
+    "highway": "service",
+    "lit": "no",
+    "service": "driveway",
+    "surface": "paving_stones"
+   },
+   "closed": false,
+   "points": [
+    [
+     117.95,
+     70.65
+    ],
+    [
+     89.79,
+     71.4
+    ],
+    [
+     83.51,
+     71.57
+    ]
+   ]
+  },
+  {
+   "osm": "way/1143868582",
+   "kind": "landuse:grass",
+   "name": "",
+   "tags": {
+    "landuse": "grass"
+   },
+   "closed": true,
+   "points": [
+    [
+     -232.45,
+     -18.82
+    ],
+    [
+     -233.73,
+     -15.12
+    ],
+    [
+     -233.61,
+     -9.72
+    ],
+    [
+     -230.95,
+     -5.77
+    ],
+    [
+     -227.24,
+     -4.31
+    ],
+    [
+     -222.47,
+     -4.18
+    ],
+    [
+     -218.35,
+     -6.03
+    ],
+    [
+     -219.01,
+     -1.02
+    ],
+    [
+     -219.01,
+     4.52
+    ],
+    [
+     -217.68,
+     9.8
+    ],
+    [
+     -183.2,
+     10.06
+    ],
+    [
+     -182.0,
+     7.02
+    ],
+    [
+     -181.88,
+     1.1
+    ],
+    [
+     -182.41,
+     -4.58
+    ],
+    [
+     -178.69,
+     -2.2
+    ],
+    [
+     -173.92,
+     0.3
+    ],
+    [
+     -167.81,
+     1.62
+    ],
+    [
+     -161.98,
+     2.02
+    ],
+    [
+     -155.08,
+     -0.1
+    ],
+    [
+     -149.51,
+     -3.92
+    ],
+    [
+     -145.79,
+     -8.8
+    ],
+    [
+     -142.87,
+     -14.47
+    ],
+    [
+     -142.22,
+     -9.19
+    ],
+    [
+     -139.16,
+     -4.31
+    ],
+    [
+     -135.18,
+     -1.55
+    ],
+    [
+     -131.21,
+     -0.35
+    ],
+    [
+     -124.97,
+     -0.62
+    ],
+    [
+     -126.96,
+     3.87
+    ],
+    [
+     -129.21,
+     9.4
+    ],
+    [
+     -128.03,
+     10.59
+    ],
+    [
+     -93.27,
+     10.85
+    ],
+    [
+     -91.81,
+     8.47
+    ],
+    [
+     -92.87,
+     4.79
+    ],
+    [
+     -94.86,
+     0.17
+    ],
+    [
+     -98.58,
+     -3.38
+    ],
+    [
+     -102.95,
+     -6.29
+    ],
+    [
+     -95.53,
+     -5.9
+    ],
+    [
+     -89.55,
+     -6.95
+    ],
+    [
+     -84.52,
+     -10.12
+    ],
+    [
+     -81.86,
+     -12.1
+    ],
+    [
+     -77.09,
+     -6.29
+    ],
+    [
+     -71.25,
+     0.17
+    ],
+    [
+     -65.29,
+     4.52
+    ],
+    [
+     -58.65,
+     7.29
+    ],
+    [
+     -54.54,
+     8.61
+    ],
+    [
+     31.01,
+     11.51
+    ],
+    [
+     25.18,
+     1.49
+    ],
+    [
+     16.29,
+     -10.51
+    ],
+    [
+     5.02,
+     -22.77
+    ],
+    [
+     -9.97,
+     -35.44
+    ],
+    [
+     -24.83,
+     -46.38
+    ],
+    [
+     -38.89,
+     -54.16
+    ],
+    [
+     -61.31,
+     -63.39
+    ],
+    [
+     -82.13,
+     -68.4
+    ],
+    [
+     -105.34,
+     -71.03
+    ],
+    [
+     -130.94,
+     -70.11
+    ],
+    [
+     -153.88,
+     -65.5
+    ],
+    [
+     -175.78,
+     -57.85
+    ],
+    [
+     -198.19,
+     -46.91
+    ],
+    [
+     -217.42,
+     -32.67
+    ],
+    [
+     -226.39,
+     -24.82
+    ],
+    [
+     -232.45,
+     -18.82
+    ]
+   ],
+   "center": [
+    -101.1,
+    -30.1
+   ],
+   "length": 264.9,
+   "width": 81.8,
+   "angleDeg": 0.4,
+   "areaM2": 14610
+  },
+  {
+   "osm": "way/1147594063",
+   "kind": "highway:footway",
+   "name": "",
+   "tags": {
+    "highway": "footway",
+    "lit": "yes",
+    "smoothness": "excellent",
+    "surface": "asphalt"
+   },
+   "closed": false,
+   "points": [
+    [
+     244.94,
+     37.3
+    ],
+    [
+     285.44,
+     5.75
+    ],
+    [
+     293.8,
+     -0.35
+    ],
+    [
+     311.37,
+     22.66
+    ],
+    [
+     264.74,
+     61.56
+    ]
+   ]
+  },
+  {
+   "osm": "way/1147594066",
+   "kind": "highway:footway",
+   "name": "",
+   "tags": {
+    "highway": "footway",
+    "lit": "yes"
+   },
+   "closed": false,
+   "points": [
+    [
+     2.55,
+     -30.39
+    ],
+    [
+     15.19,
+     -45.35
+    ]
+   ]
+  },
+  {
+   "osm": "way/1147594067",
+   "kind": "highway:footway",
+   "name": "",
+   "tags": {
+    "highway": "footway",
+    "lit": "yes",
+    "smoothness": "excellent",
+    "surface": "paving_stones"
+   },
+   "closed": false,
+   "points": [
+    [
+     -265.01,
+     68.88
+    ],
+    [
+     -260.12,
+     75.05
+    ],
+    [
+     -260.54,
+     86.0
+    ],
+    [
+     -257.2,
+     94.73
+    ],
+    [
+     -254.68,
+     97.51
+    ],
+    [
+     -245.69,
+     96.12
+    ],
+    [
+     -239.81,
+     96.76
+    ],
+    [
+     -234.82,
+     102.8
+    ],
+    [
+     -234.33,
+     110.47
+    ],
+    [
+     -238.87,
+     127.58
+    ]
+   ]
+  },
+  {
+   "osm": "way/1147594068",
+   "kind": "highway:pedestrian",
+   "name": "",
+   "tags": {
+    "highway": "pedestrian",
+    "lit": "no",
+    "smoothness": "excellent",
+    "surface": "paving_stones"
+   },
+   "closed": false,
+   "points": [
+    [
+     -182.97,
+     82.44
+    ],
+    [
+     -238.87,
+     127.58
+    ]
+   ]
+  },
+  {
+   "osm": "way/1147594070",
+   "kind": "highway:service",
+   "name": "",
+   "tags": {
+    "highway": "service",
+    "lit": "no",
+    "service": "driveway",
+    "surface": "paving_stones"
+   },
+   "closed": false,
+   "points": [
+    [
+     45.97,
+     23.95
+    ],
+    [
+     -12.14,
+     23.63
+    ],
+    [
+     -61.39,
+     23.36
+    ],
+    [
+     -70.6,
+     23.31
+    ],
+    [
+     -226.15,
+     22.46
+    ],
+    [
+     -250.31,
+     22.32
+    ],
+    [
+     -265.14,
+     22.25
+    ]
+   ]
+  },
+  {
+   "osm": "way/1147594071",
+   "kind": "building:guardhouse",
+   "name": "",
+   "tags": {
+    "building": "guardhouse"
+   },
+   "closed": true,
+   "points": [
+    [
+     -161.55,
+     -104.3
+    ],
+    [
+     -160.43,
+     -90.44
+    ],
+    [
+     -151.93,
+     -92.11
+    ],
+    [
+     -152.77,
+     -105.41
+    ],
+    [
+     -161.55,
+     -104.3
+    ]
+   ],
+   "center": [
+    -156.6,
+    -97.9
+   ],
+   "length": 14.3,
+   "width": 8.8,
+   "angleDeg": 85.4,
+   "areaM2": 119
+  },
+  {
+   "osm": "way/1147594072",
+   "kind": "highway:footway",
+   "name": "",
+   "tags": {
+    "highway": "footway",
+    "lit": "yes",
+    "smoothness": "excellent",
+    "surface": "paving_stones"
+   },
+   "closed": false,
+   "points": [
+    [
+     58.55,
+     -132.68
+    ],
+    [
+     102.95,
+     -93.14
+    ],
+    [
+     118.42,
+     -80.13
+    ]
+   ]
+  },
+  {
+   "osm": "way/1147594078",
+   "kind": "highway:service",
+   "name": "",
+   "tags": {
+    "highway": "service",
+    "lit": "no",
+    "service": "parking_aisle",
+    "smoothness": "excellent",
+    "surface": "paving_stones"
+   },
+   "closed": false,
+   "points": [
+    [
+     201.03,
+     -130.09
+    ],
+    [
+     201.89,
+     -133.98
+    ]
+   ]
+  },
+  {
+   "osm": "way/1147594079",
+   "kind": "highway:service",
+   "name": "",
+   "tags": {
+    "highway": "service",
+    "lit": "yes",
+    "service": "driveway",
+    "surface": "paving_stones"
+   },
+   "closed": false,
+   "points": [
+    [
+     273.91,
+     136.2
+    ],
+    [
+     264.82,
+     125.66
+    ],
+    [
+     239.69,
+     95.0
+    ]
+   ]
+  },
+  {
+   "osm": "way/1188702219",
+   "kind": "building:yes",
+   "name": "",
+   "tags": {
+    "building": "yes"
+   },
+   "closed": true,
+   "points": [
+    [
+     384.82,
+     144.91
+    ],
+    [
+     401.8,
+     162.31
+    ],
+    [
+     350.34,
+     207.16
+    ],
+    [
+     338.13,
+     188.69
+    ],
+    [
+     384.82,
+     144.91
+    ]
+   ],
+   "center": [
+    368.1,
+    175.6
+   ],
+   "length": 68.3,
+   "width": 24.3,
+   "angleDeg": -41.1,
+   "areaM2": 1527
+  },
+  {
+   "osm": "way/1198407538",
+   "kind": "leisure:pitch:basketball",
+   "name": "",
+   "tags": {
+    "leisure": "pitch",
+    "sport": "basketball"
+   },
+   "closed": true,
+   "points": [
+    [
+     303.92,
+     49.26
+    ],
+    [
+     323.01,
+     72.51
+    ],
+    [
+     308.91,
+     83.95
+    ],
+    [
+     289.83,
+     60.7
+    ],
+    [
+     303.92,
+     49.26
+    ]
+   ],
+   "center": [
+    306.4,
+    66.6
+   ],
+   "length": 30.2,
+   "width": 18.2,
+   "angleDeg": 50.6,
+   "areaM2": 546
+  },
+  {
+   "osm": "way/1198407539",
+   "kind": "leisure:pitch:basketball",
+   "name": "",
+   "tags": {
+    "leisure": "pitch",
+    "sport": "basketball"
+   },
+   "closed": true,
+   "points": [
+    [
+     323.01,
+     72.51
+    ],
+    [
+     335.98,
+     61.98
+    ],
+    [
+     316.91,
+     38.74
+    ],
+    [
+     303.92,
+     49.26
+    ],
+    [
+     323.01,
+     72.51
+    ]
+   ],
+   "center": [
+    320.0,
+    55.6
+   ],
+   "length": 30.2,
+   "width": 16.7,
+   "angleDeg": 50.6,
+   "areaM2": 503
+  },
+  {
+   "osm": "way/1198407540",
+   "kind": "leisure:pitch:volleyball",
+   "name": "",
+   "tags": {
+    "leisure": "pitch",
+    "sport": "volleyball"
+   },
+   "closed": true,
+   "points": [
+    [
+     335.98,
+     61.98
+    ],
+    [
+     348.34,
+     51.94
+    ],
+    [
+     329.31,
+     28.71
+    ],
+    [
+     316.91,
+     38.74
+    ],
+    [
+     335.98,
+     61.98
+    ]
+   ],
+   "center": [
+    332.6,
+    45.3
+   ],
+   "length": 30.1,
+   "width": 15.9,
+   "angleDeg": 50.7,
+   "areaM2": 479
+  },
+  {
+   "osm": "way/1218806881",
+   "kind": "landuse:grass",
+   "name": "",
+   "tags": {
+    "landuse": "grass",
+    "place": "islet"
+   },
+   "closed": true,
+   "points": [
+    [
+     406.93,
+     229.02
+    ],
+    [
+     402.62,
+     238.16
+    ],
+    [
+     396.25,
+     270.04
+    ],
+    [
+     394.94,
+     287.58
+    ],
+    [
+     398.49,
+     294.29
+    ],
+    [
+     407.51,
+     293.17
+    ],
+    [
+     414.07,
+     287.2
+    ],
+    [
+     414.07,
+     283.1
+    ],
+    [
+     413.5,
+     277.32
+    ],
+    [
+     417.44,
+     274.53
+    ],
+    [
+     430.01,
+     266.69
+    ],
+    [
+     439.2,
+     265.57
+    ],
+    [
+     450.28,
+     266.31
+    ],
+    [
+     464.15,
+     265.0
+    ],
+    [
+     472.97,
+     259.04
+    ],
+    [
+     476.91,
+     248.78
+    ],
+    [
+     475.78,
+     243.56
+    ],
+    [
+     464.34,
+     226.41
+    ],
+    [
+     462.27,
+     223.98
+    ],
+    [
+     456.27,
+     223.98
+    ],
+    [
+     446.34,
+     224.36
+    ],
+    [
+     438.27,
+     226.96
+    ],
+    [
+     431.7,
+     231.62
+    ],
+    [
+     423.44,
+     232.74
+    ],
+    [
+     414.25,
+     229.2
+    ],
+    [
+     406.93,
+     229.02
+    ]
+   ],
+   "center": [
+    428.0,
+    250.8
+   ],
+   "length": 92.0,
+   "width": 57.7,
+   "angleDeg": -26.4,
+   "areaM2": 3265
+  },
+  {
+   "osm": "way/1241374536",
+   "kind": "highway:tertiary",
+   "name": "Vòng Xoay Đường N16 - Đường N14",
+   "tags": {
+    "cycleway:left": "no",
+    "cycleway:right": "shared_lane",
+    "cycleway:right:lane": "pictogram",
+    "highway": "tertiary",
+    "junction": "roundabout",
+    "lanes": "2",
+    "lit": "yes",
+    "maxspeed": "50",
+    "maxspeed:type": "VN:urban",
+    "name": "Vòng Xoay Đường N16 - Đường N14",
+    "parking:both": "no",
+    "sidewalk:left": "separate",
+    "sidewalk:right": "yes",
+    "sidewalk:right:surface": "paving_stones",
+    "smoothness": "excellent",
+    "surface": "asphalt"
+   },
+   "closed": false,
+   "points": [
+    [
+     -70.01,
+     447.47
+    ],
+    [
+     -69.72,
+     437.9
+    ],
+    [
+     -72.21,
+     428.66
+    ],
+    [
+     -73.38,
+     426.94
+    ],
+    [
+     -78.02,
+     419.74
+    ]
+   ]
+  },
+  {
+   "osm": "way/1241683300",
+   "kind": "highway:tertiary",
+   "name": "Vòng Xoay Đường N16 - Đường N14",
+   "tags": {
+    "cycleway:both": "no",
+    "highway": "tertiary",
+    "junction": "roundabout",
+    "lanes": "2",
+    "lit": "yes",
+    "maxspeed": "50",
+    "maxspeed:type": "VN:urban",
+    "name": "Vòng Xoay Đường N16 - Đường N14",
+    "parking:both": "no",
+    "sidewalk:left": "separate",
+    "sidewalk:right": "no",
+    "smoothness": "excellent",
+    "surface": "asphalt"
+   },
+   "closed": false,
+   "points": [
+    [
+     -135.44,
+     436.51
+    ],
+    [
+     -135.39,
+     447.22
+    ]
+   ]
+  },
+  {
+   "osm": "way/1242533956",
+   "kind": "highway:tertiary",
+   "name": "Đường N16",
+   "tags": {
+    "cycleway:both": "shared_lane",
+    "cycleway:both:lane": "pictogram",
+    "highway": "tertiary",
+    "lanes": "4",
+    "lit": "yes",
+    "maxspeed": "50",
+    "name": "Đường N16",
+    "parking:both": "lane",
+    "parking:both:orientation": "parallel",
+    "sidewalk": "both",
+    "source": "GPS",
+    "surface": "asphalt"
+   },
+   "closed": false,
+   "points": [
+    [
+     273.91,
+     136.2
+    ],
+    [
+     263.5,
+     144.62
+    ],
+    [
+     253.0,
+     153.13
+    ],
+    [
+     30.34,
+     333.38
+    ],
+    [
+     -23.9,
+     376.61
+    ],
+    [
+     -33.56,
+     384.31
+    ],
+    [
+     -43.9,
+     392.55
+    ],
+    [
+     -60.59,
+     405.85
+    ],
+    [
+     -78.02,
+     419.74
+    ]
+   ]
+  },
+  {
+   "osm": "way/1442851228",
+   "kind": "highway:footway",
+   "name": "",
+   "tags": {
+    "highway": "footway",
+    "lit": "yes",
+    "smoothness": "excellent",
+    "surface": "asphalt"
+   },
+   "closed": false,
+   "points": [
+    [
+     182.92,
+     85.8
+    ],
+    [
+     226.02,
+     51.13
+    ]
+   ]
+  },
+  {
+   "osm": "way/1442851231",
+   "kind": "highway:service",
+   "name": "",
+   "tags": {
+    "highway": "service",
+    "lit": "no",
+    "service": "driveway",
+    "surface": "paving_stones"
+   },
+   "closed": false,
+   "points": [
+    [
+     226.16,
+     35.41
+    ],
+    [
+     236.32,
+     27.26
+    ],
+    [
+     290.16,
+     -10.89
+    ],
+    [
+     319.2,
+     27.94
+    ],
+    [
+     277.68,
+     63.01
+    ],
+    [
+     269.97,
+     69.53
+    ],
+    [
+     252.29,
+     83.89
+    ],
+    [
+     239.69,
+     95.0
+    ],
+    [
+     210.25,
+     117.83
+    ],
+    [
+     177.8,
+     144.5
+    ]
+   ]
+  },
+  {
+   "osm": "way/1442851232",
+   "kind": "highway:service",
+   "name": "",
+   "tags": {
+    "highway": "service",
+    "lit": "no",
+    "service": "driveway",
+    "surface": "paving_stones"
+   },
+   "closed": false,
+   "points": [
+    [
+     106.99,
+     27.7
+    ],
+    [
+     67.99,
+     32.29
+    ],
+    [
+     45.97,
+     23.95
+    ]
+   ]
+  },
+  {
+   "osm": "way/1442851233",
+   "kind": "highway:service",
+   "name": "",
+   "tags": {
+    "highway": "service",
+    "lit": "no",
+    "service": "driveway",
+    "surface": "paving_stones"
+   },
+   "closed": false,
+   "points": [
+    [
+     177.8,
+     144.5
+    ],
+    [
+     160.07,
+     122.61
+    ],
+    [
+     138.64,
+     96.18
+    ],
+    [
+     126.96,
+     81.76
+    ],
+    [
+     117.95,
+     70.65
+    ],
+    [
+     106.84,
+     57.44
+    ],
+    [
+     106.93,
+     52.69
+    ],
+    [
+     106.97,
+     37.63
+    ],
+    [
+     106.99,
+     27.7
+    ]
+   ]
+  },
+  {
+   "osm": "way/1442851234",
+   "kind": "highway:service",
+   "name": "",
+   "tags": {
+    "highway": "service",
+    "lit": "no",
+    "service": "driveway",
+    "surface": "paving_stones"
+   },
+   "closed": false,
+   "points": [
+    [
+     106.99,
+     27.7
+    ],
+    [
+     190.56,
+     28.38
+    ],
+    [
+     218.61,
+     27.92
+    ],
+    [
+     226.16,
+     35.41
+    ]
+   ]
+  },
+  {
+   "osm": "way/1442851235",
+   "kind": "highway:service",
+   "name": "",
+   "tags": {
+    "highway": "service",
+    "lit": "no",
+    "parking:both": "no",
+    "service": "driveway",
+    "surface": "paving_stones"
+   },
+   "closed": false,
+   "points": [
+    [
+     75.02,
+     196.16
+    ],
+    [
+     62.12,
+     190.91
+    ],
+    [
+     56.21,
+     187.25
+    ],
+    [
+     51.38,
+     184.26
+    ]
+   ]
+  },
+  {
+   "osm": "way/1442851236",
+   "kind": "highway:service",
+   "name": "",
+   "tags": {
+    "highway": "service",
+    "lit": "no",
+    "oneway": "yes",
+    "service": "driveway",
+    "surface": "paving_stones"
+   },
+   "closed": false,
+   "points": [
+    [
+     316.32,
+     3.14
+    ],
+    [
+     360.81,
+     61.35
+    ]
+   ]
+  },
+  {
+   "osm": "way/1442851237",
+   "kind": "highway:service",
+   "name": "",
+   "tags": {
+    "highway": "service",
+    "lit": "no",
+    "oneway": "yes",
+    "service": "driveway",
+    "surface": "paving_stones"
+   },
+   "closed": false,
+   "points": [
+    [
+     303.42,
+     -9.32
+    ],
+    [
+     316.32,
+     3.14
+    ]
+   ]
+  },
+  {
+   "osm": "way/1442851238",
+   "kind": "highway:service",
+   "name": "",
+   "tags": {
+    "highway": "service",
+    "lit": "no",
+    "oneway": "yes",
+    "service": "driveway",
+    "surface": "paving_stones"
+   },
+   "closed": false,
+   "points": [
+    [
+     321.26,
+     -0.82
+    ],
+    [
+     303.42,
+     -9.32
+    ]
+   ]
+  },
+  {
+   "osm": "way/1442851239",
+   "kind": "highway:service",
+   "name": "",
+   "tags": {
+    "highway": "service",
+    "lit": "no",
+    "oneway": "yes",
+    "service": "driveway",
+    "surface": "paving_stones"
+   },
+   "closed": false,
+   "points": [
+    [
+     368.5,
+     54.62
+    ],
+    [
+     321.26,
+     -0.82
+    ]
+   ]
+  },
+  {
+   "osm": "way/1442851240",
+   "kind": "highway:service",
+   "name": "",
+   "tags": {
+    "highway": "service",
+    "lit": "no",
+    "oneway": "yes",
+    "service": "parking_aisle"
+   },
+   "closed": false,
+   "points": [
+    [
+     321.26,
+     -0.82
+    ],
+    [
+     310.61,
+     -15.5
+    ],
+    [
+     207.43,
+     -136.88
+    ],
+    [
+     206.5,
+     -138.44
+    ]
+   ]
+  },
+  {
+   "osm": "way/1442851241",
+   "kind": "highway:service",
+   "name": "",
+   "tags": {
+    "highway": "service",
+    "lit": "no",
+    "service": "parking_aisle"
+   },
+   "closed": false,
+   "points": [
+    [
+     201.89,
+     -133.98
+    ],
+    [
+     203.53,
+     -137.72
+    ]
+   ]
+  },
+  {
+   "osm": "way/1442851242",
+   "kind": "highway:footway",
+   "name": "",
+   "tags": {
+    "highway": "footway"
+   },
+   "closed": false,
+   "points": [
+    [
+     -94.52,
+     -72.45
+    ],
+    [
+     -96.53,
+     -58.62
+    ],
+    [
+     -96.82,
+     -46.9
+    ],
+    [
+     -94.17,
+     -34.0
+    ],
+    [
+     -87.39,
+     -15.84
+    ],
+    [
+     -84.52,
+     -10.12
+    ],
+    [
+     -70.6,
+     23.31
+    ]
+   ]
+  },
+  {
+   "osm": "way/1442851243",
+   "kind": "building:university",
+   "name": "Epsilon",
+   "tags": {
+    "building": "university",
+    "name": "Epsilon"
+   },
+   "closed": true,
+   "points": [
+    [
+     -69.9,
+     -83.65
+    ],
+    [
+     -52.42,
+     -129.52
+    ],
+    [
+     -7.77,
+     -112.7
+    ],
+    [
+     -25.26,
+     -66.83
+    ],
+    [
+     -50.12,
+     -76.19
+    ],
+    [
+     -69.9,
+     -83.65
+    ]
+   ],
+   "center": [
+    -38.8,
+    -98.2
+   ],
+   "length": 49.3,
+   "width": 47.7,
+   "angleDeg": -69.1,
+   "areaM2": 2342
+  },
+  {
+   "osm": "way/1442851244",
+   "kind": "highway:footway",
+   "name": "",
+   "tags": {
+    "highway": "footway"
+   },
+   "closed": false,
+   "points": [
+    [
+     -54.88,
+     -63.59
+    ],
+    [
+     -50.12,
+     -76.19
+    ]
+   ]
+  },
+  {
+   "osm": "way/1442851245",
+   "kind": "highway:footway",
+   "name": "",
+   "tags": {
+    "highway": "footway"
+   },
+   "closed": false,
+   "points": [
+    [
+     -23.34,
+     -49.23
+    ],
+    [
+     -12.41,
+     -67.67
+    ],
+    [
+     3.08,
+     -84.32
+    ],
+    [
+     48.75,
+     -133.39
+    ]
+   ]
+  },
+  {
+   "osm": "way/1442851246",
+   "kind": "highway:footway",
+   "name": "",
+   "tags": {
+    "highway": "footway"
+   },
+   "closed": false,
+   "points": [
+    [
+     -12.41,
+     -67.67
+    ],
+    [
+     -17.71,
+     -69.93
+    ],
+    [
+     -8.78,
+     -90.91
+    ],
+    [
+     9.53,
+     -133.96
+    ]
+   ]
+  },
+  {
+   "osm": "way/1442851247",
+   "kind": "highway:footway",
+   "name": "",
+   "tags": {
+    "highway": "footway"
+   },
+   "closed": false,
+   "points": [
+    [
+     -8.78,
+     -90.91
+    ],
+    [
+     3.08,
+     -84.32
+    ]
+   ]
+  },
+  {
+   "osm": "way/1451376712",
+   "kind": "highway:service",
+   "name": "",
+   "tags": {
+    "highway": "service",
+    "lit": "no",
+    "oneway": "yes",
+    "service": "parking_aisle"
+   },
+   "closed": false,
+   "points": [
+    [
+     201.73,
+     -141.37
+    ],
+    [
+     199.8,
+     -143.14
+    ],
+    [
+     65.16,
+     -146.23
+    ],
+    [
+     -107.51,
+     -144.35
+    ],
+    [
+     -135.05,
+     -136.1
+    ]
+   ]
+  },
+  {
+   "osm": "way/1451376713",
+   "kind": "highway:service",
+   "name": "",
+   "tags": {
+    "highway": "service",
+    "junction": "roundabout",
+    "lit": "no",
+    "oneway": "yes",
+    "service": "parking_aisle"
+   },
+   "closed": true,
+   "points": [
+    [
+     204.21,
+     -137.57
+    ],
+    [
+     204.92,
+     -137.61
+    ],
+    [
+     205.58,
+     -137.81
+    ],
+    [
+     206.07,
+     -138.07
+    ],
+    [
+     206.5,
+     -138.44
+    ],
+    [
+     206.87,
+     -138.91
+    ],
+    [
+     207.14,
+     -139.46
+    ],
+    [
+     207.31,
+     -140.33
+    ],
+    [
+     207.19,
+     -141.23
+    ],
+    [
+     206.81,
+     -142.04
+    ],
+    [
+     206.19,
+     -142.69
+    ],
+    [
+     205.4,
+     -143.12
+    ],
+    [
+     204.51,
+     -143.28
+    ],
+    [
+     203.62,
+     -143.17
+    ],
+    [
+     202.81,
+     -142.78
+    ],
+    [
+     202.15,
+     -142.16
+    ],
+    [
+     201.73,
+     -141.37
+    ],
+    [
+     201.56,
+     -140.47
+    ],
+    [
+     201.69,
+     -139.59
+    ],
+    [
+     202.09,
+     -138.78
+    ],
+    [
+     202.72,
+     -138.13
+    ],
+    [
+     203.53,
+     -137.72
+    ],
+    [
+     204.21,
+     -137.57
+    ]
+   ],
+   "center": [
+    204.4,
+    -140.4
+   ],
+   "length": 5.7,
+   "width": 5.7,
+   "angleDeg": 10.5,
+   "areaM2": 25
+  },
+  {
+   "osm": "way/1451376714",
+   "kind": "highway:service",
+   "name": "",
+   "tags": {
+    "highway": "service",
+    "lit": "no",
+    "oneway": "yes",
+    "service": "parking_aisle"
+   },
+   "closed": false,
+   "points": [
+    [
+     321.26,
+     -0.82
+    ],
+    [
+     312.47,
+     -16.6
+    ],
+    [
+     208.94,
+     -137.7
+    ],
+    [
+     207.14,
+     -139.46
+    ]
+   ]
+  },
+  {
+   "osm": "way/1451376715",
+   "kind": "highway:service",
+   "name": "",
+   "tags": {
+    "highway": "service",
+    "lit": "no",
+    "oneway": "yes",
+    "service": "parking_aisle"
+   },
+   "closed": false,
+   "points": [
+    [
+     321.26,
+     -0.82
+    ],
+    [
+     309.09,
+     -14.4
+    ],
+    [
+     206.26,
+     -136.3
+    ],
+    [
+     205.58,
+     -137.81
+    ]
+   ]
+  },
+  {
+   "osm": "way/1451376716",
+   "kind": "highway:service",
+   "name": "",
+   "tags": {
+    "highway": "service",
+    "lit": "no",
+    "oneway": "yes",
+    "service": "parking_aisle"
+   },
+   "closed": false,
+   "points": [
+    [
+     201.69,
+     -139.59
+    ],
+    [
+     199.27,
+     -138.04
+    ],
+    [
+     64.63,
+     -140.53
+    ]
+   ]
+  },
+  {
+   "osm": "way/1452597892",
+   "kind": "highway:track",
+   "name": "",
+   "tags": {
+    "cycleway:both": "shared_lane",
+    "cycleway:both:lane": "pictogram",
+    "highway": "track",
+    "layer": "-1",
+    "lit": "no",
+    "parking:both": "no",
+    "sidewalk": "no",
+    "surface": "asphalt"
+   },
+   "closed": false,
+   "points": [
+    [
+     -308.8,
+     -77.96
+    ],
+    [
+     -165.6,
+     -96.69
+    ]
+   ]
+  },
+  {
+   "osm": "way/1581433492",
+   "kind": "natural:wood",
+   "name": "",
+   "tags": {
+    "natural": "wood",
+    "source": "2023 Southeast Asia ALOS/JAXA",
+    "source_ref": "https://www.eorc.jaxa.jp/ALOS/en/dataset/lulc/lulc_v2509_e.htm"
+   },
+   "closed": true,
+   "points": [
+    [
+     -501.91,
+     151.21
+    ],
+    [
+     -393.62,
+     188.11
+    ],
+    [
+     -354.63,
+     128.15
+    ],
+    [
+     -319.98,
+     -5.64
+    ],
+    [
+     -319.98,
+     206.57
+    ],
+    [
+     -501.91,
+     225.02
+    ],
+    [
+     -501.91,
+     151.21
+    ]
+   ],
+   "center": [
+    -410.9,
+    109.7
+   ],
+   "length": 230.7,
+   "width": 181.9,
+   "angleDeg": -90.0,
+   "areaM2": 12599
+  },
+  {
+   "osm": "way/1581433493",
+   "kind": "landuse:farmland",
+   "name": "",
+   "tags": {
+    "landuse": "farmland",
+    "source": "2023 Southeast Asia ALOS/JAXA",
+    "source_ref": "https://www.eorc.jaxa.jp/ALOS/en/dataset/lulc/lulc_v2509_e.htm"
+   },
+   "closed": true,
+   "points": [
+    [
+     -493.25,
+     58.95
+    ],
+    [
+     -454.27,
+     86.63
+    ],
+    [
+     -384.96,
+     63.55
+    ],
+    [
+     -363.3,
+     -24.09
+    ],
+    [
+     -393.62,
+     -56.38
+    ],
+    [
+     -423.94,
+     -61.0
+    ],
+    [
+     -337.31,
+     -70.22
+    ],
+    [
+     -319.98,
+     -5.64
+    ],
+    [
+     -354.63,
+     128.15
+    ],
+    [
+     -393.62,
+     188.11
+    ],
+    [
+     -501.91,
+     151.21
+    ],
+    [
+     -475.92,
+     128.15
+    ],
+    [
+     -510.57,
+     82.01
+    ],
+    [
+     -493.25,
+     58.95
+    ]
+   ],
+   "center": [
+    -411.5,
+    43.2
+   ],
+   "length": 262.7,
+   "width": 162.5,
+   "angleDeg": -71.2,
+   "areaM2": 20323
+  },
+  {
+   "osm": "way/1581433495",
+   "kind": "natural:wood",
+   "name": "",
+   "tags": {
+    "natural": "wood",
+    "source": "2023 Southeast Asia ALOS/JAXA",
+    "source_ref": "https://www.eorc.jaxa.jp/ALOS/en/dataset/lulc/lulc_v2509_e.htm"
+   },
+   "closed": true,
+   "points": [
+    [
+     -423.94,
+     -61.0
+    ],
+    [
+     -393.62,
+     -56.38
+    ],
+    [
+     -363.3,
+     -24.09
+    ],
+    [
+     -384.96,
+     63.55
+    ],
+    [
+     -454.27,
+     86.63
+    ],
+    [
+     -493.25,
+     58.95
+    ],
+    [
+     -441.27,
+     -56.38
+    ],
+    [
+     -423.94,
+     -61.0
+    ]
+   ],
+   "center": [
+    -419.3,
+    17.2
+   ],
+   "length": 155.3,
+   "width": 100.6,
+   "angleDeg": -65.7,
+   "areaM2": 12420
+  },
+  {
+   "osm": "relation/15461686",
+   "kind": "natural:water",
+   "name": "",
+   "tags": {
+    "natural": "water",
+    "type": "multipolygon",
+    "water": "lake"
+   },
+   "closed": true,
+   "points": [
+    [
+     271.58,
+     -5.05
+    ],
+    [
+     284.6,
+     -13.66
+    ],
+    [
+     257.83,
+     -47.48
+    ],
+    [
+     234.13,
+     -77.97
+    ],
+    [
+     208.2,
+     -108.74
+    ],
+    [
+     193.47,
+     -115.22
+    ],
+    [
+     180.31,
+     -117.61
+    ],
+    [
+     173.2,
+     -116.93
+    ],
+    [
+     165.92,
+     -112.49
+    ],
+    [
+     147.69,
+     -95.43
+    ],
+    [
+     132.92,
+     -79.28
+    ],
+    [
+     120.69,
+     -63.67
+    ],
+    [
+     108.74,
+     -45.1
+    ],
+    [
+     104.8,
+     -28.45
+    ],
+    [
+     104.08,
+     -21.93
+    ],
+    [
+     128.6,
+     3.17
+    ],
+    [
+     225.7,
+     6.3
+    ],
+    [
+     244.87,
+     11.85
+    ],
+    [
+     257.01,
+     4.61
+    ],
+    [
+     271.58,
+     -5.05
+    ]
+   ],
+   "center": [
+    186.0,
+    -30.0
+   ],
+   "length": 152.0,
+   "width": 135.6,
+   "angleDeg": 49.9,
+   "areaM2": 14828,
+   "holes": [
+    [
+     [
+      150.33,
+      -73.79
+     ],
+     [
+      145.75,
+      -67.51
+     ],
+     [
+      142.59,
+      -60.92
+     ],
+     [
+      142.91,
+      -50.89
+     ],
+     [
+      146.38,
+      -44.31
+     ],
+     [
+      152.38,
+      -38.97
+     ],
+     [
+      160.58,
+      -36.31
+     ],
+     [
+      170.98,
+      -36.15
+     ],
+     [
+      181.71,
+      -39.45
+     ],
+     [
+      194.8,
+      -44.15
+     ],
+     [
+      211.69,
+      -50.26
+     ],
+     [
+      221.47,
+      -55.6
+     ],
+     [
+      224.31,
+      -63.9
+     ],
+     [
+      223.95,
+      -71.59
+     ],
+     [
+      220.99,
+      -76.77
+     ],
+     [
+      212.48,
+      -85.39
+     ],
+     [
+      196.86,
+      -97.94
+     ],
+     [
+      189.92,
+      -101.38
+     ],
+     [
+      182.82,
+      -102.49
+     ],
+     [
+      176.66,
+      -101.7
+     ],
+     [
+      170.78,
+      -99.66
+     ],
+     [
+      168.46,
+      -98.09
+     ],
+     [
+      165.79,
+      -95.27
+     ],
+     [
+      160.73,
+      -88.37
+     ],
+     [
+      150.33,
+      -73.79
+     ]
+    ]
+   ]
+  }
+ ]
+}

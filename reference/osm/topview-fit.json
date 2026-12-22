@@ -1,0 +1,274 @@
+{
+  "image": "../panos/topview/down.jpg",
+  "matrix": [
+    [
+      0.16246320423042604,
+      0.5476988587621539,
+      -353.6726771698293
+    ],
+    [
+      -0.5476988587621539,
+      0.16246320423042604,
+      223.07331622235216
+    ]
+  ],
+  "metersPerPixel": 0.5712865591086341,
+  "rmsMeters": 4.54,
+  "anchors": [
+    {
+      "name": "Alpha",
+      "osm": "way/550535266",
+      "pixel": [
+        574,
+        918
+      ],
+      "osmMeters": [
+        244.3,
+        59.6
+      ],
+      "fitMeters": [
+        242.369,
+        57.835
+      ],
+      "errorMeters": 2.616
+    },
+    {
+      "name": "Beta",
+      "osm": "way/550535281",
+      "pixel": [
+        594,
+        602
+      ],
+      "osmMeters": [
+        72.4,
+        -4.4
+      ],
+      "fitMeters": [
+        72.545,
+        -4.457
+      ],
+      "errorMeters": 0.156
+    },
+    {
+      "name": "Delta",
+      "osm": "way/1143860965",
+      "pixel": [
+        695,
+        519
+      ],
+      "osmMeters": [
+        45.5,
+        -77.4
+      ],
+      "fitMeters": [
+        43.495,
+        -73.259
+      ],
+      "errorMeters": 4.601
+    },
+    {
+      "name": "Epsilon",
+      "osm": "way/1442851243",
+      "pixel": [
+        697,
+        377
+      ],
+      "osmMeters": [
+        -38.8,
+        -98.2
+      ],
+      "fitMeters": [
+        -33.953,
+        -97.424
+      ],
+      "errorMeters": 4.908
+    },
+    {
+      "name": "Gamma",
+      "osm": "way/1143860954",
+      "pixel": [
+        378,
+        269
+      ],
+      "osmMeters": [
+        -144.2,
+        56.0
+      ],
+      "fitMeters": [
+        -144.931,
+        59.746
+      ],
+      "errorMeters": 3.816
+    },
+    {
+      "name": "Dom A",
+      "osm": "way/550534422",
+      "pixel": [
+        457,
+        606
+      ],
+      "osmMeters": [
+        51.9,
+        78.2
+      ],
+      "fitMeters": [
+        52.479,
+        71.228
+      ],
+      "errorMeters": 6.996
+    },
+    {
+      "name": "Dom B",
+      "osm": "way/550534423",
+      "pixel": [
+        413,
+        676
+      ],
+      "osmMeters": [
+        80.5,
+        112.0
+      ],
+      "fitMeters": [
+        83.669,
+        106.699
+      ],
+      "errorMeters": 6.176
+    },
+    {
+      "name": "Dom C",
+      "osm": "way/550534429",
+      "pixel": [
+        347,
+        632
+      ],
+      "osmMeters": [
+        48.8,
+        132.2
+      ],
+      "fitMeters": [
+        48.848,
+        135.699
+      ],
+      "errorMeters": 3.499
+    },
+    {
+      "name": "Dom D",
+      "osm": "way/550534430",
+      "pixel": [
+        312,
+        691
+      ],
+      "osmMeters": [
+        77.5,
+        167.1
+      ],
+      "fitMeters": [
+        75.476,
+        164.453
+      ],
+      "errorMeters": 3.332
+    },
+    {
+      "name": "Dom E",
+      "osm": "way/550534425",
+      "pixel": [
+        279,
+        369
+      ],
+      "osmMeters": [
+        -104.2,
+        124.2
+      ],
+      "fitMeters": [
+        -106.245,
+        130.214
+      ],
+      "errorMeters": 6.352
+    },
+    {
+      "name": "Dom F",
+      "osm": "way/550534424",
+      "pixel": [
+        240,
+        434
+      ],
+      "osmMeters": [
+        -78.9,
+        158.8
+      ],
+      "fitMeters": [
+        -76.98,
+        162.135
+      ],
+      "errorMeters": 3.848
+    },
+    {
+      "name": "Dom G",
+      "osm": "way/1143860959",
+      "pixel": [
+        215,
+        255
+      ],
+      "osmMeters": [
+        -175.8,
+        149.7
+      ],
+      "fitMeters": [
+        -179.08,
+        146.746
+      ],
+      "errorMeters": 4.414
+    },
+    {
+      "name": "Dom H",
+      "osm": "way/1143860960",
+      "pixel": [
+        167,
+        320
+      ],
+      "osmMeters": [
+        -146.5,
+        183.9
+      ],
+      "fitMeters": [
+        -151.278,
+        183.596
+      ],
+      "errorMeters": 4.787
+    },
+    {
+      "name": "Căng tin 1",
+      "osm": "way/550534421",
+      "pixel": [
+        420,
+        524
+      ],
+      "osmMeters": [
+        -2.9,
+        76.6
+      ],
+      "fitMeters": [
+        1.556,
+        78.171
+      ],
+      "errorMeters": 4.725
+    },
+    {
+      "name": "Căng tin 2",
+      "osm": "way/1143860955",
+      "pixel": [
+        310,
+        135
+      ],
+      "osmMeters": [
+        -231.0,
+        78.3
+      ],
+      "fitMeters": [
+        -229.37,
+        75.219
+      ],
+      "errorMeters": 3.486
+    }
+  ]
+}

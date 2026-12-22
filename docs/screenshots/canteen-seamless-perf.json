@@ -1,0 +1,142 @@
+[
+  {
+    "view": "Căng tin 1 · từ lối đi, nhìn qua lan can",
+    "halls": "có",
+    "fps": 52.1,
+    "p95": 33.3,
+    "calls": 337,
+    "triangles": 729109,
+    "size": "1920×1080",
+    "gpu": "ANGLE (Intel, Mesa Intel(R) Iris(R) Xe Graphics (TGL GT2), OpenGL ES 3.2)"
+  },
+  {
+    "view": "Căng tin 1 · từ lối đi, nhìn qua lan can",
+    "halls": "tắt",
+    "fps": 56.8,
+    "p95": 33.3,
+    "calls": 297,
+    "triangles": 629797,
+    "size": "1920×1080",
+    "gpu": "ANGLE (Intel, Mesa Intel(R) Iris(R) Xe Graphics (TGL GT2), OpenGL ES 3.2)"
+  },
+  {
+    "view": "Căng tin 1 · đi tới lối vào",
+    "halls": "có",
+    "fps": 57.6,
+    "p95": 16.8,
+    "calls": 282,
+    "triangles": 707645,
+    "size": "1920×1080",
+    "gpu": "ANGLE (Intel, Mesa Intel(R) Iris(R) Xe Graphics (TGL GT2), OpenGL ES 3.2)"
+  },
+  {
+    "view": "Căng tin 1 · đi tới lối vào",
+    "halls": "tắt",
+    "fps": 59.2,
+    "p95": 16.8,
+    "calls": 235,
+    "triangles": 607711,
+    "size": "1920×1080",
+    "gpu": "ANGLE (Intel, Mesa Intel(R) Iris(R) Xe Graphics (TGL GT2), OpenGL ES 3.2)"
+  },
+  {
+    "view": "Căng tin 2 · từ lối đi, nhìn qua lan can",
+    "halls": "có",
+    "fps": 60,
+    "p95": 16.8,
+    "calls": 102,
+    "triangles": 230399,
+    "size": "1920×1080",
+    "gpu": "ANGLE (Intel, Mesa Intel(R) Iris(R) Xe Graphics (TGL GT2), OpenGL ES 3.2)"
+  },
+  {
+    "view": "Căng tin 2 · từ lối đi, nhìn qua lan can",
+    "halls": "tắt",
+    "fps": 60,
+    "p95": 16.7,
+    "calls": 73,
+    "triangles": 165249,
+    "size": "1920×1080",
+    "gpu": "ANGLE (Intel, Mesa Intel(R) Iris(R) Xe Graphics (TGL GT2), OpenGL ES 3.2)"
+  },
+  {
+    "view": "Căng tin 2 · đi tới lối vào",
+    "halls": "có",
+    "fps": 60,
+    "p95": 16.7,
+    "calls": 98,
+    "triangles": 339725,
+    "size": "1920×1080",
+    "gpu": "ANGLE (Intel, Mesa Intel(R) Iris(R) Xe Graphics (TGL GT2), OpenGL ES 3.2)"
+  },
+  {
+    "view": "Căng tin 2 · đi tới lối vào",
+    "halls": "tắt",
+    "fps": 59.6,
+    "p95": 16.8,
+    "calls": 71,
+    "triangles": 274579,
+    "size": "1920×1080",
+    "gpu": "ANGLE (Intel, Mesa Intel(R) Iris(R) Xe Graphics (TGL GT2), OpenGL ES 3.2)"
+  },
+  {
+    "view": "Căng tin 1 · trong nhà ăn (pano82)",
+    "halls": "có",
+    "fps": 47.7,
+    "p95": 33.4,
+    "calls": 270,
+    "triangles": 601860,
+    "size": "1920×1080",
+    "gpu": "ANGLE (Intel, Mesa Intel(R) Iris(R) Xe Graphics (TGL GT2), OpenGL ES 3.2)"
+  },
+  {
+    "view": "Căng tin 1 · trong nhà ăn (pano82)",
+    "halls": "tắt",
+    "fps": 57.2,
+    "p95": 16.8,
+    "calls": 238,
+    "triangles": 515584,
+    "size": "1920×1080",
+    "gpu": "ANGLE (Intel, Mesa Intel(R) Iris(R) Xe Graphics (TGL GT2), OpenGL ES 3.2)"
+  },
+  {
+    "view": "Căng tin 2 · trong nhà ăn (pano84)",
+    "halls": "có",
+    "fps": 60,
+    "p95": 16.8,
+    "calls": 69,
+    "triangles": 192813,
+    "size": "1920×1080",
+    "gpu": "ANGLE (Intel, Mesa Intel(R) Iris(R) Xe Graphics (TGL GT2), OpenGL ES 3.2)"
+  },
+  {
+    "view": "Căng tin 2 · trong nhà ăn (pano84)",
+    "halls": "tắt",
+    "fps": 60,
+    "p95": 16.8,
+    "calls": 48,
+    "triangles": 138235,
+    "size": "1920×1080",
+    "gpu": "ANGLE (Intel, Mesa Intel(R) Iris(R) Xe Graphics (TGL GT2), OpenGL ES 3.2)"
+  },
+  {
+    "view": "Alpha · điểm đến",
+    "halls": "có",
+    "fps": 41.7,
+    "p95": 33.4,
+    "calls": 276,
+    "triangles": 720020,
+    "size": "1920×1080",
+    "gpu": "ANGLE (Intel, Mesa Intel(R) Iris(R) Xe Graphics (TGL GT2), OpenGL ES 3.2)"
+  },
+  {
+    "view": "Alpha · điểm đến",
+    "halls": "tắt",
+    "fps": 39.7,
+    "p95": 33.4,
+    "calls": 276,
+    "triangles": 720020,
+    "size": "1920×1080",
+    "gpu": "ANGLE (Intel, Mesa Intel(R) Iris(R) Xe Graphics (TGL GT2), OpenGL ES 3.2)"
+  }
+]

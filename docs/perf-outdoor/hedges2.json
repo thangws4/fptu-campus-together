@@ -1,0 +1,35 @@
+{
+  "chromeRoots": [],
+  "rows": [
+    {
+      "tabs": 1,
+      "tab": 1,
+      "view": "Topview",
+      "fps": 60.01,
+      "p95": 16.7,
+      "cpuP95": 7,
+      "submitP95": 6.8,
+      "gpuP95": 10.81,
+      "calls": 677,
+      "triangles": 1254638,
+      "programs": 68,
+      "scale": 1,
+      "gpu": "ANGLE (Intel, Mesa Intel(R) Iris(R) Xe Graphics (TGL GT2), OpenGL ES 3.2)",
+      "timer": true,
+      "three": "183",
+      "visible": "visible",
+      "resolution": [
+        1920,
+        1080
+      ]
+    }
+  ],
+  "views": [
+    {
+      "id": "topview",
+      "name": "Topview",
+      "overhead": true
+    }
+  ],
+  "errors": []
+}

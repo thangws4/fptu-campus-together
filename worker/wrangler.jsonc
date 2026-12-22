@@ -1,0 +1,15 @@
+{
+  // Game server only: the Pages site (../wrangler.jsonc) reaches it through the CAMPUS binding.
+  "$schema": "../node_modules/wrangler/config-schema.json",
+  "name": "fptu-campus-game",
+  "main": "index.mjs",
+  "compatibility_date": "2026-12-01",
+  "compatibility_flags": ["nodejs_compat"],
+  "workers_dev": false,
+  "preview_urls": false,
+  "durable_objects": {
+    "bindings": [{ "name": "CAMPUS", "class_name": "Campus" }]
+  },
+  "migrations": [{ "tag": "v1", "new_sqlite_classes": ["Campus"] }],
+  "observability": { "enabled": true }
+}

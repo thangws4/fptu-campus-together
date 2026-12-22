@@ -1,0 +1,13 @@
+# Nguồn tư liệu
+
+- **Robot và Xương cung thủ** do người dùng cung cấp, nguồn chưa xác định. Chưa rõ tác giả và giấy phép. Game giảm số tam giác, thu nhỏ ba ảnh PBR, gắn xương và chuyển động Campus. Xem [tệp nguồn và cách dựng](public/models/ASSETS.md#avatar).
+
+- Avatar nam dùng [Chibi Anime Schoolboy](https://mint.gg/free-3d-models/chibi-anime-schoolboy) của **Mint**, [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) cho cả lưới và texture. SHA-256 của GLB gốc là `56a69ca3da33983586ba30f0d8d0ccf5f6e3ebf3a67e1ffed9df58c4e31e450e`. Game giữ nguyên một lưới toàn thân cùng ba texture gốc, đặt theo đơn vị mét, thêm xương, trọng số và chuyển 16 chuyển động Campus sang mẫu Mint. Xem [nguồn và cách dựng lại](public/models/ASSETS.md#avatar).
+
+- Dữ liệu bản đồ © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright), [ODbL 1.0](https://opendatacommons.org/licenses/odbl/1-0/). Dữ liệu gốc và bản chiếu dùng cho game nằm tại [`reference/osm/`](reference/osm/); chạy lại `python3 tools/osm-extract.py`.
+- Ảnh trong `reference/panos/` và `reference/FPTMC.gif` từ [VR Tour 360° Đại học FPT Hòa Lạc](https://viewdaihoc.fpt.edu.vn/fpt-ha-noi/), chỉ dùng để tham chiếu và đối chiếu, không nhúng vào cảnh chơi.
+- Hồ sơ Alpha: [VTN Architects](https://vtnarchitects.net/the-administration-building-of-fpt-university-in-hanoi-pe177.html). Bản vẽ chỉ được dẫn liên kết, không sao chép vào game.
+- **The Thinker**: tác phẩm Auguste Rodin, bản quét của **Scan the World** từ mẫu Musée Rodin ([tệp nguồn Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Scan_the_World_-_The_Thinker_%28Auguste_Rodin%29.stl), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)). Bản game đã giản lược lưới, đổi tỷ lệ và thêm chất đồng; [`thinker.glb`](public/models/thinker.glb) cũng theo **CC BY-SA 4.0**.
+- **Gravel Stones** của Amal Kumar, [Poly Haven](https://polyhaven.com/a/gravel_stones), [CC0](https://polyhaven.com/license). Dùng làm vật liệu sỏi vườn Cóc, đã chỉnh màu xám và nén WebP.
+- **Concrete** của Rob Tuytel ([Poly Haven](https://polyhaven.com/a/concrete)), **Grass Ground** của Charlotte Baglioni ([Poly Haven](https://polyhaven.com/a/grass_ground)) và HDRI **Courtyard** của Greg Zaal ([Poly Haven](https://polyhaven.com/a/courtyard)), đều [CC0](https://polyhaven.com/license). Dùng làm hạt bề mặt và ánh sáng môi trường; chi tiết ở [ASSETS](public/models/ASSETS.md#vật-liệu-pbr-poly-haven-cc0).
+- Các mô hình Blender còn lại của đợt nâng cấp này được dựng theo tour hoặc bằng thủ tục; xem [nguồn, ngân sách và nơi dùng của từng mô hình](public/models/ASSETS.md).
